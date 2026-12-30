@@ -3,7 +3,7 @@
   "category": "Gói mở rộng",
   "title": "Địa danh, Ga tàu & Tỉnh thành Nhật Bản",
   "subtitle": "Cách đọc & ý nghĩa các thành phố, ga tàu, địa danh nổi tiếng tại Nhật",
-  "source": "Biên soạn gốc (Tương thích mở rộng với JMnedict CC BY-SA 4.0)",
+  "source": "Biên soạn gốc kết hợp trích lọc Địa danh & Địa lý Nhật Bản từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "東京",
@@ -184,6 +184,1386 @@
       "reading": "さっぽろ (Sapporo)",
       "subtitle": "Sapporo (Hokkaido) — Thành phố lễ hội tuyết nổi tiếng",
       "detail": "札幌の冬は街全体が雪で真っ白になります。"
+    },
+    {
+      "title": "あいきどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {合気道} • - {合氣道}",
+      "detail": "- {aikido} , hiệp khí đạo (một môn võ của Nhật Bản)"
+    },
+    {
+      "title": "いすゞ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Isuzu, một hãng ô tô Nhật Bản; 五十鈴: một địa danh, nhất là một con sông ở tỉnh Mie, và một làng ở thành phố Yamagata thuộc tỉnh Yamagata • (Nguồn: Wiktionary Tiếng Việt — CC ",
+      "detail": ""
+    },
+    {
+      "title": "うえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上} • - {above} , trên đầu, trên đỉnh đầu, ở trên, trên thiên đường, lên trên; ngược dòng (sông); lên gác, trên, hơn, ở trên, quá, vượt, cao hơn, trên, hơn, lên mặt, phởn, bốc, ở",
+      "detail": "- {over} , trên; ở trên, trên khắp, ở khắp, hơn, trên, hơn, nhiều hơn, qua, sang, đến tận, (từ lóng) mê ai, phải lòng ai, say ai, từ bên này đến bên kia, bao quát, khó quá chúng tô"
+    },
+    {
+      "title": "うえさま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上様} • - {emperor} , hoàng đế",
+      "detail": "- {shogun} , (sử học) tướng quân (Nhật bản)"
+    },
+    {
+      "title": "うえざま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上様} • - {emperor} , hoàng đế",
+      "detail": "- {shogun} , (sử học) tướng quân (Nhật bản)"
+    },
+    {
+      "title": "えん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {円} • - {Yen} , đồng yên (tiền Nhật bản), (từ Mỹ,nghĩa Mỹ),  (từ lóng) sự thèm muốn, sự thèm thuồng, (từ Mỹ,nghĩa Mỹ),  (từ lóng) ((thường) + for) thèm, thèm thuồng",
+      "detail": "- {circle} , đường tròn, hình tròn, sự tuần hoàn, nhóm, giới, sự chạy quanh (ngựa), quỹ đạo (hành tinh), phạm vi, hàng ghế sắp tròn (trong rạp hát), mắt thâm quầng, (thông tục) chạ"
+    },
+    {
+      "title": "おいらせ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Oirase (một thị trấn của Aomori, Nhật Bản). • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "かぶき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {歌舞伎} • - {kabuki} , kịch kabuki, (kịch truyền thống của Nhật Bản với hát và múa, chỉ do nam tài tử biểu diễn)",
+      "detail": "- {Japanese classical drama}"
+    },
+    {
+      "title": "かみかぜ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {神風} • - {divine wind}",
+      "detail": "- {Kamikaze} , phi đội Thần phong của Nhật Bản thời Đệ nhị thế chiến"
+    },
+    {
+      "title": "きみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {公} • - {prince} , hoàng tử; hoàng thân; ông hoàng, tay cự phách, chúa trùm, xa tăng, Chúa Giê,xu, (xem) regent, (xem) royal, cái đã mất phần quan trọng, cái đã mất bản chất",
+      "detail": "- {lord} , chủ đề, chúa tể, vua, vua (tư bản độc quyền nắm một ngành công nghiệp nào), Chúa,  Thiên chúa, ngài, chúa công (tiếng tôn xưng người quý tộc, người có chức tước lớn, thư"
+    },
+    {
+      "title": "こう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {校} • - {-school}",
+      "detail": "- {proof} , chứng, chứng cớ, bằng chứng, sự chứng minh, sự thử, sự thử thách, sự thử súng, sự thử chất nổ; nơi thử súng, nơi thử chất nổ, ống thử, bản in thử, tiêu chuẩn, nồng độ c"
+    },
+    {
+      "title": "こくしゅ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {国手} • - {skilled physician}",
+      "detail": "- {noted doctor}"
+    },
+    {
+      "title": "さんじゃくおび",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {三尺帯} • - {waistband} , cạp (dải vải tạo thành chỗ eo lưng của quần áo, nhất là ở đầu quần hay váy)",
+      "detail": "- {belt} , dây lưng, thắt lưng, dây đai (đeo gươm...), dây curoa, vành đai, (xem) hit, (xem) tighten, đeo thắt lưng; buộc chặt bằng dây lưng, quật bằng dây lưng, đeo vào dây đai (g"
+    },
+    {
+      "title": "しんとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {震盪} • - {shock} , sự đụng chạm, sự va chạm, sự đột xuất, sự đột biến, sự đột khởi, (nghĩa bóng) sự tấn công mãnh liệt và đột ngột, sự khích động, sự sửng sốt; cảm giác bất ngờ, ",
+      "detail": "- {神灯}"
+    },
+    {
+      "title": "すもと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] 洲本: Thành phố thuộc tỉnh Hyōgo, Nhật Bản.; 数元: Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "はしもと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] 橋本, 橋下, 橋元, 槁本, 端本, 端元, 箸本, 嘴本, 槁本, 土師元, 枦元, 枦本: Tên họ; 橋本: Nhiều địa điểm ở Nhật Bản: • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "はんこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {版行} • - {publishing} , công việc xuất bản; nghề xuất bản",
+      "detail": "- {printing} , sự in, nghề ấn loát"
+    },
+    {
+      "title": "はんしゅ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {藩主} • - {feudal lord}",
+      "detail": "- {daimyo} , đại danh (tên gọi chư hầu Nhật Bản ngày xưa)"
+    },
+    {
+      "title": "ぶしどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {武士道} • - {Bushido} , võ sĩ đạo (nhật bản)",
+      "detail": "- {samurai code of chivalry}"
+    },
+    {
+      "title": "ぶどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {葡萄} • - {grapes}",
+      "detail": "- {武道}"
+    },
+    {
+      "title": "ほうご",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {邦語} • - {one's native language}",
+      "detail": "- {Japanese} , (thuộc) Nhật bản, người Nhật bản, tiếng Nhật bản"
+    },
+    {
+      "title": "ほうじん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {方陣} • - {square formation}",
+      "detail": "- {magic square}"
+    },
+    {
+      "title": "みかど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {御門} • - {(the gates of an) imperial residence}",
+      "detail": "- {the emperor}"
+    },
+    {
+      "title": "よこはま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] 横浜: thành phố và thủ phủ thuộc tỉnh Kanagawa (神奈川県), Nhật Bản. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "オホーツク",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Okhotsk (một khu vực đô thị của Khabarovsk Krai, Nga); Okhotsk (một phó tỉnh của Hokkaidō, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ジャポニカ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {Japonica} , cây lê Nhật bản (thường dùng để trang trí), cây hoa trà",
+      "detail": ""
+    },
+    {
+      "title": "シュクメルリ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[noun] shkmeruli (một món ăn có nguồn gốc từ Gruzia; món ăn này được phổ biến rộng rãi vào năm 2020 tại Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ミニ新幹線",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[noun] (vận tải đường sắt) mini-shinkansen (tuyến đường sắt thông thường của Nhật Bản đã được nâng cấp để cho phép sử dụng dịch vụ tàu shinkansen) • (Nguồn: Wiktionary Tiếng Việt —",
+      "detail": ""
+    },
+    {
+      "title": "一宮",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Một tên địa danh:; một thành phố của Aichi, Nhật Bản; một thị trấn của Hoi, Aichi, Nhật Bản; một thị trấn của Chōsei, Chiba, Nhật Bản • [noun] Cung điện",
+      "detail": "(Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)"
+    },
+    {
+      "title": "一関",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Ichinoseki (một thành phố của Iwate, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "七尾",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Nanao (một thành phố của Ishikawa, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "七戸",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một thị trấn của Kamikita, Aomori, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "三原",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Mihara (một thành phố của Hiroshima, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "三好",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Miyoshi (một thành phố của Tokushima, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "三尺帯",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {さんじゃくおび} • - {waistband} , cạp (dải vải tạo thành chỗ eo lưng của quần áo, nhất là ở đầu quần hay váy)",
+      "detail": "- {belt} , dây lưng, thắt lưng, dây đai (đeo gươm...), dây curoa, vành đai, (xem) hit, (xem) tighten, đeo thắt lưng; buộc chặt bằng dây lưng, quật bằng dây lưng, đeo vào dây đai (g"
+    },
+    {
+      "title": "三島",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Mishima (một thành phố của Shizuoka, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "三戸",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một huyện của Aomori, Nhật Bản; một thị trấn của Sannohe, Aomori, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "三沢",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Misawa (một thành phố của Aomori, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "上ノ国",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Kaminokuni (một thị trấn của Hokkaidō, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "上五島",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một thị trấn của Minamimatsuura, Nagasaki, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "上天草",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Kamiamakusa (một thành phố của Kumamoto, Nhật Bản) [2006-] • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "上様",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {うえさま} • - {うえざま}",
+      "detail": "- {emperor} , hoàng đế"
+    },
+    {
+      "title": "下呂",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một thành phố của Gifu, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "与那国島",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Yonaguni: hòn đảo nằm về phía cực tây của Nhật Bản. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "世田谷",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Setagaya (một trong 23 quận đặc biệt ở Tokyo prefecture, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "中野",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Nakano (một quận đặc biệt của Tokyo prefecture, Nhật Bản); Nakano (một thành phố của Nagano, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "久留米",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Kurume (một thành phố của Fukuoka, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "亀山",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Kameyama (một thành phố của Mie, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "二本松",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Nihonmatsu (một thành phố của Fukushima, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "五反田",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Gotanda (một khu của Tokyo, Nhật Bản); Tên họ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "五島",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[noun] (nghĩa đen) {{#switch:|vi|mul=Mục từ này cần một định nghĩa. Xin hãy giúp đỡ bằng cách thêm định nghĩa cho nó, sau đó xóa văn bản {{rfdef}}.}} • [name] Nói tắt của 五島列島 (Got",
+      "detail": "[name] Tên họ"
+    },
+    {
+      "title": "五戸",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một thị trấn của Sannohe, Aomori, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "五所川原",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Goshogawara (một thành phố của Aomori, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "五條",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Gojō (một thành phố của Nara, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "人吉",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Hitoyoshi (một thành phố của Kumamoto, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "付け麺",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[noun] tsukemen (một món ramen trong ẩm thực Nhật Bản). • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "伊予",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Thành phố thuộc tỉnh Ehime, Nhật Bản.; Biển Iyo; Tỉnh cũ của Nhật Bản. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "伊佐",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Isa (một thành phố của Kagoshima, Nhật Bản); Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "伊豆の国",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] Izunokuni: Thành phố thuộc tỉnh Shizuoka, Nhật Bản. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "伊那",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[name] một thành phố của Nagano, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "あおじゃしん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {青写真} • - {blueprint} , thiết kế, lên kế hoạch",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "あくのちまた",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {悪の巷} • - {skid row} , (từ Mỹ,nghĩa Mỹ) khu tụ họp bọn rượu chè lưu manh (ở một thành phố)",
+      "detail": "- {underworld} , trần thế, thế gian, trần gian, âm phủ, địa ngục, bọn vô lại, lớp cặn bã của xã hội, (văn học) đối cực"
+    },
+    {
+      "title": "あん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {案} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm,",
+      "detail": "- {suffix meaning draft}"
+    },
+    {
+      "title": "あんしん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {安心} • - {relief} , sự giảm nhẹ, sự bớt đi, sự làm khuây (đau đớn, buồn rầu), sự cứu tế, sự trợ cấp; sự cứu viện, sự giải vây (một thành phố...), sự thay phiên, sự đổi gác, sự đề",
+      "detail": "- {peace of mind}"
+    },
+    {
+      "title": "あんずる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {按ずる} • - {案ずる}",
+      "detail": "- {be anxious or concerned about}"
+    },
+    {
+      "title": "あんど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {安堵} • - {relief} , sự giảm nhẹ, sự bớt đi, sự làm khuây (đau đớn, buồn rầu), sự cứu tế, sự trợ cấp; sự cứu viện, sự giải vây (một thành phố...), sự thay phiên, sự đổi gác, sự đề",
+      "detail": ""
+    },
+    {
+      "title": "いち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一} • - {one} , một, như thế không thay đổi, (xem) all, kết hôn, lấy nhau, một, một giờ, cú đấm, tính tống thể và tính thống nhất, đã làm lành (với ai), đồng ý (với ai), (xem) ye",
+      "detail": "- {位地}"
+    },
+    {
+      "title": "いちあん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一案} • - {idea} , quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến, ý niệm, khái niệm, sự hiểu biết qua, sự hình dung, sự tưởng tượng; điều tưởng tượng, ý định, kế hoạch hành động, ý",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "いっく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一句} • - {phrase (verse, line)}",
+      "detail": "- {one haiku-poem}"
+    },
+    {
+      "title": "いっけい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一計} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm",
+      "detail": "- {一系}"
+    },
+    {
+      "title": "いっさく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一策} • - {idea} , quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến, ý niệm, khái niệm, sự hiểu biết qua, sự hình dung, sự tưởng tượng; điều tưởng tượng, ý định, kế hoạch hành động, ý",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "いっぷく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一幅} • - {scroll} , cuộn giấy, cuộn da lừa, cuộn sách, cuộc câu đối; (từ cổ,nghĩa cổ) bảng danh sách, (từ hiếm,nghĩa hiếm) đường xoáy ốc, hình trang trí dạng cuộn, (từ hiếm,nghĩa",
+      "detail": "- {一服}"
+    },
+    {
+      "title": "いつりゅう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {溢流} • - {overflow} , sự tràn ra (nước), nước lụt, phần tràn ra, phần thừa, cuộc họp ngoài hộ trường chính (vì thiếu chỗ)[,ouvə'flou], tràn qua, làm tràn ngập, đầy tràn, chan chứ",
+      "detail": "- {spill} , làm tràn, làm đổ, đánh đổ (nước...), làm ngã ngựa, làm văng khỏi yên, làm văng khỏi xe, tràn ra, chảy ra, đổ ra (nước...), tràn ra vùng nông thôn (dân quá đông ở một th"
+    },
+    {
+      "title": "いぶる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {燻る} • - {燻ぶる}",
+      "detail": "- {smoke} , khói, hơi thuốc, (từ lóng) điếu thuốc lá, điếu xì gà, (từ lóng) Luân,đôn; thành phố công nghiệp lớn, từ lỗi này sang tội nọ, (từ lóng) nhanh chóng, dễ dàng, (tục ngữ) k"
+    },
+    {
+      "title": "いんじゅ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {印綬} • - {ribbon} , dải, băng, ruy băng, mảnh dài, mảnh, dây dải (huân chương, phù hiệu của trường đại học, câu lạc bộ, hội thể thao...), (số nhiều) dây cương, sự phát triển xây ",
+      "detail": "- {陰樹}"
+    },
+    {
+      "title": "うえこむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {植え込む} • - {plant} , thực vật, cây (nhỏ), sự mọc, dáng đứng, thế đứng, máy móc, thiết bị (của một nhà máy); nhà máy ((thường) là công nghiệp nặng), (từ lóng) người gài vào (một t",
+      "detail": ""
+    },
+    {
+      "title": "うえつける",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {植え付ける} • - {植えつける}",
+      "detail": "- {植付ける}"
+    },
+    {
+      "title": "うえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {植える} • - {plant} , thực vật, cây (nhỏ), sự mọc, dáng đứng, thế đứng, máy móc, thiết bị (của một nhà máy); nhà máy ((thường) là công nghiệp nặng), (từ lóng) người gài vào (một tổ",
+      "detail": "- {grow} , mọc, mọc lên (cây cối); mọc mầm, đâm chồi nẩy nở, lớn, lớn lên (người), phát triển, tăng lên, lớn thêm, dần dần trở thành, dần dần trở nên, trồng (cây, hoa), để (râu, tó"
+    },
+    {
+      "title": "うきぼり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {浮彫り} • - {浮き彫り}",
+      "detail": "- {浮彫}"
+    },
+    {
+      "title": "うもう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {羽毛} • - {feathers}",
+      "detail": "- {plumage} , bộ lông (chim gà vịt)"
+    },
+    {
+      "title": "うるおす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {潤す} • - {moisten} , làm ẩm, dấp nước, thành ra ẩm ướt; ẩm ướt",
+      "detail": "- {wet} , ẩm; ướt, thấm nước, đẫm nước, đầm đìa, có mưa, (hội họa) chưa khô, còn ướt, (thông tục) say bí tỉ, (từ lóng) uỷ mị, ướt át, sướt mướt (tính tình, người), (từ Mỹ,nghĩa Mỹ)"
+    },
+    {
+      "title": "えいだん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {英断} • - {resolution} , nghị quyết, sự cương quyết, sự kiên quyết, sự quyết tâm, quyết định, ý định kiên quyết, sự giải quyết (vấn đề, mối nghi ngờ), sự dung giải, sự phân tích; ",
+      "detail": "- {decisive judgement}"
+    },
+    {
+      "title": "えいへい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鋭兵} • - {picked troops}",
+      "detail": "- {衛兵}"
+    },
+    {
+      "title": "えずめん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {絵図面} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách là",
+      "detail": ""
+    },
+    {
+      "title": "えんご",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {掩護} • - {援護}",
+      "detail": "- {covering} , cái bao, cái bọc, vật che phủ, lớp phủ ngoài, cái nắp, sự bao bọc, sự phủ, sự che đậy, sự trải ra, thư giải thích gửi kèm theo, (quân sự) đội hộ tống"
+    },
+    {
+      "title": "えんぺい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {援兵} • - {reinforcements}",
+      "detail": "- {relief} , sự giảm nhẹ, sự bớt đi, sự làm khuây (đau đớn, buồn rầu), sự cứu tế, sự trợ cấp; sự cứu viện, sự giải vây (một thành phố...), sự thay phiên, sự đổi gác, sự đền bù, sự "
+    },
+    {
+      "title": "おいこむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {老い込む} • - {grow old}",
+      "detail": "- {weaken with age}"
+    },
+    {
+      "title": "おく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {奥} • - {interior} , ở trong, ở phía trong, nằm xa trong đất liền, ở nội địa, nội, nội bộ, trong nước, nội tâm, riêng tư, phần trong, phía trong (phòng, nhà...), đất liền nằm sâu",
+      "detail": "- {inner part}"
+    },
+    {
+      "title": "おさめる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {修める} • - {study} , sự học tập; sự nghiên cứu, đối tượng nghiên cứu, sự chăm chú, sự chú ý, sự suy nghĩ lung, sự trầm tư mặc tưởng ((thường) brown study), phòng làm việc, phòng h",
+      "detail": "- {complete (course)}"
+    },
+    {
+      "title": "おもいつき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い付き} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách l",
+      "detail": "- {idea} , quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến, ý niệm, khái niệm, sự hiểu biết qua, sự hình dung, sự tưởng tượng; điều tưởng tượng, ý định, kế hoạch hành động, ý đồ, (tri"
+    },
+    {
+      "title": "がいく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {街区} • - {block (of land)}",
+      "detail": "- {街衢}"
+    },
+    {
+      "title": "かいこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {開口} • - {open mouth}",
+      "detail": "- {開港}"
+    },
+    {
+      "title": "かいしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {会社} • - {company} , sự cùng đi; sự cùng ở; sự có bầu có bạn, khách, khách khứa, bạn, bè bạn, hội, công ty, đoàn, toán, bọn, (hàng hải) toàn thể thuỷ thủ (trên tàu), (quân sự) đạ",
+      "detail": "- {corporation} , đoàn thể, liên đoàn; phường hội, hội đồng thành phố ((cũng) minicipal corporation), (thông tục) bụng phệ"
+    },
+    {
+      "title": "かいしゃきぎょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {会社企業} • - {corporation} , đoàn thể, liên đoàn; phường hội, hội đồng thành phố ((cũng) minicipal corporation), (thông tục) bụng phệ",
+      "detail": ""
+    },
+    {
+      "title": "がくがい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {学外} • - {outside the school}",
+      "detail": "- {extramural} , ở ngoài thành, ở ngoài giới hạn (một thành phố...), ngoài trường đại học"
+    },
+    {
+      "title": "かくさく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {画策} • - {劃策}",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "かしょ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {箇所} • - {個所}",
+      "detail": "- {passage} , sự đi qua, sự trôi qua, lối đi, hành lang, quyền đi qua (một nơi nào...), (nghĩa bóng) sự chuyển qua, chuyến đi (tàu biển, máy bay), đoạn (bài văn, sách...), sự thông"
+    },
+    {
+      "title": "かっしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {滑車} • - {pulley} , cái ròng rọc, kéo bằng ròng rọc, mắc ròng rọc vào",
+      "detail": "- {block} , khối, tảng, súc (đá, gỗ...), cái thớt, đon kê, tấm gỗ kê để chặt đầu (người bị tử hình), khuôn (mũ); đầu giả (để trưng bày mũ, tóc giả...), khuôn nhà lớn, nhà khối (ở g"
+    },
+    {
+      "title": "かぶしきがいしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {株式会社} • - {public company} , (Econ) Công ty công cộng.+ Xem COMPANY.",
+      "detail": "- {corporation} , đoàn thể, liên đoàn; phường hội, hội đồng thành phố ((cũng) minicipal corporation), (thông tục) bụng phệ"
+    },
+    {
+      "title": "かわり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {変わり} • - {change} , sự đổi, sự thay đổi, sự biến đổi, trăng non, bộ quần áo sạch (để dự phòng) ((cũng) a change of clothes), tiền đổi, tiền lẻ, tiền phụ lại (cho khách hàng), nơ",
+      "detail": "- {alteration} , sự thay đổi, sự đổi; sự sửa đổi, sự sửa lại, sự biến đổi"
+    },
+    {
+      "title": "かんぼう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {観望} • - {observation} , sự quan sát, sự để ý, sự chú ý, sự theo dõi, khả năng quan sát, năng lực quan sát, lời nhận xét, điều quan sát được, điều nhận thấy, lời bình phẩm, (quân",
+      "detail": "- {watching} , sự canh phòng; sự theo dõi; sự trông coi"
+    },
+    {
+      "title": "かんわ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {官話} • - {the Mandarin language}",
+      "detail": "- {緩和}"
+    },
+    {
+      "title": "きかく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {企画} • - {planning} , sự lập kế hoạch (cho cái gì), sự quy hoạch thành phố",
+      "detail": "- {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thảo kế hoạc"
+    },
+    {
+      "title": "きじく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {機軸} • - {axis} , trục, (vật lý) tia xuyên, (chính trị) trục Béc,lin,  Rô,ma,  Tô,ki,ô (khối liên minh), (định ngữ) (thuộc) trục Béc,lin,  Rô,ma,  Tô,ki,ô, (động vật học) hươu sa",
+      "detail": "- {axle} , (kỹ thuật) trục xe"
+    },
+    {
+      "title": "きと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {企図} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm",
+      "detail": "- {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thảo kế hoạc"
+    },
+    {
+      "title": "きはく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気迫} • - {spirit} , tinh thần, linh hồn, tâm hồn, thần linh, thần thánh, quỷ thần, tinh thần; lòng can đảm; sự hăng hái, nhiệt tình; nghị lực; khí thế, tinh thần, thái độ tinh th",
+      "detail": "- {soul} , linh hồn, tâm hồn, tâm trí, linh hồn, cột trụ, vĩ nhân, hồn, sức sống, sức truyền cảm, người, dân"
+    },
+    {
+      "title": "きぼ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {規模} • - {scale} , vảy (cá, rắn, cánh sâu bọ), (thực vật học) vảy bắc, vảy, vật hình vảy, lớp gỉ (trên sắt), cáu cặn; bựa (răng), đánh vảy, lột vảy, cạo lớp gỉ, cạo cáu, cạo bựa,",
+      "detail": "- {scope} , phạm vi, tầm xa (kiến thức); dịp; nơi phát huy, (hàng hải) chiều dài dây neo (khi tàu bỏ neo), (quân sự) tầm tên lửa, (từ hiếm,nghĩa hiếm) mục tiêu, mục đích, ý định"
+    },
+    {
+      "title": "きゅうえん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {求縁} • - {courtship} , sự ve vãn, sự tán tỉnh, sự tỏ tình, sự tìm hiểu, thời gian tìm hiểu (của một đôi trai gái)",
+      "detail": "- {旧怨}"
+    },
+    {
+      "title": "きゅうご",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {救護} • - {relief} , sự giảm nhẹ, sự bớt đi, sự làm khuây (đau đớn, buồn rầu), sự cứu tế, sự trợ cấp; sự cứu viện, sự giải vây (một thành phố...), sự thay phiên, sự đổi gác, sự đề",
+      "detail": "- {aid} , sự giúp đỡ, sự cứu giúp, sự viện trợ, người giúp đỡ, người phụ tá, (sử học) thuế (nộp cho nhà vua); công trái, ((thường) số nhiều) những phương tiện để giúp đỡ, nhờ sự gi"
+    },
+    {
+      "title": "きゅうさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {休載} • - {nonappearance in print}",
+      "detail": "- {旧妻}"
+    },
+    {
+      "title": "きゅうじょ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {救助} • - {relief} , sự giảm nhẹ, sự bớt đi, sự làm khuây (đau đớn, buồn rầu), sự cứu tế, sự trợ cấp; sự cứu viện, sự giải vây (một thành phố...), sự thay phiên, sự đổi gác, sự đề",
+      "detail": "- {aid} , sự giúp đỡ, sự cứu giúp, sự viện trợ, người giúp đỡ, người phụ tá, (sử học) thuế (nộp cho nhà vua); công trái, ((thường) số nhiều) những phương tiện để giúp đỡ, nhờ sự gi"
+    },
+    {
+      "title": "きゅうそく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {休足} • - {resting} , (thực vật học) nghỉ ngơi; có vẻ không sinh trưởng; (sinh vật học) không hoạt động tích cực",
+      "detail": "- {休息}"
+    },
+    {
+      "title": "きょういき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {境域} • - {boundary} , đường biên giới, ranh giới",
+      "detail": "- {border} , bờ, mép, vỉa, lề, biên giới, đường viền (để làm cho chắc, để trang trí), (the Border) vùng biên giới giữa Anh và Ê,cốt; (từ Mỹ,nghĩa Mỹ) biên giới của văn minh, luống "
+    },
+    {
+      "title": "きょくち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {局地} • - {municipal} , (thuộc) thành phố, (thuộc) đô thị, (thuộc) thị xã, luật lệ riêng của một nước",
+      "detail": "- {limited area}"
+    },
+    {
+      "title": "きろくがかり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {記録係} • - {record keeper}",
+      "detail": "- {recorder} , máy ghi âm, máy ghi; dụng cụ ghi, bộ phận ghi, người giữ sổ sách, người ghi lại, quan toà (tại một số thành phố ở Anh)"
+    },
+    {
+      "title": "くかく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {区画} • - {区劃}",
+      "detail": "- {division} , sự chia; sự phân chia, (toán học) phép chia, sự chia rẽ, sự ly gián; sự bất hoà, sự phân tranh, lôgic sự phân loại, sự sắp loại, sự phân nghĩa, sự chia làm hai phe đ"
+    },
+    {
+      "title": "くかくせいり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {区画整理} • - {区劃整理}",
+      "detail": "- {land readjustment}"
+    },
+    {
+      "title": "くぐる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {潜る} • - {drive} , cuộc đi xe, cuộc đi chơi bằng xe, (từ Mỹ,nghĩa Mỹ) đường lái xe vào nhà (trong khu vực một toà nhà), sự lùa (thú săn), sự săn đuổi, sự dồn (kẻ địch), (thể dục,",
+      "detail": "- {pass through}"
+    },
+    {
+      "title": "あかす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明かす} • - {pass} , đi, đi lên; đi qua, đi ngang qua, (nghĩa bóng) trải qua, chuyển qua, truyền, trao, đưa, (+ into) chuyển qua, chuyển sang, biến thành, trở thành, đổi thành, qua",
+      "detail": "- {spend} , tiêu, tiêu pha, dùng (thì giờ...), tốn, qua, sống qua, làm dịu đi, làm nguôi đi, làm hết đà; làm hết, làm kiệt, tiêu phí, (hàng hải) gãy; mất (cột buồm), tiêu pha, tiêu"
+    },
+    {
+      "title": "あかるむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明るむ} • - {brighten} , làm sáng sủa, làm tươi sáng, làm rạng rỡ, làm tươi tỉnh, làm sung sướng, làm vui tươi, đánh bóng (đồ đồng), bừng lên, hửng lên, rạng lên, sáng lên, vui tươ",
+      "detail": "- {be refreshed}"
+    },
+    {
+      "title": "あくまでも",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {飽く迄も} • - {the last}",
+      "detail": "- {persistency} , tính kiên gan, tính bền bỉ, tính cố chấp; tính ngoan cố, tính dai dẳng"
+    },
+    {
+      "title": "あげる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {挙げる} • - {raise} , nâng lên, đỡ dậy; giơ lên, đưa lên, kéo lên; ngước lên, ngẩng lên, xây dựng, dựng, nuôi trồng, nêu lên, đưa ra; đề xuất, làm ra, gây nên, tăng, làm tăng thêm,",
+      "detail": "- {fly} , con ruồi, ruồi (làm mồi câu); ruồi giả (làm mồi câu cá), (nông nghiệp) bệnh do ruồi, sâu bệnh, dùng dao mổ trâu cắt tiết gà, lấy búa đạp muỗi, người lăng xăng tưởng mình "
+    },
+    {
+      "title": "いえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {癒える} • - {recover} , lấy lại, giành lại, tìm lại được, được, bù lại, đòi, thu lại, cứu sống lại (người chết đuối); làm tỉnh lại, làm bình phục, chữa khỏi bệnh), sửa lại (một điề",
+      "detail": "- {be healed}"
+    },
+    {
+      "title": "いかす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {smart} , sự đau đớn, sự nhức nhối; nỗi đau khổ, đau đớn, nhức nhối, đau khổ, bị trừng phạt vì, chịu những hậu quả của, mạnh, ác liệt; mau lẹ, nhanh, khéo léo, khôn khéo, nhanh t",
+      "detail": "- {sharp} , sắt, nhọn, bén, rõ ràng, rõ rệt, sắc nét, thình lình, đột ngột, hắc (mùi); chua (rượu); rít the thé (giọng nói); cay nghiệt, độc địa, gay gắt (lời nói); ác liệt (cuộc đ"
+    },
+    {
+      "title": "いきかえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {生き返る} • - {生返る}",
+      "detail": "- {revive} , làm sống lại, làm tỉnh lại, đem diễn lại, nắn lại, sửa lại cho khỏi nhăn nheo (cái mũ, cái áo), làm phấn khởi, làm hào hứng; khơi lại, làm sống lại, hồi sinh; phục hồi"
+    },
+    {
+      "title": "いく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {come} , đến, tới, đi đến, đi tới, đi lại, sắp đến, sắp tới, xảy ra, xảy đến, thấy, ở, thấy ở, nên, thành ra, hoá ra, trở nên, trở thành, hình thành; đặc lại, đông lại (nước xốt,",
+      "detail": "- {幾}"
+    },
+    {
+      "title": "いさみはだ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {勇み肌} • - {gallantry} , sự can đảm, sự gan dạ, lòng dũng cảm, hành động dũng cảm, sự chiều chuộng phụ nữ, cử chỉ lịch sự với phụ nữ; lời nói lịch sự với phụ nữ, chuyện tán tỉnh y",
+      "detail": ""
+    },
+    {
+      "title": "いたて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {伊達} • - {dandyism} , tính thích ăn diện, tính thích ăn mặc bảnh bao, cách ăn mặc đúng mốt",
+      "detail": "- {vainglorious} , dương dương tự đắc"
+    },
+    {
+      "title": "いたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {到る} • - {attain} , đến tới, đạt tới",
+      "detail": "- {至る}"
+    },
+    {
+      "title": "いっこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一箇} • - {one} , một, như thế không thay đổi, (xem) all, kết hôn, lấy nhau, một, một giờ, cú đấm, tính tống thể và tính thống nhất, đã làm lành (với ai), đồng ý (với ai), (xem) y",
+      "detail": "- {piece} , mảnh, mẩu, miếng, viên, cục, khúc..., bộ phận, mảnh rời, (thương nghiệp) đơn vị, cái, chiếc, tấm cuộn (vải); thùng (rượu...), bức (tranh); bài (thơ); bản (nhạc); vở (kị"
+    },
+    {
+      "title": "いっしん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一審} • - {first instance}",
+      "detail": "- {first trial}"
+    },
+    {
+      "title": "いなおす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鋳直す} • - {recast} , sự đúc lại (một khẩu pháo...); vật đúc lại, sự viết lại (một chương), sự tính lại (một cột số) số tính lại, (sân khấu) sự phân lại vai (trong một vở kịch); c",
+      "detail": "- {recoin} , đúc lại (tiền)"
+    },
+    {
+      "title": "いなかっぺえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {田舎っ兵衛} • - {country bumpkin}",
+      "detail": "- {hick} , (từ Mỹ,nghĩa Mỹ),  (thông tục) dân quê; dân tỉnh nhỏ"
+    },
+    {
+      "title": "いなかもの",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {田舎者} • - {いなか者}",
+      "detail": "- {clown} , anh hề, vai hề, người quê mùa, người thô lỗ; người mất dạy, làm hề; đóng vai hề"
+    },
+    {
+      "title": "いなか者",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いなかもの} • - {clown} , anh hề, vai hề, người quê mùa, người thô lỗ; người mất dạy, làm hề; đóng vai hề",
+      "detail": "- {person from the country}"
+    },
+    {
+      "title": "いらっしゃる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {be} , thì, là, có, tồn tại, ở, sống, trở nên, trở thành, xảy ra, diễn ra, giá, be to phải, định, sẽ, (+ động tính từ hiện tại) đang, (+ động tính từ quá khứ) bị, được, đã đi, đã",
+      "detail": "- {go} , sự đi, sức sống; nhiệt tình, sự hăng hái, sự thử (làm gì), lần, hơi, cú, khẩu phần, suất (đồ ăn); cốc, chén, hớp (rượu), (thông tục) việc khó xử, việc rắc rối, (thông tục)"
+    },
+    {
+      "title": "いろめく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {色めく} • - {colour} , màu, sắc, màu sắc, (số nhiều) thuốc vẽ, thuốc màu, nghệ thuật vẽ màu, nước da, sắc da (mặt), màu sắc, vẻ, sắc thái, nét, (số nhiều) cờ; màu cờ, sắc áo (để ph",
+      "detail": "- {be tinged}"
+    },
+    {
+      "title": "うごかす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {動かす} • - {move} , sự chuyển động, sự di chuyển, sự xê dịch, (đánh cờ) nước, lượt, lần, phiên (trong một trò chơi), biện pháp; bước, chuyển, di chuyển, chuyển dịch, xê dịch, đổi ",
+      "detail": "- {shift} , sự thay đổi vị trí, sự thay đổi tính tình; sự thăng trầm; sự luân phiên, ca, kíp, mưu mẹo, phương kế, lời thoái thác, lời quanh co, lời nước đôi, (địa lý,địa chất) sự t"
+    },
+    {
+      "title": "うまい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {巧い} • - {上手い}",
+      "detail": "- {skillful} , khéo tay; tài giỏi"
+    },
+    {
+      "title": "えいめい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {英名} • - {fame} , tiếng tăm, danh tiếng, danh thơm, tên tuổi, tiếng đồn, nhà chứa, nhà thổ",
+      "detail": "- {glory} , danh tiếng, thanh danh; sự vinh quang, sự vẻ vang, vinh dự, vẻ huy hoàng, vẻ rực rỡ, vẻ lộng lẫy, hạnh phúc ở thiên đường, cảnh tiên, vầng hào quang (quanh đầu các thán"
+    },
+    {
+      "title": "おうそう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {押送} • - {transferring (convict different prison)}",
+      "detail": "- {escort} , is'kɔ:t/, đội hộ tống, người bảo vệ; người dẫn đường; người đi theo, (từ Mỹ,nghĩa Mỹ) người đàn ông hẹn hò cùng đi (với một người đàn bà), đi hộ tống, đi theo (để bảo "
+    },
+    {
+      "title": "おかみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {女将} • - {mistress} , bà chủ nhà, bà chủ (người đàn bà có quyền kiểm soát hoặc định đoạt), người đàn bà am hiểu (một vấn đề), bà giáo, cô giáo, tình nhân, mèo, (thường),  (viết t",
+      "detail": "- {landlady} , bà chủ nhà (nhà cho thuê), bà chủ nhà trọ, bà chủ khách sạn, mụ địa ch"
+    },
+    {
+      "title": "おこす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {熾す} • - {light fire}",
+      "detail": "- {起す}"
+    },
+    {
+      "title": "おつき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {お付き} • - {御付き}",
+      "detail": "- {retainer} , sự giữ lại làm của riêng; sự được giữ lại làm của riêng, tiền trả trước cho luật sư, người hầu cận, người tuỳ tùng, vật giữ; người cầm giữ, tình trạng được giữ lại ("
+    },
+    {
+      "title": "おとこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {男} • - {man} , người, con người, đàn ông, nam nhi, chồng, ((thường) số nhiều) người (chỉ quân lính trong một đơn vị quân đội, công nhân trong một xí nghiệp, công xưởng...), ngườ",
+      "detail": ""
+    },
+    {
+      "title": "おとこしゅう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {男衆} • - {men} , người, con người, đàn ông, nam nhi, chồng, ((thường) số nhiều) người (chỉ quân lính trong một đơn vị quân đội, công nhân trong một xí nghiệp, công xưởng...), ngư",
+      "detail": "- {manservant} , đầy tớ trai"
+    },
+    {
+      "title": "おとこのひと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {男の人} • - {man} , người, con người, đàn ông, nam nhi, chồng, ((thường) số nhiều) người (chỉ quân lính trong một đơn vị quân đội, công nhân trong một xí nghiệp, công xưởng...), ng",
+      "detail": ""
+    },
+    {
+      "title": "おのれ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {己} • - {oneself} , bản thân mình, tự mình, chính mình, tỉnh lại, hồi tỉnh, tỉnh trí lại",
+      "detail": "- {(insulting) you}"
+    },
+    {
+      "title": "おぼえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {覚え} • - {memory} , sự nhớ, trí nhớ, ký ức, kỷ niệm, sự tưởng nhớ",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "おぼえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {憶える} • - {remember} , nhớ; nhớ lại, ghi nhớ, nhớ thưởng tiền, nhớ cho tiền, gửi lời chào, nhớ cầu nguyện (cho ai...), tỉnh lại, trấn tĩnh lại, sự nghĩ lại, sực nhớ lại",
+      "detail": "- {recollect} , nhớ lại, hồi tưởng lại, nhớ ra, nhận ra"
+    },
+    {
+      "title": "おもい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い} • - {想い}",
+      "detail": "- {thought} , sự suy nghĩ, sự ngẫm nghĩ, sự nghĩ ngợi, sự trầm tư, ý nghĩ, tư tưởng, ý, ý, kiến, ý định, ý muốn, sự lo lắng, sự bận tâm, sự quan tâm, một tí, một chút, nhanh như ch"
+    },
+    {
+      "title": "おもいあたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い当る} • - {think of}",
+      "detail": "- {思い当たる}"
+    },
+    {
+      "title": "おもいおこす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い起す} • - {recall} , sự gọi về, sự đòi về, sự triệu về, sự triệu hồi (một đại sứ...), (quân sự) hiệu lệnh thu quân; lệnh gọi tái ngũ (quân dự bị...); (hàng hải) tín hiệu gọi về ",
+      "detail": "- {思い起こす}"
+    },
+    {
+      "title": "おもいだす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い出す} • - {recall} , sự gọi về, sự đòi về, sự triệu về, sự triệu hồi (một đại sứ...), (quân sự) hiệu lệnh thu quân; lệnh gọi tái ngũ (quân dự bị...); (hàng hải) tín hiệu gọi về ",
+      "detail": "- {remember} , nhớ; nhớ lại, ghi nhớ, nhớ thưởng tiền, nhớ cho tiền, gửi lời chào, nhớ cầu nguyện (cho ai...), tỉnh lại, trấn tĩnh lại, sự nghĩ lại, sực nhớ lại"
+    },
+    {
+      "title": "おもいまわす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い回す} • - {ponder} , ((thường) + on,  upon,  over) suy nghĩ; cân nhắc",
+      "detail": "- {recall} , sự gọi về, sự đòi về, sự triệu về, sự triệu hồi (một đại sứ...), (quân sự) hiệu lệnh thu quân; lệnh gọi tái ngũ (quân dự bị...); (hàng hải) tín hiệu gọi về (một chiếc "
+    },
+    {
+      "title": "おもいよる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い寄る} • - {recall} , sự gọi về, sự đòi về, sự triệu về, sự triệu hồi (một đại sứ...), (quân sự) hiệu lệnh thu quân; lệnh gọi tái ngũ (quân dự bị...); (hàng hải) tín hiệu gọi về ",
+      "detail": ""
+    },
+    {
+      "title": "お付き",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {おつき} • - {retainer} , sự giữ lại làm của riêng; sự được giữ lại làm của riêng, tiền trả trước cho luật sư, người hầu cận, người tuỳ tùng, vật giữ; người cầm giữ, tình trạng được",
+      "detail": "- {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu"
+    },
+    {
+      "title": "かいせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {偕成} • - {Kaisei (publisher)}",
+      "detail": "- {改姓}"
+    },
+    {
+      "title": "かがやかす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {輝かす} • - {light up}",
+      "detail": "- {brighten} , làm sáng sủa, làm tươi sáng, làm rạng rỡ, làm tươi tỉnh, làm sung sướng, làm vui tươi, đánh bóng (đồ đồng), bừng lên, hửng lên, rạng lên, sáng lên, vui tươi lên, tươ"
+    },
+    {
+      "title": "かくせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {隔世} • - {previous age}",
+      "detail": "- {覚醒}"
+    },
+    {
+      "title": "かける",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {懸ける} • - {hang} , sự cúi xuống, sự gục xuống, dốc, mặt dốc, cách treo (một vật gì), ý riêng, nghĩa riêng; cách làm, cách nói, (thông tục) bất chấp, cóc cần, treo, mắc, treo cổ (",
+      "detail": "- {construct} , làm xây dựng (nhà cửa...), đặt (câu), vẽ (hình); dựng (vở kịch)"
+    },
+    {
+      "title": "かさかさ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {dry} , khô, cạn, ráo, khô nứt; (thông tục) khô cổ, khát khô cả cổ, cạn sữa, hết sữa (bò cái...), khan (ho), nhạt, không bơ, nguyên chất, không pha, không thêm nước ngọt (rượu), ",
+      "detail": ""
+    },
+    {
+      "title": "かしこい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {賢い} • - {wise} , khôn, khôn ngoan, có kinh nghiệm, từng tri, hiểu biết, lịch duyệt, thông thạo, uyên bác, (từ Mỹ,nghĩa Mỹ),  (từ lóng) láu, ma lanh, tài xoay, (xem) put, (xem) i",
+      "detail": "- {clever} , lanh lợi, thông minh, giỏi, tài giỏi, khéo léo, lành nghề, thần tình, tài tình, hay; khôn ngoan, lâu, (từ Mỹ,nghĩa Mỹ),  (thông tục) tốt bụng, tử tế"
+    },
+    {
+      "title": "かまう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {構う} • - {mind} , tâm, tâm trí, tinh thần, trí, trí tuệ, trí óc, ký ức, trí nhớ, sự chú ý, sự chủ tâm, sự lưu ý, ý kiến, ý nghĩ, ý định, do dự, không nhất quyết, đồng ý kiến với ",
+      "detail": "- {care about}"
+    },
+    {
+      "title": "かんかく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {間隔} • - {space} , không gian, không trung, khoảng không, khoảng, chỗ, khoảng cách, (ngành in) khoảng cách chữ; phiến cách chữ, đặt cách nhau, để cách nhau, dàn theo từng chặng, ",
+      "detail": "- {interval} , khoảng (thời gian, không gian), khoảng cách, lúc nghỉ, lúc ngớt, lúc ngừng, (quân sự) khoảng cách, cự ly, (âm nhạc) quãng, (toán học) khoảng"
+    },
+    {
+      "title": "かんじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {冠辞} • - {stereotyped epithet}",
+      "detail": "- {官事}"
+    },
+    {
+      "title": "かんじる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感じる} • - {feel} , sự sờ mó, xúc giác, cảm giác (khi sờ mó), cảm giác đặc biệt (của cái gì), nắm chắc được cái gì, sử dụng thành thạo được cái gì, sờ mó, thấy, cảm thấy, có cảm g",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "かんずる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {観ずる} • - {view} , sự nhìn, sự thấy, tầm nhìn, tầm mắt, cái nhìn thấy, cảnh, quang cảnh, dịp được xem, cơ hội được thấy, quan điểm, nhận xét, ý kiến, cách nhìn, dự kiến, ý định, ",
+      "detail": "- {contemplate} , ngắm, thưởng ngoạn, lặng ngắm, dự tính, dự định, liệu trước, chờ đợi (một việc gì), trầm ngâm"
+    },
+    {
+      "title": "かんせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {完成} • - {complete} , đầy đủ, trọn vẹn, hoàn toàn, hoàn thành, xong, (từ cổ,nghĩa cổ) hoàn toàn, toàn diện (người), hoàn thành, làm xong, làm đầy đủ, bổ sung, làm cho trọn vẹn; l",
+      "detail": "- {completion} , sự hoàn thành, sự làm xong, sự làm cho hoàn toàn, sự làm cho đầy đủ"
+    },
+    {
+      "title": "かんそう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {乾燥} • - {dry} , khô, cạn, ráo, khô nứt; (thông tục) khô cổ, khát khô cả cổ, cạn sữa, hết sữa (bò cái...), khan (ho), nhạt, không bơ, nguyên chất, không pha, không thêm nước ngọt",
+      "detail": "- {arid} , khô cằn (đất), (nghĩa bóng) khô khan, vô vị"
+    },
+    {
+      "title": "かんづく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {勘付く} • - {suspect} , đáng ngờ, khả nghi; bị tình nghi, người khả nghi; người bị tình nghi, nghi, ngờ, nghi ngờ, hoài nghi",
+      "detail": "- {sense (danger)}"
+    },
+    {
+      "title": "きおいはだ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {競い肌} • - {manliness} , tính chất đàn ông; đức tính đàn ông; tính hùng dũng, tính mạnh mẽ, tính can đảm, tính kiên cường, vẻ đàn ông (đàn bà)",
+      "detail": "- {gallantry} , sự can đảm, sự gan dạ, lòng dũng cảm, hành động dũng cảm, sự chiều chuộng phụ nữ, cử chỉ lịch sự với phụ nữ; lời nói lịch sự với phụ nữ, chuyện tán tỉnh yêu đương, "
+    },
+    {
+      "title": "きしかいせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {起死回生} • - {revival of the dead}",
+      "detail": "- {recovering from hopeless situation}"
+    },
+    {
+      "title": "きたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {来たる} • - {来る}",
+      "detail": "- {come} , đến, tới, đi đến, đi tới, đi lại, sắp đến, sắp tới, xảy ra, xảy đến, thấy, ở, thấy ở, nên, thành ra, hoá ra, trở nên, trở thành, hình thành; đặc lại, đông lại (nước xốt,"
+    },
+    {
+      "title": "きつけ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {着付け} • - {dressing} , sự ăn mặc; cách ăn mặc; quần áo, sự băng bó; đồ băng bó, (quân sự) sự sắp thẳng hàng, sự sửa cho thẳng hàng, sự trang hoàng xờ xí (tàu thuỷ); cờ xí để tran",
+      "detail": "- {fitting} , sự làm cho khớp, sự điều chỉnh; sự thử (quần áo), sự lắp ráp, (số nhiều) đồ đạc, đồ đạc cố định (trong nhà); đồ trang trí (trong nhà, ô tô...), (số nhiều) máy móc, th"
+    },
+    {
+      "title": "きづけ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気付け} • - {encouragement} , sự làm can đảm, sự làm mạnh dạn, sự khuyến khích, sự cổ vũ, sự động viên, sự giúp đỡ, sự ủng hộ",
+      "detail": "- {bringing around}"
+    },
+    {
+      "title": "きつけぐすり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気付け薬} • - {restorative} , làm hồi phục sức khoẻ; bổ, làm hổi tỉnh lại, thuốc bổ; thức ăn bổ, thuốc làm hồi tỉnh lại",
+      "detail": ""
+    },
+    {
+      "title": "あっする",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {圧する} • - {press} , sự ép, sự nén, sự bóp, sự ấn, sự đông đúc, sự chen chúc; đám đông chen chúc, đám đông xô lấn, sự thúc ép, sự hối hả, sự tất bật, cuộc hỗn chiến, cuộc loạn đả ",
+      "detail": "- {oppress} , đè bẹp, đè nặng, đàn áp, áp bức"
+    },
+    {
+      "title": "いしくれ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石塊} • - {石ころ}",
+      "detail": "- {stone} , đá, đá (mưa đá), đá quý, ngọc, (y học) sỏi (thận, bóng đái...), (thực vật học) hạch (quả cây), (giải phẫu) hòn dái, (số nhiều không đổi) Xtôn (đơn vị trọng lượng khoảng"
+    },
+    {
+      "title": "いしころ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石塊} • - {石ころ}",
+      "detail": "- {stone} , đá, đá (mưa đá), đá quý, ngọc, (y học) sỏi (thận, bóng đái...), (thực vật học) hạch (quả cây), (giải phẫu) hòn dái, (số nhiều không đổi) Xtôn (đơn vị trọng lượng khoảng"
+    },
+    {
+      "title": "いわ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岩} • - {磐}",
+      "detail": "- {rock} , đá, ((thường) số nhiều) (từ Mỹ,nghĩa Mỹ),  (thông tục) tiền, kẹo cứng, kẹo hạnh nhân cứng, (như) rock,pigeon, (từ lóng) kiết, không một đồng xu dính túi, xây dựng trên n"
+    },
+    {
+      "title": "いわね",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岩根} • - {rock} , đá, ((thường) số nhiều) (từ Mỹ,nghĩa Mỹ),  (thông tục) tiền, kẹo cứng, kẹo hạnh nhân cứng, (như) rock,pigeon, (từ lóng) kiết, không một đồng xu dính túi, xây dự",
+      "detail": ""
+    },
+    {
+      "title": "えだ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {枝} • - {branch} , cành cây, nhánh (sông); ngả (đường)..., chi (của một dòng họ...); chi nhánh (ngân hàng...); ngành (sản xuất; mậu dịch...), (xem) root, ((thường) + out,  forth)",
+      "detail": "- {bow} , cái cung, vĩ (viôlông), cầu vồng, cái nơ con bướm, cốt yên ngựa ((cũng) saddke), (điện học) cần lấy điện (xe điện...), (kiến trúc) vòm, (nghĩa bóng) nói ngoa; cường điệu,"
+    },
+    {
+      "title": "えんかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煙管} • - {chimney} , ống khói, lò sưởi, thông phong đèn, bóng đèn, miệng (núi lửa), khe núi, hẽm (núi)",
+      "detail": "- {鉛管}"
+    },
+    {
+      "title": "えんどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {沿道} • - {route} , tuyến đường, đường đi, ((cũng) raut) (quân sự) lệnh hành quân, gửi (hàng hoá) theo một tuyến đường nhất định",
+      "detail": "- {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải quyết; đư"
+    },
+    {
+      "title": "えんとつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煙突} • - {chimney} , ống khói, lò sưởi, thông phong đèn, bóng đèn, miệng (núi lửa), khe núi, hẽm (núi)",
+      "detail": ""
+    },
+    {
+      "title": "おか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岡} • - {丘}",
+      "detail": "- {壟}"
+    },
+    {
+      "title": "かいさく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {開削} • - {excavation} , sự đào; hố đào, sự khai quật",
+      "detail": "- {cutting} , sự cắt, sự thái, sự xẻo (thịt...), sự xén (giấy...), sự chặt (cây...), sự đào (mương...), sự đục (đá...), đường hào, đường nhỏ xuyên qua rừng; đường xẻ xuyên qua núi "
+    },
+    {
+      "title": "かこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {火口} • - {crater} , miệng núi lửa, hố (bom, đạn đại bác...)",
+      "detail": "- {佳肴}"
+    },
+    {
+      "title": "かこうげんこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {火口原湖} • - {crater lake} , hồ miệng núi lửa (hồ hình thành ở một ngọn núi lửa đã bị tắt)",
+      "detail": ""
+    },
+    {
+      "title": "かこうこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {火口湖} • - {crater lake} , hồ miệng núi lửa (hồ hình thành ở một ngọn núi lửa đã bị tắt)",
+      "detail": ""
+    },
+    {
+      "title": "かざん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {火山} • - {volcano} , núi lửa",
+      "detail": ""
+    },
+    {
+      "title": "かじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {舵} • - {rudder} , bánh lái, (nghĩa bóng) nguyên tắc chỉ đạo, đũa khuấy (dùng để khuấy mầm lúa mạch trong thùng ủ bia)",
+      "detail": "- {helm} , đám mây tụ trên đỉnh núi (lúc có động bão) ((cũng) helm cloud), (từ cổ,nghĩa cổ) (như) helmet, tay bánh lái, bánh lái (tàu thuỷ); khoang bánh lái, sự chỉ huy, sự điều kh"
+    },
+    {
+      "title": "かたより",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {偏り} • - {deviation} , sự trệch, sự lệch, sự trệch hướng; (nghĩa bóng) sự sai đường, sự lạc đường, sự lạc lối, sự xa rời, (toán học); (vật lý) độ lệch",
+      "detail": "- {inclination} , (như) inclining, sự nghiêng, sự cúi, dốc; độ nghiêng"
+    },
+    {
+      "title": "がんせき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岩石} • - {rock} , đá, ((thường) số nhiều) (từ Mỹ,nghĩa Mỹ),  (thông tục) tiền, kẹo cứng, kẹo hạnh nhân cứng, (như) rock,pigeon, (từ lóng) kiết, không một đồng xu dính túi, xây dự",
+      "detail": ""
+    },
+    {
+      "title": "きじょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {機上} • - {aboard airplane}",
+      "detail": "- {机上}"
+    },
+    {
+      "title": "きゅうりょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {旧領} • - {old fief}",
+      "detail": "- {丘陵}"
+    },
+    {
+      "title": "ぎょうかいがん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {凝灰岩} • - {tuff} , đá tạo thành từ tro núi lửa",
+      "detail": ""
+    },
+    {
+      "title": "きょうこく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {強国} • - {strong nation}",
+      "detail": "- {powerful country}"
+    },
+    {
+      "title": "きょがん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {巨岩} • - {huge rock}",
+      "detail": "- {crag} , núi đá dốc lởm chởm, vách đứng, vách đá cheo leo"
+    },
+    {
+      "title": "きりとり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {切り取り} • - {切取り}",
+      "detail": "- {cutting} , sự cắt, sự thái, sự xẻo (thịt...), sự xén (giấy...), sự chặt (cây...), sự đào (mương...), sự đục (đá...), đường hào, đường nhỏ xuyên qua rừng; đường xẻ xuyên qua núi "
+    },
+    {
+      "title": "きれつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {亀裂} • - {crack} , (thông tục) cừ, xuất sắc, quất (roi) đét đét; búng (ngón tay) kêu tanh tách, bẻ (đốt ngón tay) kêu răng rắc, làm nứt, làm rạn, làm vỡ, kẹp vỡ, làm rạn một cái ",
+      "detail": "- {crevice} , đường nứt, kẽ hở (tường, núi đá)"
+    },
+    {
+      "title": "けいかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {警官} • - {policeman} ,officer) /pə'li:s'ɔfisə/, cảnh sát, công an",
+      "detail": "- {勁悍}"
+    },
+    {
+      "title": "けいこく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {傾国} • - {beauty} , vẻ đẹp, sắc đẹp, nhan sắc, cái đẹp, cái hay, người đẹp, vật đẹp, nhan sắc chỉ là bề ngoài",
+      "detail": "- {siren} , (số nhiều) tiên chim (thần thoại Hy lạp), người hát có giọng quyến rũ, còi tầm, còi báo động"
+    },
+    {
+      "title": "げきはつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {撃発} • - {percussion (fuse)}",
+      "detail": "- {激発}"
+    },
+    {
+      "title": "けつげき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {穴隙} • - {crevice} , đường nứt, kẽ hở (tường, núi đá)",
+      "detail": "- {aperture} , lỗ hổng, kẽ hở, lỗ ống kính (máy ảnh); độ mở"
+    },
+    {
+      "title": "けむだし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煙出し} • - {chimney} , ống khói, lò sưởi, thông phong đèn, bóng đèn, miệng (núi lửa), khe núi, hẽm (núi)",
+      "detail": ""
+    },
+    {
+      "title": "けむりだし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煙り出し} • - {chimney} , ống khói, lò sưởi, thông phong đèn, bóng đèn, miệng (núi lửa), khe núi, hẽm (núi)",
+      "detail": ""
+    },
+    {
+      "title": "けんそ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {険阻} • - {嶮岨}",
+      "detail": "- {precipice} , vách đứng (núi đá)"
+    },
+    {
+      "title": "こうざん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {高山} • - {high mountain}",
+      "detail": "- {alpine} , (thuộc) dãy An,pơ, ở dãy An,pơ, (thuộc) núi cao, ở núi cao"
+    },
+    {
+      "title": "こうりょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {綱領} • - {general plan}",
+      "detail": "- {main points}"
+    },
+    {
+      "title": "こく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石} • - {volume measure (approx. 180l, 5 bushels, 10 cub.ft)}",
+      "detail": "- {酷}"
+    },
+    {
+      "title": "こっちょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {骨頂} • - {height} , chiều cao, bề cao; độ cao, điểm cao, đỉnh, (từ lóng) tột độ, đỉnh cao nhất",
+      "detail": "- {pinnacle} , tháp nhọn (để trang trí mái nhà...), đỉnh núi cao nhọn, (nghĩa bóng) cực điểm; đỉnh cao nhất, đặt lên tháp nhọn, để trên cao chót vót, xây tháp nhọn cho"
+    },
+    {
+      "title": "こやま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {小山} • - {hill} , đồi, cồn, gò, đống, đụn, mô đất, chỗ đất đùn lên (mối, kiến...), (the Hills) (Anh,Ân) vùng đồi núi nơi nghỉ an dưỡng, (xem) go, lên dốc xuống đèo, đắp thành đồi",
+      "detail": "- {knoll} , đồi nhỏ, gò, (từ cổ,nghĩa cổ) rung (chuông), rung (chuông), đánh chuông điểm (giờ), rung chuông gọi"
+    },
+    {
+      "title": "さか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {茶菓} • - {teand cakes or sweets}",
+      "detail": "- {refreshments}"
+    },
+    {
+      "title": "さしき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {挿し木} • - {cutting} , sự cắt, sự thái, sự xẻo (thịt...), sự xén (giấy...), sự chặt (cây...), sự đào (mương...), sự đục (đá...), đường hào, đường nhỏ xuyên qua rừng; đường xẻ xuyê",
+      "detail": "- {planting}"
+    },
+    {
+      "title": "さしこみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {差し込み} • - {insertion} , sự lồng vào, sự gài vào, sự cho (chữ, từ...) vào (tài liệu...); lần đăng bài... (trong báo...), (từ Mỹ,nghĩa Mỹ) bài quảng cáo (đăng trong báo), viền ren",
+      "detail": "- {plug} , nút (chậu sứ rửa mặt, bể nước...), (kỹ thuật) chốt, (điện học) cái phít, đầu ống, đầu vòi (để bắt vòi nước vào lấy nước), Buji, (địa lý,địa chất) đá nút (đá phun trào bí"
+    },
+    {
+      "title": "さんきょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {山峡} • - {gorge} , những cái đã ăn vào bụng, hẽm núi, đèo, cửa hẹp vào pháo đài, (kiến trúc) rãnh máng, sự ngốn, sự nhồi nhét (thức ăn), ngốn; tọng vào, nhồi nhét vào (thức ăn)",
+      "detail": "- {ravine} , khe núi, hẽm núi (thường có suối)"
+    },
+    {
+      "title": "じすべり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {地辷り} • - {landslide} , sự lở đất, (chính trị) sự thắng phiếu lớn (của một đảng phái trong kỳ bầu cử), (từ Mỹ,nghĩa Mỹ) thắng lợi long trời lở đất, (định ngữ) long trời lở đất ((",
+      "detail": "- {地滑り}"
+    },
+    {
+      "title": "じゅうそく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {充塞} • - {plug} , nút (chậu sứ rửa mặt, bể nước...), (kỹ thuật) chốt, (điện học) cái phít, đầu ống, đầu vòi (để bắt vòi nước vào lấy nước), Buji, (địa lý,địa chất) đá nút (đá phu",
+      "detail": "- {full up}"
+    },
+    {
+      "title": "じゅうてん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {充填} • - {fill (up)}",
+      "detail": "- {plug} , nút (chậu sứ rửa mặt, bể nước...), (kỹ thuật) chốt, (điện học) cái phít, đầu ống, đầu vòi (để bắt vòi nước vào lấy nước), Buji, (địa lý,địa chất) đá nút (đá phun trào bí"
+    },
+    {
+      "title": "しんえん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {深遠} • - {profound} , sâu, thăm thẳm, sâu sắc, uyên thâm, thâm thuý, say (giấc ngủ...), rạp xuống, sát đất (cúi đầu chào), sâu sắc, hết sức, hoàn toàn, (thơ ca) (the profound) đá",
+      "detail": "- {deep} , sâu, khó lường, khó hiểu, bí ẩn, thâm hiểm, sâu xa, sâu sắc, sâu kín, thâm trầm, ngập sâu vào, mải mê, miệt mài, đắm mình vào, trầm, sẫm, thẫm, thắm (màu sắc), vô cùng, "
+    },
+    {
+      "title": "すえつける",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {据え付ける} • - {据えつける}",
+      "detail": "- {install} , đặt (hệ thống máy móc, hệ thống sưởi...); đặt (ai) vào (nơi nào, tình trạng nào...), làm lễ nhậm chức cho (ai)"
+    },
+    {
+      "title": "すきま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {隙間} • - {透き間}",
+      "detail": "- {crevice} , đường nứt, kẽ hở (tường, núi đá)"
+    },
+    {
+      "title": "せっかい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石塊} • - {石ころ}",
+      "detail": "- {stone} , đá, đá (mưa đá), đá quý, ngọc, (y học) sỏi (thận, bóng đái...), (thực vật học) hạch (quả cây), (giải phẫu) hòn dái, (số nhiều không đổi) Xtôn (đơn vị trọng lượng khoảng"
+    },
+    {
+      "title": "せっさく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {拙策} • - {poor policy or plan}",
+      "detail": "- {切削}"
+    },
+    {
+      "title": "ぜっぺき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {絶壁} • - {precipice} , vách đứng (núi đá)",
+      "detail": "- {cliff} , vách đá (nhô ra biển), (từ lóng) câu chuyện hấp dẫn được kể từng phần trên một đài phát thanh"
+    },
+    {
+      "title": "せつだん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {接断} • - {disconnection} , sự làm rời ra, sự cắt rời ra, sự tháo rời ra; sự phân cách ra, (điện học) sự ngắt, sự cắt",
+      "detail": "- {切断}"
+    },
+    {
+      "title": "せんさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戦災} • - {war damage}",
+      "detail": "- {繊細}"
+    },
+    {
+      "title": "せんとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {先登} • - {先頭}",
+      "detail": "- {head} , cái đầu (người, thú vật), người, đầu người; (số nhiều không đổi) con (vật nuôi), đầu (vật nuôi), đầu óc, trí nhớ; năng khiếu, tài năng, (thông tục) chứng nhức đầu (thườn"
     }
   ]
 }

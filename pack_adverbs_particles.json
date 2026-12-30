@@ -3,7 +3,7 @@
   "category": "Chuyên sâu JLPT",
   "title": "Phó từ & Trợ từ dễ nhầm lẫn (JLPT N5–N1)",
   "subtitle": "Phân biệt sắc thái tinh tế giúp tránh bẫy đề thi JLPT & nói tự nhiên",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc Phó từ & Trợ từ từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "は vs が",
@@ -112,6 +112,1458 @@
       "reading": "ひとまず",
       "subtitle": "Tạm thời trước mắt",
       "detail": "ひとまず今の案で進めてみましょう。"
+    },
+    {
+      "title": "あう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {会う} • - {meet} , cuộc gặp gỡ (của những người đi săn ở một nơi đã hẹn trước, của những nhà thể thao để thi đấu), gặp, gặp gỡ, đi đón, (từ Mỹ,nghĩa Mỹ) xin giới thiệu, làm quen (",
+      "detail": "- {interview} , sự gặp gỡ, sự gặp mặt; cuộc nói chuyện riêng, cuộc phỏng vấn; bài phỏng vấn, gặp riêng, nói chuyện riêng, phỏng vấn"
+    },
+    {
+      "title": "あわす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {合わす} • - {join together}",
+      "detail": "- {face} , mặt, vẻ mặt, thể diện, sĩ diện, bộ mặt, bề ngoài, mã ngoài, bề mặt, mặt trước, mặt phía trước, đối diện, ra mặt chống đối, công khai chống đối, đi ngược gió, mặt dạn mày"
+    },
+    {
+      "title": "あわせる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {併せる} • - {unite} , nối, hợp làm một, hợp nhất, kết lại, liên kết, liên hiệp, đoàn kết, kết thân, kết hôn, hoà hợp",
+      "detail": "- {put together}"
+    },
+    {
+      "title": "あんけん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {案件} • - {matter in question}",
+      "detail": "- {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (y học) xá"
+    },
+    {
+      "title": "いいかげん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いい加減} • - {好い加減}",
+      "detail": "- {moderate} , vừa phải; phải chăng, có mức độ; điều độ, ôn hoà, không quá khích, người ôn hoà, làm cho ôn hoà, làm dịu, làm giảm nhẹ, làm bớt đi, tiết chế, dịu đi, nhẹ đi, bớt đi"
+    },
+    {
+      "title": "いい加減",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いいかげん} • - {moderate} , vừa phải; phải chăng, có mức độ; điều độ, ôn hoà, không quá khích, người ôn hoà, làm cho ôn hoà, làm dịu, làm giảm nhẹ, làm bớt đi, tiết chế, dịu đi, nhẹ",
+      "detail": "- {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the right) ph"
+    },
+    {
+      "title": "いちごう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一号} • - {number one}",
+      "detail": "- {一毫}"
+    },
+    {
+      "title": "おんとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {穏当} • - {proper} , đúng, thích đáng, thích hợp, đúng, đúng đắn, chính xác, ((thường) đặt sau danh từ) thật sự, đích thực, đích thị, đích thân, bản thân, riêng, riêng biệt, (thôn",
+      "detail": "- {reasonable} , có lý, hợp lý, biết lẽ phải, biết điều; vừa phải, phải chăng, (từ hiếm,nghĩa hiếm) có lý trí; biết suy luận, biết suy nghĩ"
+    },
+    {
+      "title": "かくぜん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {劃然} • - {clear} , trong, trong trẻo, trong sạch, sáng sủa, dễ hiểu, thông trống, không có trở ngại (đường xá), thoát khỏi, giũ sạch, trang trải hết, trọn vẹn, toàn bộ, đủ, tròn,",
+      "detail": "- {distinct} , riêng, riêng biệt; khác biệt, dễ nhận, dễ thấy, rõ ràng, rõ rệt, dứt khoát, nhất định"
+    },
+    {
+      "title": "かさね",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {重ね} • - {pile} , cọc, cừ, cột nhà sàn, đóng cọc, đóng cừ (trên một miếng đất...), chồng, đống, giàn thiêu xác, (thông tục) của cải chất đống, tài sản, toà nhà đồ sộ, nhà khối đồ",
+      "detail": "- {heap} , đống, (thông tục) rất nhiều, (số nhiều dùng như phó từ) nhiều, lắm, điếng người, sửng sốt, rụng rời, mất vía, ((thường) + up) xếp thành đống, chất đống, để đầy, chất đầy"
+    },
+    {
+      "title": "かだい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {花台} • - {stand for flower vase}",
+      "detail": "- {歌題}"
+    },
+    {
+      "title": "かりそめ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {仮初め} • - {temporariness} , tính chất tạm thời, tính chất nhất thời, tính chất lâm thời",
+      "detail": "- {transience} , tính chất ngắn ngủi, tính chất nhất thời, tính chất chóng tàn, tính chất tạm thời, tính chất thoáng qua, tính chất nhanh vội"
+    },
+    {
+      "title": "かん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {缶} • - {can} , bình, bi đông, ca (đựng nước), vỏ đồ hộp, hộp đồ hộp, (từ Mỹ,nghĩa Mỹ) ghế đẩu, ghế ngồi ở nhà tiêu, (từ Mỹ,nghĩa Mỹ),  (từ lóng) nhà tù, nhà giam, đã làm xong và",
+      "detail": "- {tin} , thiếc, sắt tây; giấy thiếc, hộp thiếc, hộp sắt tây, (từ lóng) tiền, tráng thiếc, đóng hộp"
+    },
+    {
+      "title": "きょうか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {橋架} • - {bridge girder}",
+      "detail": "- {教科}"
+    },
+    {
+      "title": "きれい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {奇麗} • - {綺麗}",
+      "detail": "- {pretty} , xinh, xinh xinh, xinh xắn, xinh đẹp, hay hay, thú vị, đẹp mắt, đẹp, hay, cừ, tốt...,(mỉa mai) hay gớm, hay ho gớm, (từ cổ,nghĩa cổ) lớn, kha khá, (từ cổ,nghĩa cổ) dũng"
+    },
+    {
+      "title": "くらべる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {較べる} • - {compare} , (+ with) so, đối chiếu, (+ to) so sánh, (ngôn ngữ học) tạo cấp so sánh (của tính từ, phó từ), có thể so sánh được, trao đổi nhận xét, trao đổi ý kiến, (từ c",
+      "detail": "- {calibrate} , định cỡ, xác định đường kính (nòng súng, ống...), kiểm tra cỡ trước khi chia độ (ống đo nhiệt...)"
+    },
+    {
+      "title": "げきはつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {撃発} • - {percussion (fuse)}",
+      "detail": "- {激発}"
+    },
+    {
+      "title": "けっこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {欠講} • - {cancellation of lecture or class}",
+      "detail": "- {決行}"
+    },
+    {
+      "title": "けんめい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {賢明} • - {wisdom} , tính khôn ngoan, sự từng tri, sự lịch duyệt, kiến thức, học thức, sự hiểu biết, sự thông thái",
+      "detail": "- {intelligence} , sự hiểu biết, khả năng hiểu biết, trí thông minh; trí óc, tin tức, tình báo; sự thu thập tin tức, sự làm tình báo, sự trao đổi tình báo; sự đánh giá tình hình tr"
+    },
+    {
+      "title": "けんり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {権利} • - {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the ",
+      "detail": "- {privilege} , đặc quyền, đặc ân, cho đặc quyền; ban đặc ân (cho ai), miễn (ai) khỏi chịu (gánh nặng...)"
+    },
+    {
+      "title": "こうてい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {校庭} • - {campus} , (từ Mỹ,nghĩa Mỹ) khu sân bãi (của các trường trung học, đại học), khu trường sở",
+      "detail": "- {公庭}"
+    },
+    {
+      "title": "こうてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {公的} • - {public} , chung, công, công cộng, công khai, công chúng, quần chúng, nhân dân, dân chúng, giới, (thông tục),  (như) public_house, giữa công chúng, công khai",
+      "detail": "- {official} , (thuộc) chính quyền; (thuộc) văn phòng, chính thức, trịnh trọng, theo nghi thức, (y học) để làm thuốc, dùng làm thuốc, viên chức, công chức, (tôn giáo) uỷ viên tài p"
+    },
+    {
+      "title": "こころばかり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {心許り} • - {token} , dấu hiệu, biểu hiện, vật kỷ niệm, vật lưu niệm, bằng chứng, chứng, vả lại; ngoài ra; thêm vào đó, vì thế cho nên, để làm bằng; coi như một dấu hiệu (một biểu ",
+      "detail": "- {trifle} , vật nhỏ mọn; chuyện vặt, món tiền nhỏ, bánh xốp kem, (dùng làm phó từ) hơi, một tí, một chút, coi thường, coi nhẹ, coi là chuyện vặt; đùa cợt, đùa giỡn, lãng phí"
+    },
+    {
+      "title": "このましい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {好ましい} • - {nice} , (thông tục) thú vị, dễ chịu; tốt, hấp dẫn, xinh đẹp, ngoan; tốt, tử tế, chu đáo, tỉ mỉ, câu nệ; khó tính, khảnh, cầu kỳ, sành sỏi, tế nhị, tinh vi, kỹ,(mỉa ma",
+      "detail": "- {likeable} , dễ thương, đáng yêu"
+    },
+    {
+      "title": "さいじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {細字} • - {small type or handwriting}",
+      "detail": "- {祭事}"
+    },
+    {
+      "title": "さじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {些事} • - {瑣事}",
+      "detail": "- {something small or petty}"
+    },
+    {
+      "title": "じっしょうてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {実証的} • - {empirical} , theo lối kinh nghiệm, kinh nghiệm chủ nghĩa",
+      "detail": "- {positive} , xác thực, rõ ràng, quả quyết, khẳng định, chắc chắn, tích cực, tuyệt đối; (thông tục) hoàn toàn, hết sức, (vật lý); (toán học); (nhiếp ảnh) dương, (thực vật học) chứ"
+    },
+    {
+      "title": "しゃくすん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {尺寸} • - {(something) tiny}",
+      "detail": "- {trifle} , vật nhỏ mọn; chuyện vặt, món tiền nhỏ, bánh xốp kem, (dùng làm phó từ) hơi, một tí, một chút, coi thường, coi nhẹ, coi là chuyện vặt; đùa cợt, đùa giỡn, lãng phí"
+    },
+    {
+      "title": "しゅかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {主幹} • - {chief editor}",
+      "detail": "- {managing editor} , chủ bút"
+    },
+    {
+      "title": "しゅかんてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {主観的} • - {subjectivity} , tính chủ quan; tính chất chủ quan",
+      "detail": "- {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (y học) xá"
+    },
+    {
+      "title": "しゅご",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {主語} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (",
+      "detail": "- {守護}"
+    },
+    {
+      "title": "しゅじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {主事} • - {manager} , người quản lý, quản đốc, giám đốc; người trông nom; người nội trợ",
+      "detail": "- {director} , giám đốc, người điều khiển, người chỉ huy, (sử học) quan đốc chính (hồi cách mạng Pháp), (tôn giáo) cha đạo, người đạo diễn (phim), (toán học) đường chuẩn, máy ngắm "
+    },
+    {
+      "title": "しゅたい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {主体} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (",
+      "detail": "- {main constituent}"
+    },
+    {
+      "title": "しゅだい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {首題} • - {the opening phrase of letter or notice}",
+      "detail": "- {主題}"
+    },
+    {
+      "title": "じゅんとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {順当} • - {proper} , đúng, thích đáng, thích hợp, đúng, đúng đắn, chính xác, ((thường) đặt sau danh từ) thật sự, đích thực, đích thị, đích thân, bản thân, riêng, riêng biệt, (thôn",
+      "detail": "- {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the right) ph"
+    },
+    {
+      "title": "しょうじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {省字} • - {simplification of kanji}",
+      "detail": "- {小事}"
+    },
+    {
+      "title": "しんみん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {臣民} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (",
+      "detail": "- {national} , (thuộc) dân tộc, (thuộc) quốc gia, chính phủ liên hiệp, báo chí lưu hành khắp nước, kiều dân, kiều bào"
+    },
+    {
+      "title": "すじあい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {筋合} • - {筋合い}",
+      "detail": "- {reason} , lý do, lẽ, lý trí, lý tính, lẽ phải, lý, sự vừa phải, sự suy luận, suy lý, lý luận, tranh luận, cãi lý, cãi lẽ, dùng lý lẽ để thuyết phục, (+ out) suy ra, luận ra, ngh"
+    },
+    {
+      "title": "せいかい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {政界} • - {political world}",
+      "detail": "- {正解}"
+    },
+    {
+      "title": "せいぎ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {正義} • - {justice} , sự công bằng, công lý, tư pháp, sự xét xử của toà án; quyền tài phán, toà án tối cao, quan toà, thẩm phán, thẩm phán trị an, quan toà toà án tối cao (ở Anh),",
+      "detail": "- {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the right) ph"
+    },
+    {
+      "title": "せいとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {征討} • - {subjugation} , sự chinh phục, sự khuất phục, sự nô dịch hoá",
+      "detail": "- {conquest} , sự xâm chiếm, sự chinh phục, đất đai xâm chiếm được, người mình đã chinh phục được; người mình đã chiếm đoạt được cảm tình, thu phục được cảm tình của ai; thu phục đ"
+    },
+    {
+      "title": "せきすん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {尺寸} • - {(something) tiny}",
+      "detail": "- {trifle} , vật nhỏ mọn; chuyện vặt, món tiền nhỏ, bánh xốp kem, (dùng làm phó từ) hơi, một tí, một chút, coi thường, coi nhẹ, coi là chuyện vặt; đùa cợt, đùa giỡn, lãng phí"
+    },
+    {
+      "title": "せっきょく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {積極} • - {positive} , xác thực, rõ ràng, quả quyết, khẳng định, chắc chắn, tích cực, tuyệt đối; (thông tục) hoàn toàn, hết sức, (vật lý); (toán học); (nhiếp ảnh) dương, (thực vật",
+      "detail": "- {progressive} , tiến lên, tiến tới, tiến bộ, luỹ tiến; tăng dần lên; tăng không ngừng, phát triển không ngừng, (ngôn ngữ học) tiến hành, người tiến bộ, (Progressive) đảng viên đả"
+    },
+    {
+      "title": "せっきょくてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {積極的} • - {positive} , xác thực, rõ ràng, quả quyết, khẳng định, chắc chắn, tích cực, tuyệt đối; (thông tục) hoàn toàn, hết sức, (vật lý); (toán học); (nhiếp ảnh) dương, (thực vậ",
+      "detail": "- {active} , tích cực, hoạt động; nhanh nhẹn, linh lợi, thiết thực, thực sự; có hiệu lực, công hiệu, (ngôn ngữ học) chủ động, (quân sự) tại ngũ, (vật lý) hoạt động; phóng xạ, hoá h"
+    },
+    {
+      "title": "ぜん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {膳} • - {(small) table}",
+      "detail": "- {tray} , khay, mâm, ngăn hòm"
+    },
+    {
+      "title": "せんさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戦災} • - {war damage}",
+      "detail": "- {繊細}"
+    },
+    {
+      "title": "せんぞく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {専属} • - {exclusive} , loại trừ, riêng biệt, dành riêng (câu lạc bộ, cửa hàng...); độc chiếm, độc quyền, độc nhất, (dùng như phó từ) trừ, không kể, không gồm",
+      "detail": "- {attached to}"
+    },
+    {
+      "title": "せんもんてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {専門的} • - {technical (e.g. discussion)}",
+      "detail": "- {exclusive} , loại trừ, riêng biệt, dành riêng (câu lạc bộ, cửa hàng...); độc chiếm, độc quyền, độc nhất, (dùng như phó từ) trừ, không kể, không gồm"
+    },
+    {
+      "title": "そんちょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {尊重} • - {respect} , sự tôn trọng, sự kính trọng, (số nhiều) lời kính thăm, sự lưu tâm, sự chú ý, mối quan hệ, mối liên quan, điểm; phương diện, tôn trọng, kính trọng, lưu tâm, c",
+      "detail": "- {esteem} , sự kính mến, sự quý trọng, kính mến, quý trọng, coi là, cho là"
+    },
+    {
+      "title": "だい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {台} • - {stand} , sự dừng lại, sự đứng lại, sự chống cự, sự đấu tranh chống lại, chỗ đứng, vị trí, lập trường, quan điểm, giá, mắc (áo, ô), gian hàng (ở chợ), chỗ để xe, khán đài",
+      "detail": "- {rack} , những đám mây trôi giạt, tiêu tan thành mây khói, tiêu tan sự nghiệp, trôi đi theo gió, cuốn theo chiều gió (mây), máng ăn (ở chuồng ngựa, chuồng trâu bò), giá (để đồ đạ"
+    },
+    {
+      "title": "だいざい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {題材} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (",
+      "detail": "- {theme} , đề tài, chủ đề,(ngôn ngữ nhà trường) luận văn, bài luận, (ngôn ngữ học) chủ tố, rađiô bài hát dạo, khúc nhạc hiệu ((thường) nhắc đi nhắc lại ở trên đài mỗi khi đến một "
+    },
+    {
+      "title": "ただしい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {正しい} • - {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the",
+      "detail": "- {just} , công bằng, xứng đáng, đích đáng, thích đáng, chính đáng, chính nghĩa, hợp lẽ phải, đúng, đúng đắn, có căn cứ, đúng, chính, vừa đúng, vừa đủ, vừa kịp, vừa mới, chỉ, (thôn"
+    },
+    {
+      "title": "だとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {打倒} • - {knockdown (e.g. in boxing)}",
+      "detail": "- {overthrow} , sự lật đổ, sự phá đổ, sự đạp đổ, sự đánh bại hoàn toàn, lật đổ, phá đổ, đạp đổ, đánh bại hoàn toàn"
+    },
+    {
+      "title": "たとえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {例える} • - {譬える}",
+      "detail": "- {喩える}"
+    },
+    {
+      "title": "たね",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {胤} • - {issue} , sự phát ra; sự phát hành; sự đưa ra, số báo (in ra); số lượng cho ra (tem...), vấn đề (đang tranh câi, đang kiện cáo...); vấn đề chín muồi (có thể quyết định), ",
+      "detail": "- {offspring} , con, con cái, con cháu, con đẻ, (nghĩa bóng) kết quả"
+    },
+    {
+      "title": "つきあわせる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {突き合せる} • - {突き合わせる}",
+      "detail": "- {place persons opposite}"
+    },
+    {
+      "title": "てきする",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {適する} • - {fit} , (từ cổ,nghĩa cổ) đoạn thơ ((cũng) fytte), cơn (đau), sự ngất đi, sự thỉu đi, đợt, hứng, đánh thắng ai một cách dễ dàng, không đều, thất thường, từng đợt một, là",
+      "detail": "- {suit} , bộ com lê, bộ quần áo (đàn ông), lời xin, lời yêu cầu, lời thỉnh cầu, sự cầu hôn, sự kiện tụng, sự tố tụng, (đánh bài) Hoa, bộ quần áo giáp, (hàng hải) bộ buồm, làm cho "
+    },
+    {
+      "title": "てらしあわせる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {照らし合わせる} • - {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết",
+      "detail": "- {compare} , (+ with) so, đối chiếu, (+ to) so sánh, (ngôn ngữ học) tạo cấp so sánh (của tính từ, phó từ), có thể so sánh được, trao đổi nhận xét, trao đổi ý kiến, (từ cổ,nghĩa cổ"
+    },
+    {
+      "title": "どうぜん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {同然} • - {similar to}",
+      "detail": "- {same} , đều đều, đơn điệu, ((thường) + the) giống nhau, như nhau, không thay đổi, cùng một, cũng như vậy, cũng như thế, (từ hiếm,nghĩa hiếm) lại người ấy, cũng vẫn người ấy, cùn"
+    },
+    {
+      "title": "可い",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[adj] (Kantō, Tōhoku, Hokkaidō, cổ xưa) nên; phải. • [particle] (Kantō, Tōhoku, Hokkaidō) trợ từ kết thúc câu biểu thị ý chí hoặc giả định",
+      "detail": "(Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)"
+    },
+    {
+      "title": "いかばかり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {如何許} • - {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như",
+      "detail": ""
+    },
+    {
+      "title": "いかほど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {如何程} • - {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như",
+      "detail": "- {how many}"
+    },
+    {
+      "title": "いくばく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {幾何} • - {幾許}",
+      "detail": "- {how many}"
+    },
+    {
+      "title": "いくほど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {幾程} • - {how many}",
+      "detail": "- {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như, theo cái"
+    },
+    {
+      "title": "けんざん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {剣山} • - {tool, used in Ikeban(flower arranging), with heavy base from which needles project upwards, onwhich flowers or branches are pushed}",
+      "detail": "- {見参}"
+    },
+    {
+      "title": "せつぞくし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {接続詞} • - {conjunction} , sự liên kết, sự kết hợp, sự tiếp hợp, cơ hội trùng hợp; sự kiện kết hợp, (ngôn ngữ học) liên từ, (thiên văn học) sự giao hội (hành tinh), cùng chung, ch",
+      "detail": ""
+    },
+    {
+      "title": "ただし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {但し} • - {but} , nhưng, nhưng mà, nếu không; không còn cách nào khác, mà lại không, chỉ, chỉ là, chỉ mới, (xem) all, trừ ra, ngoài ra, nếu không (có), trừ phi, nếu không, mặt khá",
+      "detail": "- {however} , dù đến đâu, dù cách nào, dù cách gì, tuy nhiên, tuy thế, tuy vậy"
+    },
+    {
+      "title": "どのくらい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {どの位} • - {何の位}",
+      "detail": "- {how long}"
+    },
+    {
+      "title": "どの位",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {どのくらい} • - {how long}",
+      "detail": "- {how far}"
+    },
+    {
+      "title": "はいけん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {拝見} • - {seeing} , liên từ, xét thấy sự thật là; do, bởi vì, việc nhà",
+      "detail": "- {look at}"
+    },
+    {
+      "title": "もし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {若し} • - {if} , nếu, nếu như, có... không, có... chăng, không biết... có không, bất kỳ lúc nào, giá mà, cho rằng, dù là, (xem) as, (xem) even, sự \"nếu, sự\" giá mà \"; sự giả dụ",
+      "detail": "- {in case}"
+    },
+    {
+      "title": "乗じて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[verb] Dạng liên từ của 乗じる (jōjiru) [ichidan] • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "但し",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {ただし} • - {but} , nhưng, nhưng mà, nếu không; không còn cách nào khác, mà lại không, chỉ, chỉ là, chỉ mới, (xem) all, trừ ra, ngoài ra, nếu không (có), trừ phi, nếu không, mặt kh",
+      "detail": "- {however} , dù đến đâu, dù cách nào, dù cách gì, tuy nhiên, tuy thế, tuy vậy"
+    },
+    {
+      "title": "何の位",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {どのくらい} • - {how long}",
+      "detail": "- {how far}"
+    },
+    {
+      "title": "如何程",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いかほど} • - {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, nh",
+      "detail": "- {how many}"
+    },
+    {
+      "title": "如何許",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いかばかり} • - {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, n",
+      "detail": ""
+    },
+    {
+      "title": "幾何",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いくばく} • - {how many}",
+      "detail": "- {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như, theo cái"
+    },
+    {
+      "title": "幾程",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いくほど} • - {how many}",
+      "detail": "- {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như, theo cái"
+    },
+    {
+      "title": "幾許",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {いくばく} • - {how many}",
+      "detail": "- {how much} , thế nào, như thế nào; sao, ra sao, làm sao, bao nhiêu; giá bao nhiêu, làm sao, biết bao, xiết bao, biết bao nhiêu, sao mà...đến thế, liên từ, rằng, là, như, theo cái"
+    },
+    {
+      "title": "拝見",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {はいけん} • - {seeing} , liên từ, xét thấy sự thật là; do, bởi vì, việc nhà",
+      "detail": "- {look at}"
+    },
+    {
+      "title": "接続詞",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {せつぞくし} • - {conjunction} , sự liên kết, sự kết hợp, sự tiếp hợp, cơ hội trùng hợp; sự kiện kết hợp, (ngôn ngữ học) liên từ, (thiên văn học) sự giao hội (hành tinh), cùng chung, ",
+      "detail": ""
+    },
+    {
+      "title": "若し",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {もし} • - {if} , nếu, nếu như, có... không, có... chăng, không biết... có không, bất kỳ lúc nào, giá mà, cho rằng, dù là, (xem) as, (xem) even, sự \"nếu, sự\" giá mà \"; sự giả dụ",
+      "detail": "- {in case}"
+    },
+    {
+      "title": "見参",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {けんざん} • - {seeing} , liên từ, xét thấy sự thật là; do, bởi vì, việc nhà",
+      "detail": "- {meeting} , (chính trị) cuộc mít tinh, cuộc biểu tình, cuộc gặp gỡ, cuộc hội họp, hội nghị"
+    },
+    {
+      "title": "逃げて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[verb] Dạng liên từ của 逃げる (逃geru) [ichidan] • [intj] Chạy! Chạy đi!",
+      "detail": "(Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)"
+    },
+    {
+      "title": "ありがち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {有り勝ち} • - {有りがち}",
+      "detail": "- {frequent} , thường xuyên, hay xảy ra, có luôn, nhanh (mạch đập)[fri'kwent], hay lui tới; hay ở"
+    },
+    {
+      "title": "いただく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戴く} • - {頂く}",
+      "detail": "- {receive} , nhận, lĩnh, thu, tiếp, tiếp đón, tiếp đãi, kết nạp (ai vào một tổ chức), tiếp thu, tiếp nhận (một đề nghị...), (pháp lý) chứa chấp (đồ gian), chứa đựng, đỡ, chịu, bị;"
+    },
+    {
+      "title": "いっていふへん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一定不変} • - {invariable} , không thay đổi, cố định, (toán học) không đổi, cái không thay đổi, cái cố định",
+      "detail": "- {permanent} , lâu dài, lâu bền, vĩnh cửu, thường xuyên, thường trực; cố định"
+    },
+    {
+      "title": "いつまでも",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {何時までも} • - {forever} , mãi mãi, vĩnh viễn",
+      "detail": "- {for good}"
+    },
+    {
+      "title": "いつもの",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {何時もの} • - {usual} , thường, thông thường, thường lệ, thường dùng, dùng quen",
+      "detail": "- {habitual} , thường, thường lệ, quen thuộc, thường dùng, quen thói, thường xuyên, nghiện nặng"
+    },
+    {
+      "title": "うがつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {穿つ} • - {drill} , (kỹ thuật) mũi khoan; máy khoan, (động vật học) ốc khoan, khoan, (quân sự) sự tập luyện, (nghĩa bóng) kỷ luật chặt chẽ; sự rèn luyện thường xuyên, rèn luyện, l",
+      "detail": "- {bore} , lỗ khoan (dò mạch mỏ), nòng (súng); cỡ nòng (súng), khoan đào, xoi, lách qua, chèn (một con ngựa khác) ra khỏi vòng đua (đua ngựa), thò cổ ra (ngựa), việc chán ngắt, việ"
+    },
+    {
+      "title": "うけとめる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {受け止める} • - {catch} , sự bắt, sự nắm lấy; cái bắt, cái vồ, cái chộp, sự đánh cá; mẻ cá, nhiều người bị bắt, vật bị túm được; mồi ngon đáng để bẫy; món bở, cái gài, cái móc, cái t",
+      "detail": "- {stop the blow}"
+    },
+    {
+      "title": "うけとる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {受け取る} • - {receive} , nhận, lĩnh, thu, tiếp, tiếp đón, tiếp đãi, kết nạp (ai vào một tổ chức), tiếp thu, tiếp nhận (một đề nghị...), (pháp lý) chứa chấp (đồ gian), chứa đựng, đỡ",
+      "detail": "- {get} , được, có được, kiếm được, lấy được, nhận được, xin được, hỏi được, tìm ra, tính ra, mua, học (thuộc lòng), mắc phải, (thông tục) ăn, bắt được (cá, thú rừng...); đem về, t"
+    },
+    {
+      "title": "えいえん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永遠} • - {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch",
+      "detail": "- {perpetuity} , tính chất vĩnh viễn, vật sở hữu vĩnh viễn; địa vị vĩnh viễn, lợi tức hưởng suốt đời"
+    },
+    {
+      "title": "えいせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {衛星} • - {satellite} , vệ tinh; vệ tinh nhân tạo, người tuỳ tùng, người hầu; tay sai, nước chư hầu ((thường) satellite state), (định ngữ) thứ yếu",
+      "detail": "- {永世}"
+    },
+    {
+      "title": "えいぞく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永続} • - {permanence} , sự lâu dài, sự lâu bền, sự vĩnh cửu, sự thường xuyên, sự thường trực; sự cố định, tính lâu dài, tính lâu bền, tính vĩnh cửu, tính thường xuyên; tính cố đị",
+      "detail": "- {continuation} , sự tiếp tục, sự làm tiếp, sự chấp, sự ghép, sự mở rộng, sự kéo dài thêm; phần tiếp thêm, phần mở rộng thêm, (số nhiều) ghệt, xà cạp; (từ lóng) quần dài"
+    },
+    {
+      "title": "えいぞくせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永続性} • - {persistent} , kiên gan, bền bỉ, khăng khăng, khư khư, cố chấp, ngoan cố, dai dẳng, (sinh vật học) bền, không rụng (lá, sừng, lông)",
+      "detail": "- {permanence} , sự lâu dài, sự lâu bền, sự vĩnh cửu, sự thường xuyên, sự thường trực; sự cố định, tính lâu dài, tính lâu bền, tính vĩnh cửu, tính thường xuyên; tính cố định, cái l"
+    },
+    {
+      "title": "えいそん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永存} • - {durability} , tính bền, tính lâu bền",
+      "detail": "- {permanence} , sự lâu dài, sự lâu bền, sự vĩnh cửu, sự thường xuyên, sự thường trực; sự cố định, tính lâu dài, tính lâu bền, tính vĩnh cửu, tính thường xuyên; tính cố định, cái l"
+    },
+    {
+      "title": "えいぞん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永存} • - {durability} , tính bền, tính lâu bền",
+      "detail": "- {permanence} , sự lâu dài, sự lâu bền, sự vĩnh cửu, sự thường xuyên, sự thường trực; sự cố định, tính lâu dài, tính lâu bền, tính vĩnh cửu, tính thường xuyên; tính cố định, cái l"
+    },
+    {
+      "title": "えいたい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {永代} • - {permanence} , sự lâu dài, sự lâu bền, sự vĩnh cửu, sự thường xuyên, sự thường trực; sự cố định, tính lâu dài, tính lâu bền, tính vĩnh cửu, tính thường xuyên; tính cố đị",
+      "detail": "- {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch"
+    },
+    {
+      "title": "おもおもしい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {重々しい} • - {重重しい}",
+      "detail": "- {frequently} , thường xuyên"
+    },
+    {
+      "title": "かう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {買う} • - {buy} , mua, (nghĩa bóng) trã bằng giá; đạt được, được (cái gì bằng một sự hy sinh nào đó), mua chuộc, đút lót, hối lộ (ai), mua lại (cái gì mình đã bán đi), mua trữ, mu",
+      "detail": "- {支う}"
+    },
+    {
+      "title": "かぎりない",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {限り無い} • - {限りない}",
+      "detail": "- {eternal} , tồn tại, đời đời, vĩnh viễn, bất diệt, (thông tục) không ngừng, thường xuyên, thượng đế, (xem) triangle"
+    },
+    {
+      "title": "かさねがさね",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {重ね重ね} • - {frequently} , thường xuyên",
+      "detail": "- {sincerely} , thành thật, thật thà, ngay thật, chân thành, thành khẩn, (xem) yours"
+    },
+    {
+      "title": "かへん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {佳篇} • - {佳編}",
+      "detail": "- {outstanding poem}"
+    },
+    {
+      "title": "かれ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {彼} • - {he} , nó, anh ấy, ông ấy... (chỉ người và động vật giống đực), đàn ông; con đực, (định ngữ) đực (động vật)",
+      "detail": "- {boyfriend} , bạn trai (đi lại thường xuyên với một cô gái, một chị phụ nữ)"
+    },
+    {
+      "title": "かれし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {彼氏} • - {boyfriend} , bạn trai (đi lại thường xuyên với một cô gái, một chị phụ nữ)",
+      "detail": ""
+    },
+    {
+      "title": "かわりなく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {変わりなく} • - {変わり無く}",
+      "detail": "- {unchangeably} , xem unchangeable"
+    },
+    {
+      "title": "きそくただしい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {規則正しい} • - {regular} , đều đều, không thay đổi; thường lệ, cân đối, đều, đều đặn, trong biên chế, chuyên nghiệp, chính quy, hợp thức; (ngôn ngữ học) có (theo đúng) quy tắc, quy ",
+      "detail": "- {systematic} , có hệ thống, có phương pháp"
+    },
+    {
+      "title": "きそくてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {規則的} • - {systematic} , có hệ thống, có phương pháp",
+      "detail": "- {regular} , đều đều, không thay đổi; thường lệ, cân đối, đều, đều đặn, trong biên chế, chuyên nghiệp, chính quy, hợp thức; (ngôn ngữ học) có (theo đúng) quy tắc, quy củ, đúng mực"
+    },
+    {
+      "title": "きたえる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鍛える} • - {forge} , lò rèn; xưởng rèn, lò luyện kim, xưởng luyện kim, rèn (dao, móng ngựa...), giả mạo (chữ ký...); bịa (chuyện), làm nghề rèn, rèn, giả mạo; phạm tội giả mạo (ch",
+      "detail": "- {drill} , (kỹ thuật) mũi khoan; máy khoan, (động vật học) ốc khoan, khoan, (quân sự) sự tập luyện, (nghĩa bóng) kỷ luật chặt chẽ; sự rèn luyện thường xuyên, rèn luyện, luyện tập,"
+    },
+    {
+      "title": "きっする",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {喫する} • - {take} , sự cầm, sự nắm, sự lấy, chầu, mẻ (số lượng săn được, câu được, bắt được), tiền thu (trong buổi hoà nhạc, diễn kịch), (điện ảnh) cảnh quay (vào phim), cầm, nắm,",
+      "detail": "- {drink} , đồ uống, thức uống, rượu mạnh ((cũng) strong drink), hớp, ngụm; cốc, ly (rượu, nước giải khát), thói rượu chè, thói nghiện rượu, (hàng không),  (từ lóng) biển, uống (rư"
+    },
+    {
+      "title": "きまって",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {決まって} • - {always} , luôn luôn, lúc nào cũng, bao giờ cũng, mãi mãi, hoài, đôi khi, đôi lúc, thỉnh thoảng",
+      "detail": "- {without fail}"
+    },
+    {
+      "title": "きょうかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {胸間} • - {chest} , rương, hòm, tủ, két, tủ com mốt ((cũng) chest of drawers), ngực, nói hết điều gì ra không để bụng",
+      "detail": "- {breast} , ngực, vú, (nghĩa bóng) lòng, tâm trạng, tình cảm, (nghĩa bóng) nguồn nuôi sống, cái diệp (ở cái cày), (ngành mỏ) gương lò, trẻ còn ẵm ngửa, thú nhận, thú lỗi, nhận tội"
+    },
+    {
+      "title": "きょうと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {教徒} • - {believer} , người tin, tín đồ",
+      "detail": "- {adherent} /əd'hiərə/, người gia nhập đảng, đảng viên, môn đồ, người trung thành, người ủng hộ (học thuyết...), dính chặt, bám chặt, dính liền với, có quan hệ chặt chẽ với"
+    },
+    {
+      "title": "きり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {霧} • - {fog} , cỏ mọc lại, cỏ để mọc dài không cắt (về mùa đông), để cho cỏ mọc lại ở (một mảnh đất), cho (súc vật) ăn cỏ mọc lại, sương mù, màn khói mờ, màn bụi mờ, tình trạng ",
+      "detail": "- {mist} , sương mù, màn, màn che, mù sương, che mờ"
+    },
+    {
+      "title": "くりぬく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {刳貫く} • - {刳り貫く}",
+      "detail": "- {刳り抜く}"
+    },
+    {
+      "title": "くり抜く",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {くりぬく} • - {gouge out}",
+      "detail": "- {excavate} , đào, khai quật"
+    },
+    {
+      "title": "ぐんじくんれん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {軍事訓練} • - {military exercise}",
+      "detail": "- {drill} , (kỹ thuật) mũi khoan; máy khoan, (động vật học) ốc khoan, khoan, (quân sự) sự tập luyện, (nghĩa bóng) kỷ luật chặt chẽ; sự rèn luyện thường xuyên, rèn luyện, luyện tập,"
+    },
+    {
+      "title": "けいえい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {継泳} • - {swimming relay}",
+      "detail": "- {警衛}"
+    },
+    {
+      "title": "けっきんしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {欠勤者} • - {absentee} , người vắng mặt, người đi vắng, người nghỉ, địa chủ không ở thường xuyên tại nơi có ruộng đất",
+      "detail": ""
+    },
+    {
+      "title": "けっせきしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {欠席者} • - {absentee} , người vắng mặt, người đi vắng, người nghỉ, địa chủ không ở thường xuyên tại nơi có ruộng đất",
+      "detail": ""
+    },
+    {
+      "title": "げんさいききん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {減債基金} • - {amortization fund}",
+      "detail": "- {sinking fund} , (Econ) Quỹ dự phòng hoàn trả.+ Phần quỹ thường xuyên để riêng nhằm mục đích để trả nợ, hoặc để khấu hao phần vốn nằm trong thiết bị."
+    },
+    {
+      "title": "こうきゅう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {後宮} • - {inner palace (reserved for women)}",
+      "detail": "- {harem} , hậu cung"
+    },
+    {
+      "title": "こうきゅうてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {恒久的} • - {permanent} , lâu dài, lâu bền, vĩnh cửu, thường xuyên, thường trực; cố định",
+      "detail": "- {perpetual} , vĩnh viễn, bất diệt, không ngừng, suốt đời, chung thân, (thông tục) luôn, suốt"
+    },
+    {
+      "title": "ごうしき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {合式} • - {formal} , hình thức, theo nghi lễ, theo thể thức, theo nghi thức, theo thủ tục; trang trọng, đúng lễ thói, đúng luật lệ, ngay hàng thẳng lối, chiếu lệ có tính chất hình",
+      "detail": "- {regular} , đều đều, không thay đổi; thường lệ, cân đối, đều, đều đặn, trong biên chế, chuyên nghiệp, chính quy, hợp thức; (ngôn ngữ học) có (theo đúng) quy tắc, quy củ, đúng mực"
+    },
+    {
+      "title": "こうそう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {高層} • - {upper} , trên, cao, thượng, (địa lý,địa chất) muộn, mặc ngoài, khoác ngoài (áo), mũ giày, (số nhiều) ghệt, (thông tục) nghèo xác nghèo x; không một xu dính túi",
+      "detail": "- {香草}"
+    },
+    {
+      "title": "こうほう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {航法} • - {sailing} , sự đi thuyền, chuyến đi xa thường xuyên, sự khởi hành đi xa của một con tàu",
+      "detail": "- {navigation} , nghề hàng hải, sự đi biển, sự đi sông, tàu bè qua lại"
+    },
+    {
+      "title": "こていされた",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {固定された} • - {stationary} , đứng ở một chỗ, không di chuyển, tĩnh lại, dừng, không mang đi được, để một chỗ, đứng, không thay đổi, (y học) không lan ra các nơi khác (bệnh), người ",
+      "detail": "- {fixed} , đứng yên, bất động, cố định, được bố trí trước, (từ Mỹ,nghĩa Mỹ) mọi người đã có đẻ cái cần thiết"
+    },
+    {
+      "title": "さいさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {再々} • - {再再}",
+      "detail": "- {often} , thường, hay, luôn, năng"
+    },
+    {
+      "title": "さんぱつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {散発} • - {sporadic} , rời rạc, lác đác, thỉnh thoảng, không thường xuyên",
+      "detail": "- {scattering} , số lượng những thứ được tung rắc"
+    },
+    {
+      "title": "さんぱつてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {散発的} • - {sporadic} , rời rạc, lác đác, thỉnh thoảng, không thường xuyên",
+      "detail": ""
+    },
+    {
+      "title": "しきりに",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {頻りに} • - {frequently} , thường xuyên",
+      "detail": "- {repeatedly} , lặp đi lặp lại nhiều lần"
+    },
+    {
+      "title": "しげしげと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {繁繁と} • - {frequently} , thường xuyên",
+      "detail": "- {(staring) fixedly}"
+    },
+    {
+      "title": "しばしば",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {屡} • - {屡屡}",
+      "detail": "- {屡々}"
+    },
+    {
+      "title": "しゅうこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {舟航} • - {boating} , sự đi chơi bằng thuyền, cuộc đi chơi bằng thuyền",
+      "detail": "- {sailing} , sự đi thuyền, chuyến đi xa thường xuyên, sự khởi hành đi xa của một con tàu"
+    },
+    {
+      "title": "しゅうれん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {聚斂} • - {(levying of a) heavy taxation}",
+      "detail": "- {収斂}"
+    },
+    {
+      "title": "しゅっこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {出校} • - {going or leaving school}",
+      "detail": "- {出向}"
+    },
+    {
+      "title": "しゅっぱん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {出版} • - {publication} , sự công bố, sự xuất bản (sách); sách báo xuất bản",
+      "detail": "- {出帆}"
+    },
+    {
+      "title": "しゅつどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {出動} • - {sailing} , sự đi thuyền, chuyến đi xa thường xuyên, sự khởi hành đi xa của một con tàu",
+      "detail": "- {marching}"
+    },
+    {
+      "title": "じゅんかい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {巡回} • - {going around}",
+      "detail": "- {patrol} , đội tuần tra; việc tuần tra, (quân sự) cuộc bay tác chiến thường xuyên, đi tuần tra"
+    },
+    {
+      "title": "じゅんこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {遵行} • - {obedience} , sự nghe lời, sự vâng lời; sự tuân lệnh, sự tuân theo, sự phục tùng, (tôn giáo) khu vực quản lý, khu vực quyền hành, vâng lệnh, theo lệnh, sự bảo sao nghe v",
+      "detail": "- {順行}"
+    },
+    {
+      "title": "じょうしゅうてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {常習的} • - {habitual} , thường, thường lệ, quen thuộc, thường dùng, quen thói, thường xuyên, nghiện nặng",
+      "detail": ""
+    },
+    {
+      "title": "じょうせつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {常設} • - {standing (thing, in place)}",
+      "detail": "- {permanent} , lâu dài, lâu bền, vĩnh cửu, thường xuyên, thường trực; cố định"
+    },
+    {
+      "title": "じょうち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上智} • - {Sophi(University)}",
+      "detail": "- {supreme wisdom}"
+    },
+    {
+      "title": "あお",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {青} • - {blue} , xanh, mặc quần áo xanh, (thông tục) chán nản, thất vọng, hay chữ (đàn bà), tục tĩu (câu chuyện), (chính trị) (thuộc) đảng Tô rõi rệu 1 chĩu phĩu uống say mèm, uố",
+      "detail": "- {green} , xanh lá cây, (màu) lục, xanh; tươi, đầy sức sống; thanh xuân, chưa có kinh nghiệm, mới vào nghề; thơ ngây, cả tin, tái xanh, tái ngắt (nước da), (nghĩa bóng) ghen, ghen"
+    },
+    {
+      "title": "あおい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {青い} • - {蒼い}",
+      "detail": "- {碧い}"
+    },
+    {
+      "title": "あおいろ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {青色} • - {blue} , xanh, mặc quần áo xanh, (thông tục) chán nản, thất vọng, hay chữ (đàn bà), tục tĩu (câu chuyện), (chính trị) (thuộc) đảng Tô rõi rệu 1 chĩu phĩu uống say mèm, u",
+      "detail": ""
+    },
+    {
+      "title": "あがり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上がり} • - {ascent} , sự trèo lên, sự đi lên, sự lên, sự đi ngược lên (dòng sông...), con đường đi lên, đường dốc; bậc cầu thang đi lên",
+      "detail": "- {rise} , sự lên, sự đưa lên, sự kéo lên, sự dâng; lên, sự tăng lên, sự tăng lương, sự thăng (cấp bậc), sự tiến lên (địa vị xã hội...), sự nổi lên để đớp mồi (cá), sự trèo lên, sự"
+    },
+    {
+      "title": "あきなう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {商う} • - {sell} , (thực vật học) sự làm thất vọng, (từ Mỹ,nghĩa Mỹ) vố chơi khăm; sự đánh lừa, bán (hàng hoá); chuyên bán, phản bội, bán, bán rẻ (nước, lương tâm), (từ lóng) làm ",
+      "detail": "- {handle} , cán, tay cầm, móc quai, (nghĩa bóng) điểm người ta có thể lợi dụng được, chức tước, danh hiệu, (thông tục) mất bình tĩnh, không tự chủ được nữa, thình lình nổi nóng,(đ"
+    },
+    {
+      "title": "あきらか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明らか} • - {obvious} , rõ ràng, rành mạch, hiển nhiên",
+      "detail": "- {evident} , hiển nhiên, rõ rệt"
+    },
+    {
+      "title": "あくまでも",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {飽く迄も} • - {the last}",
+      "detail": "- {persistency} , tính kiên gan, tính bền bỉ, tính cố chấp; tính ngoan cố, tính dai dẳng"
+    },
+    {
+      "title": "あげて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {挙げて} • - {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng ngư",
+      "detail": "- {whole} , bình an vô sự, không suy suyển, không hư hỏng, đầy đủ, nguyên vẹn, nguyên chất, trọn vẹn, toàn bộ, (từ cổ,nghĩa cổ) khoẻ mạnh, toàn tâm toàn ý làm việc gì, toàn bộ, tất"
+    },
+    {
+      "title": "あざやか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鮮やか} • - {vivid} , chói lọi, sặc sỡ (màu sắc, ánh sáng), đầy sức sống (người), sinh động, mạnh mẽ, sâu sắc",
+      "detail": "- {clear} , trong, trong trẻo, trong sạch, sáng sủa, dễ hiểu, thông trống, không có trở ngại (đường xá), thoát khỏi, giũ sạch, trang trải hết, trọn vẹn, toàn bộ, đủ, tròn, trọn, ch"
+    },
+    {
+      "title": "あしらう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {arrange} , sắp xếp, sắp đặt, sửa soạn, thu xếp; chuẩn bị, dàn xếp, hoà giải (một cuộc cãi nhau...), cải biên, soạn lại, (toán học) chỉnh hợp, (kỹ thuật) lắp ráp, (quân sự) sắp x",
+      "detail": "- {handle} , cán, tay cầm, móc quai, (nghĩa bóng) điểm người ta có thể lợi dụng được, chức tước, danh hiệu, (thông tục) mất bình tĩnh, không tự chủ được nữa, thình lình nổi nóng,(đ"
+    },
+    {
+      "title": "あだうち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {仇討ち} • - {vengeance} , sự trà thù, sự báo thù, (thông tục) hoàn toàn; không sai, dữ dội; ở mức độ cao hơn là mong đợi",
+      "detail": "- {revenge} , sự trả thù; hành động trả thù; ý muốn trả thù; mối thù hằn, (thể dục,thể thao) trận đấu gỡ, trả thù, báo thù, rửa hận"
+    },
+    {
+      "title": "あたま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {頭} • - {head} , cái đầu (người, thú vật), người, đầu người; (số nhiều không đổi) con (vật nuôi), đầu (vật nuôi), đầu óc, trí nhớ; năng khiếu, tài năng, (thông tục) chứng nhức đầ",
+      "detail": ""
+    },
+    {
+      "title": "あつかう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {扱う} • - {handle} , cán, tay cầm, móc quai, (nghĩa bóng) điểm người ta có thể lợi dụng được, chức tước, danh hiệu, (thông tục) mất bình tĩnh, không tự chủ được nữa, thình lình nổ",
+      "detail": "- {deal with}"
+    },
+    {
+      "title": "あつみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {厚味} • - {厚み}",
+      "detail": "- {thickness} , độ dày, bề dày, tình trạng đục, trạng thái không trong; trạng thái đặc, trạng thái sền sệt (của nước, rượu, cháo...), tính dày đặc, tính rậm rạp, tính ngu đần, tính"
+    },
+    {
+      "title": "あなぼこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {穴凹} • - {hole} , lỗ, lỗ thủng; lỗ trống; lỗ khoan, lỗ đáo; lỗ đặt bóng (trong một số trò chơi), chỗ sâu, chỗ trũng (ở dòng suối); hố, hang (chuột, chồn...), túp lều tồi tàn, nhà",
+      "detail": "- {hollow} , rỗng, trống rỗng, đói meo (bụng), hõm vào, lõm vào, trũng sâu hoắm, ốm ốm, rỗng (âm thanh), rỗng tuếch, giả dối, không thành thật, cuộc đua uể oải, hoàn toàn, chỗ rống"
+    },
+    {
+      "title": "あのう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {say} , (từ hiếm,nghĩa hiếm) vải chéo, lời nói, tiếng nói; dịp nói; quyền ăn nói (quyền tham gia quyết định về một vấn đề), tuyên bố; hứa hẹn; tiên đoán, đồn, diễn đạt, viện ta l",
+      "detail": "- {errr}"
+    },
+    {
+      "title": "あますところなく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {余す所無く} • - {fully} , đầy đủ, hoàn toàn",
+      "detail": "- {thoroughly} , hoàn toàn, hoàn hảo, hết mực, hết sức, rất"
+    },
+    {
+      "title": "あめつち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {天地} • - {heaven and earth}",
+      "detail": "- {the universe}"
+    },
+    {
+      "title": "あらゆる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {有らゆる} • - {凡ゆる}",
+      "detail": "- {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng người một, tấ"
+    },
+    {
+      "title": "あらんかぎり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {有らん限り} • - {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng n",
+      "detail": "- {as much as possible}"
+    },
+    {
+      "title": "あるへいとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {有平糖} • - {toffee} , kẹo bơ cứng, (thông tục) không một tí nào, hoàn toàn không",
+      "detail": ""
+    },
+    {
+      "title": "あわせて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {併せて} • - {collectively} , chung, tập thể",
+      "detail": "- {altogether} , hoàn toàn, hầu, nhìn chung, nói chung; nhìn toàn bộ, cả thảy, tất cả, (an altogether) toàn thể, toàn bộ, (the altogether) (thông tục) người mẫu khoả thân (để vẽ..."
+    },
+    {
+      "title": "あわだてる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {泡立てる} • - {beat} , sự đập; tiếng đập, khu vực đi tuần (của cảnh sát); sự đi tuần, (thông tục) cái trội hơn hẳn, cái vượt hơn hẳn, (âm nhạc) nhịp, nhịp đánh (của người chỉ huy dà",
+      "detail": "- {whip} , roi, roi da, người đánh xe ngựa, người phụ trách chó (khi đi săn) ((cũng) whipper,in), nghị viên phụ trách tổ chức (của nhóm nghị sĩ của một đng trong nghị viện Anh); gi"
+    },
+    {
+      "title": "あんしょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗証} • - {code} , bộ luật, luật, điều lệ, luật lệ, quy tắc; đạo lý (của một xã hội, của một giai cấp), mã, mật mã, viết bằng mã, viết bằng mật mã (bức điện)",
+      "detail": "- {cipher} , số không, số zêrô, người vô giá trị, người tầm thường; vật vô giá trị, vật tầm thường, chữ số A,rập, mật mã, chữ viết lồng nhau, hoàn toàn là một con số không, hoàn to"
+    },
+    {
+      "title": "あんもく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗黙} • - {tacit} , ngầm, không nói ra",
+      "detail": "- {implicit} , ngấm, ngấm ngầm; ẩn tàng, hoàn toàn tuyệt đối, (toán học) ẩn"
+    },
+    {
+      "title": "いい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {伊井} • - {that one}",
+      "detail": "- {Italy}"
+    },
+    {
+      "title": "いいつける",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {言い付ける} • - {言いつける}",
+      "detail": "- {tell} , nói, nói với, nói lên, nói ra, nói cho biết, bảo, chỉ cho, cho biết, biểu thị, biểu lộ, tỏ, kể, thuật lại, xác định, phân biệt, khẳng định, cả quyết, biết, tiết lộ, phát"
+    },
+    {
+      "title": "いう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {謂う} • - {is referred as...}",
+      "detail": "- {is called...}"
+    },
+    {
+      "title": "いかめしい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {厳しい} • - {厳めしい}",
+      "detail": "- {severe} , khắc khe, gay gắt (trong thái độ, cách cư xử), rất xấu, rất mãnh liệt, rất gay go, khốc liệt, dữ dội, đòi hỏi kỹ năng, đòi hỏi khả năng rất cao, đòi hỏi tính kiên nhẫn"
+    },
+    {
+      "title": "いきあたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {行き当たる} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng,",
+      "detail": "- {run into} , chạy vào trong, mắc vào, rơi vào, va phải, đụng phải, hoà hợp với nhau; đổi thành, biến thành, ngẫu nhiên gặp, đạt tới"
+    },
+    {
+      "title": "いきじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {意気地} • - {self-respect} , lòng tự trọng, thái độ tự trọng, tư cách đứng đắn",
+      "detail": "- {self-confidence} , sự tự tin; lòng tự tin"
+    },
+    {
+      "title": "いきづまり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {行き詰り} • - {行詰り}",
+      "detail": "- {行き詰まり}"
+    },
+    {
+      "title": "いくじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {育児} • - {childcare}",
+      "detail": "- {nursing} , sự chăm sóc bệnh nhân, sự điều dưỡng"
+    },
+    {
+      "title": "いけない",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {must not do} • - {bad} , xấu, tồi, dở, ác, bất lương, xấu, có hại cho, nguy hiểm cho, nặng, trầm trọng, ươn, thiu, thối, hỏng, khó chịu, (thông tục) đồ bất lương, kẻ thành tích ",
+      "detail": "- {wrong} , xấu, không tốt, tồi, trái, ngược, sai, không đúng, lầm; trái lý, sai trái, không ổn, (xem) side, (xem) box, có ý nghĩ hoàn toàn lầm; có cảm tưởng hoàn toàn lầm, (thể dụ"
+    },
+    {
+      "title": "いさぎよい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {潔い} • - {manly} , có tính chất đàn ông; có đức tính đàn ông; hùng dũng, mạnh mẽ, can đảm, kiên cường, có vẻ đàn ông (đàn bà), hợp với đàn ông (đồ dùng)",
+      "detail": "- {sportsmanlike} , xứng đáng với một nhà thể thao, hợp với nhà thể thao, đúng là một người có tinh thần thượng võ, đúng là một người thẳng thắn, đúng là một người trung thực; đúng"
+    },
+    {
+      "title": "いじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {維持} • - {maintenance} , sự giữ, sự duy trì; sự bảo vệ, sự bảo quản, sự nuôi, sự cưu mang",
+      "detail": "- {preservation} , sự giữ, sự gìn giữ, sự bảo quản, sự bảo tồn, sự duy trì, sự giữ để lâu (thức ăn, quả thịt...) (bằng cách đóng hộp, ướp muối, nấu thành mứt...), (hoá học) sự giữ "
+    },
+    {
+      "title": "いじいじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {reserved} , dành, dành riêng, dành trước, kín đáo; dè dặt, giữ gìn, dự bị, dự trữ • - {timid} , rụt rè, nhút nhát, bẽn lẽn, e lệ",
+      "detail": "- {servile} , (thuộc) người nô lệ; như người nô lệ, nô lệ, hoàn toàn lệ thuộc; hèn hạ, đê tiện"
+    },
+    {
+      "title": "いたらない",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {至らない} • - {imperfect} , không hoàn hảo, không hoàn chỉnh, không hoàn toàn, chưa hoàn thành, còn dở dang, (ngôn ngữ học) (thuộc) thời quá khứ chưa hoàn thành, (ngôn ngữ học) thời",
+      "detail": "- {incompetent} , thiếu khả năng, thiếu trình độ kém cỏi, bất tài, (pháp lý) không đủ thẩm quyền; không có thẩm quyền; không có giá trị pháp lý, (từ Mỹ,nghĩa Mỹ) người không đủ khả"
+    },
+    {
+      "title": "いちじゅん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一旬} • - {ten days}",
+      "detail": "- {一巡}"
+    },
+    {
+      "title": "いっさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一切} • - {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng ngườ",
+      "detail": "- {everything} , mọi vật, tất cả, mọi cái, tất cả mọi thứ, cái quan trọng bậc nhất, điều quan trọng bậc nhất"
+    },
+    {
+      "title": "いっさいがっさい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一切合切} • - {一切合財}",
+      "detail": "- {any and every thing}"
+    },
+    {
+      "title": "いっしき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一色} • - {one color}",
+      "detail": "- {one article}"
+    },
+    {
+      "title": "いっそく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {逸足} • - {fast runner}",
+      "detail": "- {excellence} , sự trội hơn, sự xuất sắc, sự ưu tú; tính ưu tú, điểm trội, sở trường"
+    },
+    {
+      "title": "いっぱい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一杯} • - {cup of}",
+      "detail": "- {drink} , đồ uống, thức uống, rượu mạnh ((cũng) strong drink), hớp, ngụm; cốc, ly (rượu, nước giải khát), thói rượu chè, thói nghiện rượu, (hàng không),  (từ lóng) biển, uống (rư"
+    },
+    {
+      "title": "いっぱつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一発} • - {one shot} , tạp chí một số (chỉ ra một số về một chuyên đề, về một danh nhân...), buổi biểu diễn duy nhất, lần ra mắt duy nhất (của một diễn viên ở sân khấu, trong phim",
+      "detail": "- {round} , tròn, tròn, chẵn, (từ Mỹ,nghĩa Mỹ) khứ hồi, theo vòng tròn, vòng quanh, thẳng thắn, chân thật, nói không úp mở, sang sảng, vang (giọng), lưu loát, trôi chảy (văn), nhan"
+    },
+    {
+      "title": "いっぱん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一斑} • - {spot (glimpse, outline)}",
+      "detail": "- {一半}"
+    },
+    {
+      "title": "いっぽんとる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一本取る} • - {beat} , sự đập; tiếng đập, khu vực đi tuần (của cảnh sát); sự đi tuần, (thông tục) cái trội hơn hẳn, cái vượt hơn hẳn, (âm nhạc) nhịp, nhịp đánh (của người chỉ huy dà",
+      "detail": "- {gain point}"
+    },
+    {
+      "title": "いつに",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一に} • - {solely} , duy nhất, độc nhất",
+      "detail": "- {entirely} , toàn bộ, toàn vẹn, trọn vẹn; hoàn toàn"
+    },
+    {
+      "title": "いどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {移動} • - {removal} , việc dời đi, việc di chuyển; sự dọn (đồ đạc...), sự dọn nhà, sự đổi chỗ ở, sự tháo (lốp xe...), sự cách chức (viên chức), sự tẩy trừ (thói tham nhũng, sự loạ",
+      "detail": "- {migration} , sự di trú, sự chuyển trường (từ trường đại học này sang trường đại học khác), đoàn người di trú; bầy chim di trú"
+    },
+    {
+      "title": "いやしくも",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {苟も} • - {any} , một, một (người, vật) nào đó (trong câu hỏi), tuyệt không, không tí nào (ý phủ định), bất cứ (ý khẳng định), một, một người nào đó, một vật nào đó (trong câu hỏi",
+      "detail": "- {at all}"
+    },
+    {
+      "title": "いろうなく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {遺漏なく} • - {complete} , đầy đủ, trọn vẹn, hoàn toàn, hoàn thành, xong, (từ cổ,nghĩa cổ) hoàn toàn, toàn diện (người), hoàn thành, làm xong, làm đầy đủ, bổ sung, làm cho trọn vẹn;",
+      "detail": "- {without omission}"
+    },
+    {
+      "title": "いわく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {曰く} • - {say} , (từ hiếm,nghĩa hiếm) vải chéo, lời nói, tiếng nói; dịp nói; quyền ăn nói (quyền tham gia quyết định về một vấn đề), tuyên bố; hứa hẹn; tiên đoán, đồn, diễn đạt, ",
+      "detail": "- {reason} , lý do, lẽ, lý trí, lý tính, lẽ phải, lý, sự vừa phải, sự suy luận, suy lý, lý luận, tranh luận, cãi lý, cãi lẽ, dùng lý lẽ để thuyết phục, (+ out) suy ra, luận ra, ngh"
+    },
+    {
+      "title": "いんち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {引致} • - {arrest} , sự bắt giữ, sự ngừng lại, sự chặn lại, sự hãm lại, (pháp lý) sự hoãn thi hành, bắt giữ, làm ngừng lại, chặn lại, ngăn lại, hãm lại (máy đang chạy...), lôi cuố",
+      "detail": "- {custody} , sự coi sóc, sự chăm sóc, sự trông nom, sự canh giữ, sự bắt giam, sự giam cầm, giao ai cho nhà chức trách"
+    },
+    {
+      "title": "うえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上} • - {above} , trên đầu, trên đỉnh đầu, ở trên, trên thiên đường, lên trên; ngược dòng (sông); lên gác, trên, hơn, ở trên, quá, vượt, cao hơn, trên, hơn, lên mặt, phởn, bốc, ở",
+      "detail": "- {over} , trên; ở trên, trên khắp, ở khắp, hơn, trên, hơn, nhiều hơn, qua, sang, đến tận, (từ lóng) mê ai, phải lòng ai, say ai, từ bên này đến bên kia, bao quát, khó quá chúng tô"
+    },
+    {
+      "title": "うざい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {annoying} , làm trái ý, làm khó chịu, làm bực mình; chọc tức, quấy rầy, làm phiền • - {strict} , chính xác, đúng, nghiêm ngặt, nghiêm khắc; nghiêm chỉnh, hoàn toàn, thật sự",
+      "detail": ""
+    },
+    {
+      "title": "うざったい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {annoying} , làm trái ý, làm khó chịu, làm bực mình; chọc tức, quấy rầy, làm phiền • - {strict} , chính xác, đúng, nghiêm ngặt, nghiêm khắc; nghiêm chỉnh, hoàn toàn, thật sự",
+      "detail": ""
+    },
+    {
+      "title": "うちだす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {打ち出す} • - {begin} /bi'gæn/; begun /bi'gʌn/, bắt đầu, mở đầu, khởi đầu, bắt đầu nói, bắt đầu từ, bắt đầu làm (việc gì), trước hết là, đầu tiên là, (xem) world, bắt đầu tốt là làm",
+      "detail": "- {beat} , sự đập; tiếng đập, khu vực đi tuần (của cảnh sát); sự đi tuần, (thông tục) cái trội hơn hẳn, cái vượt hơn hẳn, (âm nhạc) nhịp, nhịp đánh (của người chỉ huy dàn nhạc), (v"
+    },
+    {
+      "title": "うつろ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {虚ろ} • - {空ろ}",
+      "detail": "- {blank} , để trống, để trắng (tờ giấy...), trống rỗng; ngây ra, không có thần (cái nhìn...), không nạp chì (đạn); giả, bối rối, lúng túng, hoàn toàn tuyệt đối, không vần (thơ), c"
+    },
+    {
+      "title": "あがりこむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上がり込む} • - {enter} , đi vào, (sân khấu) ra, tuyên bố tham dự (cuộc thi), đi vào (một nơi nào...); đâm (vào thịt...), gia nhập (quân đội...), bắt đầu luyện (chó ngựa), ghi (tên v",
+      "detail": "- {step in}"
+    },
+    {
+      "title": "あがる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上がる} • - {上る}",
+      "detail": "- {enter} , đi vào, (sân khấu) ra, tuyên bố tham dự (cuộc thi), đi vào (một nơi nào...); đâm (vào thịt...), gia nhập (quân đội...), bắt đầu luyện (chó ngựa), ghi (tên vào sổ, cuộc "
+    },
+    {
+      "title": "あこぎ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {阿漕ぎ} • - {阿漕}",
+      "detail": "- {greed} , tính tham lam, tính tham ăn, thói háu ăn"
+    },
+    {
+      "title": "あんていした",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {安定した} • - {steady} , vững, vững chắc, vững vàng, điều đặn, đều đều, kiên định, không thay đổi, vững vàng, bình tĩnh, điềm tĩnh, đứng đắn, chính chắn, hãy bình tĩnh, thôi, (hàng ",
+      "detail": "- {stable} , vững vàng; ổn định, kiên định, kiên quyết, (vật lý) ổn định, bền, chuồng (ngựa, bò, trâu...), đàn ngựa đua (ở một chuồng nào), (số nhiều) (quân sự) công tác ở chuồng n"
+    },
+    {
+      "title": "いいたてる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {言い立てる} • - {state} , trạng thái, tình trạng, địa vị xã hội, (thông tục) sự lo lắng, quốc gia, bang, nhà nước, chính quyền, sự phô trương sang trọng, sự trang trọng, sự trọng thể",
+      "detail": "- {insist} , cứ nhất định; khăng khăng đòi, cố nài, nhấn đi nhấn lại, nhấn mạnh (một điểm trong lập luận...); khẳng định tính chất chính nghĩa của sự nghiệp mình"
+    },
+    {
+      "title": "いいはる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {言い張る} • - {insist} , cứ nhất định; khăng khăng đòi, cố nài, nhấn đi nhấn lại, nhấn mạnh (một điểm trong lập luận...); khẳng định tính chất chính nghĩa của sự nghiệp mình",
+      "detail": "- {assert} , đòi (quyền lợi...), xác nhận, khẳng định, quả quyết, quyết đoán"
+    },
+    {
+      "title": "いし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {頤使} • - {having person under one's control}",
+      "detail": "- {倚子}"
+    },
+    {
+      "title": "いじゅう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {移住} • - {migration} , sự di trú, sự chuyển trường (từ trường đại học này sang trường đại học khác), đoàn người di trú; bầy chim di trú",
+      "detail": "- {immigration} , sự nhập cư, tổng số người nhập cư (trong một thời gian nhất định)"
+    },
+    {
+      "title": "いみん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {移民} • - {emigration} , sự di cư",
+      "detail": "- {immigration} , sự nhập cư, tổng số người nhập cư (trong một thời gian nhất định)"
+    },
+    {
+      "title": "いめい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {異名} • - {another name}",
+      "detail": "- {nickname} , tên hiệu; tên riêng; tên nhạo, tên giễu, đặt tên hiệu; đặt tên riêng; đặt tên giễu"
+    },
+    {
+      "title": "いよく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {意欲} • - {意慾}",
+      "detail": "- {will} , ý chí, chí, ý định, lòng, sự hăng say; sự quyết chí, sự quyết tâm, nguyện vọng, ý muốn; ý thích, (pháp lý) tờ di chúc, chúc thư, tỏ ý chí; có quyết chí, định, buộc, bắt "
+    },
+    {
+      "title": "いりょく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {意力} • - {will} , ý chí, chí, ý định, lòng, sự hăng say; sự quyết chí, sự quyết tâm, nguyện vọng, ý muốn; ý thích, (pháp lý) tờ di chúc, chúc thư, tỏ ý chí; có quyết chí, định, b",
+      "detail": "- {will power}"
+    },
+    {
+      "title": "いる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鋳る} • - {鑄る}",
+      "detail": "- {cast} , sự quăng, sự ném (lưới...); sự thả (neo...); sự gieo (súc sắc...), (nghĩa bóng) sự thử làm, sự cầu may, khoảng ném; tầm xa (của mũi tên), mồi và lưỡi câu; chỗ câu (câu c"
+    },
+    {
+      "title": "うたう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {謳う} • - {express} , người đưa thư hoả tốc, công văn hoả tốc, xe lửa tốc hành, xe nhanh, (từ Mỹ,nghĩa Mỹ) hàng gửi xe lửa tốc hành; tiền gửi hoả tốc, hãng (vận tải) tốc hành, sún",
+      "detail": "- {state} , trạng thái, tình trạng, địa vị xã hội, (thông tục) sự lo lắng, quốc gia, bang, nhà nước, chính quyền, sự phô trương sang trọng, sự trang trọng, sự trọng thể, sự huy hoà"
+    },
+    {
+      "title": "えんどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {沿道} • - {route} , tuyến đường, đường đi, ((cũng) raut) (quân sự) lệnh hành quân, gửi (hàng hoá) theo một tuyến đường nhất định",
+      "detail": "- {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải quyết; đư"
+    },
+    {
+      "title": "えんろ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {遠路} • - {long road}",
+      "detail": "- {journey} , cuộc hành trình (thường là bằng đường bộ), chặng đường đi, quâng đường đi (trong một thời gian nhất định), làm một cuộc hành trình"
+    },
+    {
+      "title": "おし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {押し} • - {push} , sự xô, sự đẩy; cú đẩy, sự thúc đẩy, sự giúp sức (ai tiến lên), (kiến trúc) sức đẩy lên, sức đỡ lên (của vòng...), cừ thọc đẩy (hòn bi,a), cú đấm, cú húc (bằng s",
+      "detail": "- {pressure} , sức ép, áp lực ((nghĩa đen) & (nghĩa bóng)), áp suất, sự đè nặng, sự ép buộc, sự thúc bách; cảnh quẩn bách, sự vội vã, sự cấp bách, sự gấp, sự khẩn cấp, (điện học) ứ"
+    },
+    {
+      "title": "おしつける",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {押し付ける} • - {押しつける}",
+      "detail": "- {press} , sự ép, sự nén, sự bóp, sự ấn, sự đông đúc, sự chen chúc; đám đông chen chúc, đám đông xô lấn, sự thúc ép, sự hối hả, sự tất bật, cuộc hỗn chiến, cuộc loạn đả (trong một"
+    },
+    {
+      "title": "おす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {押す} • - {push} , sự xô, sự đẩy; cú đẩy, sự thúc đẩy, sự giúp sức (ai tiến lên), (kiến trúc) sức đẩy lên, sức đỡ lên (của vòng...), cừ thọc đẩy (hòn bi,a), cú đấm, cú húc (bằng s",
+      "detail": "- {press} , sự ép, sự nén, sự bóp, sự ấn, sự đông đúc, sự chen chúc; đám đông chen chúc, đám đông xô lấn, sự thúc ép, sự hối hả, sự tất bật, cuộc hỗn chiến, cuộc loạn đả (trong một"
+    },
+    {
+      "title": "おまけ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {お負け} • - {御負け}",
+      "detail": "- {discount} , sự bớt, sự giảm, sự trừ (do trả tiền ngay hoặc trả tiền mặt), tiền bớt, tiền trừ, tiền chiết khấu, sự trừ hao (về mức độ xác thực của một câu chuyện, một bản tin...)"
+    },
+    {
+      "title": "おもい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思い} • - {想い}",
+      "detail": "- {thought} , sự suy nghĩ, sự ngẫm nghĩ, sự nghĩ ngợi, sự trầm tư, ý nghĩ, tư tưởng, ý, ý, kiến, ý định, ý muốn, sự lo lắng, sự bận tâm, sự quan tâm, một tí, một chút, nhanh như ch"
+    },
+    {
+      "title": "お負け",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {おまけ} • - {discount} , sự bớt, sự giảm, sự trừ (do trả tiền ngay hoặc trả tiền mặt), tiền bớt, tiền trừ, tiền chiết khấu, sự trừ hao (về mức độ xác thực của một câu chuyện, một b",
+      "detail": "- {prize} , giải thưởng, phầm thưởng, (nghĩa bóng) điều mong ước, ước vọng, giải xổ số; số trúng, (định ngữ) được giải, chiếm giải, (định ngữ), (mỉa mai) đại hạng, cực, đánh giá ca"
+    },
+    {
+      "title": "かかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {花冠} • - {coroll(of flower)}",
+      "detail": "- {garland} , vòng hoa, sự chiếu thẳng; sự giật giải đầu; giải thưởng, (từ cổ,nghĩa cổ) hợp tuyển (thơ, văn), trang trí bằng vòng hoa; đội vòng hoa, dùng làm vòng hoa"
+    },
+    {
+      "title": "かくじつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {隔日} • - {every other day}",
+      "detail": "- {確実}"
+    },
+    {
+      "title": "かくじつせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {確実性} • - {certainty} , điều chắc chắn, vật đã nắm trong tay, sự tin chắc, sự chắc chắn, chắc chắn không còn hồ nghi gì nữa, nhất định, chớ nên thả mồi bắt bóng",
+      "detail": ""
+    },
+    {
+      "title": "かくじつど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {確実度} • - {certainty} , điều chắc chắn, vật đã nắm trong tay, sự tin chắc, sự chắc chắn, chắc chắn không còn hồ nghi gì nữa, nhất định, chớ nên thả mồi bắt bóng",
+      "detail": ""
+    },
+    {
+      "title": "かくぜんたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {画然たる} • - {劃然たる}",
+      "detail": "- {distinct} , riêng, riêng biệt; khác biệt, dễ nhận, dễ thấy, rõ ràng, rõ rệt, dứt khoát, nhất định"
+    },
+    {
+      "title": "かちめ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {勝ち目} • - {chance} , sự may rủi, sự tình cờ, sự có thể, sự có khả năng, khả năng có thể, cơ hội, số phận, may ra có thể, cơ hội làm giàu, cơ hội để phất, tình cờ, ngẫu nhiên, tìn",
+      "detail": "- {odds} , sự chênh lệch; sự so le, sự khác nhau, sự xung đột, sự bất hoà, sự lợi thế, sự chấp (chơi cò, thể thao...), tỷ lệ (tiền cuộc), thế thì sao?, nhất định là anh ta sẽ làm v"
+    },
+    {
+      "title": "かっこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {各戸} • - {every house}",
+      "detail": "- {確固}"
+    },
+    {
+      "title": "かっこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {恰好} • - {格好}",
+      "detail": "- {shape} , hình, hình dạng, hình thù, sự thể hiện cụ thể, loại, kiểu, hình thức, sự sắp xếp, sự sắp đặt, bóng, bóng ma, khuôn, mẫu, thạch bỏ khuôn, thịt đông bỏ khuôn, các (đê) đô"
+    },
+    {
+      "title": "かっこたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {確乎たる} • - {sure} , chắc, chắc chắn, chắc chắn, có thể tin cậy được; cẩn thận, thật, xác thật, chắc chắn, nắm chắc, làm cho chắc chắn, chậm mà chắc, (từ Mỹ,nghĩa Mỹ),  (thông tục",
+      "detail": "- {firm} , hãng, công ty, chắc, rắn chắc, vững chắc; bền vững, nhất định không thay đổi, mạnh mẽ, kiên quyết, vững vàng, không chùn bước, trung thành, trung kiên, vững như bàn thạc"
+    },
+    {
+      "title": "かっぷ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {割賦} • - {allotment} , sự phân công, sự giao việc (phần việc); sự định dùng (một số tiền vào việc gì), sự chia phần, sự phân phối; sự định phần, phần được chia, phần được phân ph",
+      "detail": "- {quota} , phần (phải đóng góp hoặc được chia), chỉ tiêu"
+    },
+    {
+      "title": "かならず",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {必ず} • - {necessarily} , tất yếu, nhất thiết",
+      "detail": "- {certainly} , chắc, nhất định, hẳn thế, hẳn đi, hẳn là thế, tất nhiên, dĩ nhiên (dùng trong câu trả lời)"
+    },
+    {
+      "title": "かならずや",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {必ずや} • - {certainly} , chắc, nhất định, hẳn thế, hẳn đi, hẳn là thế, tất nhiên, dĩ nhiên (dùng trong câu trả lời)",
+      "detail": "- {surely} , chắc chắn, rõ ràng, không ngờ gì nữa, nhất định rồi (trong câu trả lời)"
+    },
+    {
+      "title": "かまう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {構う} • - {mind} , tâm, tâm trí, tinh thần, trí, trí tuệ, trí óc, ký ức, trí nhớ, sự chú ý, sự chủ tâm, sự lưu ý, ý kiến, ý nghĩ, ý định, do dự, không nhất quyết, đồng ý kiến với ",
+      "detail": "- {care about}"
+    },
+    {
+      "title": "かまえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {構え} • - {posture} , tư thế; dáng điệu, dáng bộ, tình thế, tình hình, đặt trong tư thế nhất định, lấy dáng, lấy tư thế, lấy điệu b",
+      "detail": "- {pose} , tư thế (chụp ảnh...), kiểu, bộ tịch, điệu bộ màu mè; thái độ màu mè, sự đặt; quyền đặt (quân đôminô đầu tiên), đưa ra (yêu sách...) đề ra (luận điểm), đặt (câu hỏi), sắp"
+    },
+    {
+      "title": "かみかけて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {神掛けて} • - {swear by god}",
+      "detail": "- {absolutely} , tuyệt đối, hoàn toàn, chuyên chế, độc đoán, vô điều kiện, (thông tục) nhất định, chắc chắn; tất nhiên; hoàn toàn như vậy, đúng như vậy"
+    },
+    {
+      "title": "かよいじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {通い路} • - {route} , tuyến đường, đường đi, ((cũng) raut) (quân sự) lệnh hành quân, gửi (hàng hoá) theo một tuyến đường nhất định",
+      "detail": ""
+    },
+    {
+      "title": "かわりやすい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {変わり易い} • - {changeable} , dễ thay đổi, hay thay đổi, có thể thay đổi",
+      "detail": "- {unsettled} , hay thay đổi (thời tiết); bối rối, không ổn định (tâm trí); rối loạn (nước); không an cư, không có chỗ ở nhất định (người), không (chưa) thanh toán (ngân phiếu), kh"
+    },
+    {
+      "title": "がんじょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {願状} • - {written request}",
+      "detail": "- {頑丈}"
     }
   ]
 }

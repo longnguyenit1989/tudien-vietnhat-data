@@ -4,30 +4,30 @@
     "category": "Chuyên sâu JLPT",
     "title": "Phó từ & Trợ từ dễ nhầm lẫn (JLPT N5–N1)",
     "subtitle": "Phân biệt sắc thái tinh tế giúp tránh bẫy đề thi JLPT & nói tự nhiên",
-    "itemCount": 18,
-    "sizeLabel": "~4 KB",
+    "itemCount": 260,
+    "sizeLabel": "~98 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_adverbs_particles.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Phó từ & Trợ từ từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_business_email",
     "category": "Chuyên sâu đi làm",
     "title": "Mẫu Email & Họp hành Công sở Nhật",
     "subtitle": "Các cụm câu chuẩn mực cho email khách hàng, báo cáo, xin nghỉ, họp nhóm",
-    "itemCount": 12,
-    "sizeLabel": "~4 KB",
+    "itemCount": 260,
+    "sizeLabel": "~102 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_business_email.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Email & Công sở từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_dokkai",
     "category": "Đọc hiểu (Dokkai)",
     "title": "Đọc hiểu song ngữ Nhật – Việt (N5–N2)",
     "subtitle": "Các bài đọc ngắn về văn hóa, công việc & đời sống tại Nhật",
-    "itemCount": 10,
-    "sizeLabel": "~7 KB",
+    "itemCount": 260,
+    "sizeLabel": "~96 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_dokkai.json",
-    "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+    "source": "Biên soạn gốc (10 bài đọc song ngữ) kết hợp từ vựng Đọc hiểu xã hội từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_engineering",
@@ -54,10 +54,10 @@
     "category": "Phỏng vấn mở rộng",
     "title": "Phỏng vấn mở rộng (Buổi 41–45)",
     "subtitle": "Các tình huống phỏng vấn nâng cao: Remote, Startup, Quản lý, Đàm phán",
-    "itemCount": 5,
-    "sizeLabel": "~3 KB",
+    "itemCount": 260,
+    "sizeLabel": "~103 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_interviews_extra.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc (Phỏng vấn nâng cao) kết hợp từ vựng Tuyển dụng – Sự nghiệp từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_it_brse",
@@ -74,10 +74,10 @@
     "category": "Đề luyện JLPT",
     "title": "Luyện đề trắc nghiệm JLPT (N5–N1)",
     "subtitle": "Câu hỏi luyện thi ngữ pháp & từ vựng có giải thích đáp án",
-    "itemCount": 15,
-    "sizeLabel": "~6 KB",
+    "itemCount": 260,
+    "sizeLabel": "~103 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_jlpt_practice.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc (Luyện đề JLPT) kết hợp từ vựng trọng tâm thi JLPT từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_kaigo",
@@ -104,40 +104,40 @@
     "category": "Chuyên sâu đi làm",
     "title": "Kính ngữ Công sở Nhật Bản (Keigo)",
     "subtitle": "Quy đổi Động từ thường → Tôn kính ngữ (尊敬語) & Khiêm nhường ngữ (謙譲語)",
-    "itemCount": 20,
-    "sizeLabel": "~6 KB",
+    "itemCount": 260,
+    "sizeLabel": "~98 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_keigo_business.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Kính ngữ & Giao tiếp trang trọng từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_onomatopoeia",
     "category": "Giao tiếp tự nhiên",
     "title": "Từ Tượng Thanh & Tượng Hình (Giongo / Gitaigo)",
     "subtitle": "30+ từ cực hay dùng trong hội thoại hàng ngày và đề thi JLPT N3–N1",
-    "itemCount": 30,
-    "sizeLabel": "~6 KB",
+    "itemCount": 260,
+    "sizeLabel": "~89 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_onomatopoeia.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Từ tượng thanh & mô tả sắc thái từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_places_names",
     "category": "Gói mở rộng",
     "title": "Địa danh, Ga tàu & Tỉnh thành Nhật Bản",
     "subtitle": "Cách đọc & ý nghĩa các thành phố, ga tàu, địa danh nổi tiếng tại Nhật",
-    "itemCount": 30,
-    "sizeLabel": "~7 KB",
+    "itemCount": 260,
+    "sizeLabel": "~89 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_places_names.json",
-    "source": "Biên soạn gốc (Tương thích mở rộng với JMnedict CC BY-SA 4.0)"
+    "source": "Biên soạn gốc kết hợp trích lọc Địa danh & Địa lý Nhật Bản từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_sentences",
     "category": "Gói mở rộng",
     "title": "Câu ví dụ song ngữ thực chiến (Mở rộng)",
     "subtitle": "Mẫu câu giao tiếp & phản xạ tự nhiên hàng ngày tại Nhật",
-    "itemCount": 20,
-    "sizeLabel": "~5 KB",
+    "itemCount": 260,
+    "sizeLabel": "~103 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_sentences.json",
-    "source": "Biên soạn gốc (Tương thích mở rộng với Tatoeba CC BY 2.0)"
+    "source": "Biên soạn gốc kết hợp trích lọc Mẫu câu & Thành ngữ giao tiếp từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_trade",

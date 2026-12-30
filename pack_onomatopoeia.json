@@ -3,7 +3,7 @@
   "category": "Giao tiếp tự nhiên",
   "title": "Từ Tượng Thanh & Tượng Hình (Giongo / Gitaigo)",
   "subtitle": "30+ từ cực hay dùng trong hội thoại hàng ngày và đề thi JLPT N3–N1",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc Từ tượng thanh & mô tả sắc thái từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "ドキドキ",
@@ -184,6 +184,1386 @@
       "reading": "しーん",
       "subtitle": "Im phăng phắc, tĩnh lặng",
       "detail": "先生が入ってくると教室がシーンとなった。"
+    },
+    {
+      "title": "じー",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[intj] (tượng thanh) Âm thanh của việc nhìn chằm chằm. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "むう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[intj] (tượng thanh) Biểu hiện của sự chấp nhận miễn cưỡng :Bản mẫu:1. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "オノマトペア",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {onomatopoeia} , sự cấu tạo từ tượng thanh, từ tượng thanh, sự dùng từ tượng thanh",
+      "detail": ""
+    },
+    {
+      "title": "しょうけい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {小景} • - {(bit of) fine scenery}",
+      "detail": "- {憧憬}"
+    },
+    {
+      "title": "しょうけいもじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {象形文字} • - {hieroglyph} , chữ viết tượng hình, ký hiệu bí mật, chữ viết khó đọc",
+      "detail": ""
+    },
+    {
+      "title": "ヒエラグリフ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {hieroglyph} , chữ viết tượng hình, ký hiệu bí mật, chữ viết khó đọc",
+      "detail": ""
+    },
+    {
+      "title": "象形",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {しょうけい} • - {hieroglyphics} , những chữ viết tượng hình",
+      "detail": "- {type of character representing pictures}"
+    },
+    {
+      "title": "象形文字",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {しょうけいもじ} • - {hieroglyph} , chữ viết tượng hình, ký hiệu bí mật, chữ viết khó đọc",
+      "detail": ""
+    },
+    {
+      "title": "( )",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[punct] Được dùng để thay thế phiên âm ruby cho văn bản thô: đóng ngoặc cách phát âm thông thường hoặc truyền thống của chữ kanji (đôi khi các loại từ khác, v.d. katakana trong ngo",
+      "detail": ""
+    },
+    {
+      "title": "-hin",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của ひん • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "-i",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của い • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "0840",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[intj] (nhắn tin) chào buổi sáng • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ā ieba kō iu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của ああいえばこういう • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ā iu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của ああいう • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "A-shi",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あし • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Aako",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của ああこ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aba",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あば • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Ābādān",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アーバーダーン. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "abaku",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あばく • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "abaraya",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あばらや • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Abematsu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あべまつ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Abenomikusu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アベノミクス • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Aberu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アベル • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "abijigoku",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あびじごく • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Abiko",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あびこ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "abiseru",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あびせる • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Abogadoro sū",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アボガドロすう • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aburaage",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あぶらあげ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aburāge",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あぶらあげ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Aburahamu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アブラハム • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aburahaya",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アブラハヤ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aburamomo",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あぶらもも • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "achikochi",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あちこち • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "achira",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あちら • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "āchisuto",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アーチスト • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "adaputā",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アダプター • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ado",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あど • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "adyū",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アデュー • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Aeka",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あえか • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aeru",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あえる • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "āfenpinshā",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アーフェンピンシャー. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "afin henkan",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アフィンへんかん • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Afugan",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アフガン • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Afuganisutan",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アフガニスタン. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "afuredasu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あふれだす • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Afurika",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アフリカ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "agameru",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あがめる • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "agarisagari",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あがりさがり • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "agohige",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あごひげ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "agu",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あぐ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "agū",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あぐう; Rōmaji của アグー • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ahegao",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あへがお.; Rōmaji của アヘがお. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ahen",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あへん • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ahisan",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あひさん. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Āi",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của ああい.; Rōmaji của あゝい. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Ai",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あい • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ai rabu yū",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アイ・ラブ・ユー • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aiai",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アイアイ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "Aichi-ken",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいちけん • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aichō",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいちょう • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aidagara",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいだがら • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aidentiti",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アイデンティティ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aidoru",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アイドル. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aienkien",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいえんきえん • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aigasa",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいがさ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aigato",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいがと • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aigo",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của あいご • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "aihōru",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[romanization] Rōmaji của アイホール • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "あかす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明かす} • - {pass} , đi, đi lên; đi qua, đi ngang qua, (nghĩa bóng) trải qua, chuyển qua, truyền, trao, đưa, (+ into) chuyển qua, chuyển sang, biến thành, trở thành, đổi thành, qua",
+      "detail": "- {spend} , tiêu, tiêu pha, dùng (thì giờ...), tốn, qua, sống qua, làm dịu đi, làm nguôi đi, làm hết đà; làm hết, làm kiệt, tiêu phí, (hàng hải) gãy; mất (cột buồm), tiêu pha, tiêu"
+    },
+    {
+      "title": "あっこん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {圧痕} • - {impression} , ấn tượng, cảm giác; cảm tưởng, sự đóng, sự in (dấu, vết), dấu, vết, dấu in, vết in, dấu hằn, vết hằn, vết ấn, (ngành in) sự in; bản in; số lượng in, (từ M",
+      "detail": ""
+    },
+    {
+      "title": "あんしょうばんごう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗証番号} • - {PIN} , ghim, đinh ghim, cặp, kẹp, chốt, ngõng, ống, trục (đàn), (số nhiều) (thông tục) cẳng, chân, thùng nhỏ (41 quoành galông), (xem) care, (từ cổ,nghĩa cổ) vui vẻ, ",
+      "detail": "- {password number}"
+    },
+    {
+      "title": "いしきふめい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {意識不明} • - {unconscious} , không biết; vô ý thức; không tự giác, bất tỉnh, ngất đi, the unconscious tiềm thức",
+      "detail": "- {senseless} , không có cảm giác, bất tỉnh, không có nghĩa, vô nghĩa, điên rồ, ngu dại"
+    },
+    {
+      "title": "いんしょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {印象} • - {impression} , ấn tượng, cảm giác; cảm tưởng, sự đóng, sự in (dấu, vết), dấu, vết, dấu in, vết in, dấu hằn, vết hằn, vết ấn, (ngành in) sự in; bản in; số lượng in, (từ M",
+      "detail": "- {印章}"
+    },
+    {
+      "title": "うつり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {写り} • - {print} , chữ in, sự in ra, dấu in; vết; dấu, ảnh in (ở bản khắc ra); ảnh chụp in ra, vải hoa in, bằng vải hoa in, (từ Mỹ,nghĩa Mỹ) tài liệu in; tờ báo tạp chí, giấy in ",
+      "detail": "- {impression} , ấn tượng, cảm giác; cảm tưởng, sự đóng, sự in (dấu, vết), dấu, vết, dấu in, vết in, dấu hằn, vết hằn, vết ấn, (ngành in) sự in; bản in; số lượng in, (từ Mỹ,nghĩa M"
+    },
+    {
+      "title": "うねり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {wave motion} • - {undulation} , sự gợn sóng, sự nhấp nhô, chuyển động sóng, (y học) cảm giác tim chập chờn",
+      "detail": "- {winding} , khúc lượn, khúc quanh, sự cuộn, sự cuốn; guồng (t, chỉ, sợi), (ngành mỏ) sự khai thác, sự lên dây (đồng hồ), (kỹ thuật) sự vênh, uốn khúc, quanh co (sông, đường), xoá"
+    },
+    {
+      "title": "うみだす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {生み出す} • - {産み出す}",
+      "detail": "- {bring forth}"
+    },
+    {
+      "title": "うむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {倦む} • - {厭む}",
+      "detail": "- {get tired of (doing)}"
+    },
+    {
+      "title": "えいかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {栄冠} • - {laurels}",
+      "detail": "- {garland} , vòng hoa, sự chiếu thẳng; sự giật giải đầu; giải thưởng, (từ cổ,nghĩa cổ) hợp tuyển (thơ, văn), trang trí bằng vòng hoa; đội vòng hoa, dùng làm vòng hoa"
+    },
+    {
+      "title": "えいびん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {鋭敏} • - {sharpness}",
+      "detail": "- {keenness} , sự sắc bén, sự sắc nhọn, sự rét buốt, sự buốt thấu xương (gió lạnh), sự chói (ánh sáng...), tính trong và cao (giọng, tiếng), sự đau buốt, sự đau nhói, sự dữ dội, sự"
+    },
+    {
+      "title": "おぼえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {覚え} • - {memory} , sự nhớ, trí nhớ, ký ức, kỷ niệm, sự tưởng nhớ",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "おもう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {思う} • - {想う}",
+      "detail": "- {think} , nghĩ, suy nghĩ, ngẫm nghĩ, nghĩ, tưởng, tưởng tượng, nghĩ được, nghĩ là, cho là, coi như, nghĩ ra, thấy, hiểu, nghĩ đến, nhớ, trông mong, luôn luôn nghĩ, lo nghĩ, lo lắ"
+    },
+    {
+      "title": "おろし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {卸} • - {卸し}",
+      "detail": "- {wholesale} , (thưng nghiệp) sự bán buôn, sự bán sỉ, (nghĩa bóng) c lô, c khối, (thưng nghiệp) buôn, sỉ, (nghĩa bóng) quy mô lớn; hàng loạt, hàng đống"
+    },
+    {
+      "title": "かくぜんと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {画然と} • - {sharply} , sắt, nhọn, bén, rõ nghĩa, dễ nhận, rõ ràng, sắc nét, thình lình, đột ngột (về đoạn cong, đường cong, dốc ), lanh lảnh, chói tai, the thé (về âm thanh), cay,",
+      "detail": ""
+    },
+    {
+      "title": "かめ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {亀} • - {tortoise} , (động vật học) rùa ((thường) chỉ rùa ở cạn), kiên nhẫn thắng tài ba",
+      "detail": "- {turtle} , (như) turtle,dove, (động vật học) rùa ((thường) chỉ rùa biển), thịt rùa, (hàng hải),  (từ lóng) lập úp (tàu, thuyền), câu rùa, bắt rùa"
+    },
+    {
+      "title": "がる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {feel} , sự sờ mó, xúc giác, cảm giác (khi sờ mó), cảm giác đặc biệt (của cái gì), nắm chắc được cái gì, sử dụng thành thạo được cái gì, sờ mó, thấy, cảm thấy, có cảm giác, có cả",
+      "detail": ""
+    },
+    {
+      "title": "かん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {缶} • - {can} , bình, bi đông, ca (đựng nước), vỏ đồ hộp, hộp đồ hộp, (từ Mỹ,nghĩa Mỹ) ghế đẩu, ghế ngồi ở nhà tiêu, (từ Mỹ,nghĩa Mỹ),  (từ lóng) nhà tù, nhà giam, đã làm xong và",
+      "detail": "- {tin} , thiếc, sắt tây; giấy thiếc, hộp thiếc, hộp sắt tây, (từ lóng) tiền, tráng thiếc, đóng hộp"
+    },
+    {
+      "title": "かんかい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感懐} • - {impression} , ấn tượng, cảm giác; cảm tưởng, sự đóng, sự in (dấu, vết), dấu, vết, dấu in, vết in, dấu hằn, vết hằn, vết ấn, (ngành in) sự in; bản in; số lượng in, (từ M",
+      "detail": "- {環海}"
+    },
+    {
+      "title": "かんかく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {間隔} • - {space} , không gian, không trung, khoảng không, khoảng, chỗ, khoảng cách, (ngành in) khoảng cách chữ; phiến cách chữ, đặt cách nhau, để cách nhau, dàn theo từng chặng, ",
+      "detail": "- {interval} , khoảng (thời gian, không gian), khoảng cách, lúc nghỉ, lúc ngớt, lúc ngừng, (quân sự) khoảng cách, cự ly, (âm nhạc) quãng, (toán học) khoảng"
+    },
+    {
+      "title": "かんかくてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感覚的} • - {sensible} , có thể cảm giác được, có thể cảm thấy được, dễ nhận thấy, có cảm giác, cảm thấy, có ý thức, biết lẽ phải, biết phải trái; khôn ngoan, hợp lý, đúng đắn, (từ",
+      "detail": "- {sensuous} , (thuộc) giác quan; do giác quan; ảnh hưởng đến giác quan, ưa nhục dục, ưa khoái lạc dâm dục"
+    },
+    {
+      "title": "がんぎやすり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {雁木鑢} • - {rasp} , cái giũa gỗ, tiếng giũa sè sè; tiếng kêu ken két, tiếng kêu cọt kẹt, tiếng cò ke, giũa (gỗ...); cạo, nạo, làm sướt (da); làm khé (cổ), (nghĩa bóng) làm phật lò",
+      "detail": ""
+    },
+    {
+      "title": "かんげき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {間隙} • - {gap} , lỗ hổng, kẽ hở, chỗ trống, chỗ gián đoạn, chỗ thiếu sót, đèo (núi), (quân sự) chỗ bị chọc thủng (trên trận tuyến), (kỹ thuật) khe hở, độ hở, (hàng không) khoảng ",
+      "detail": "- {観劇}"
+    },
+    {
+      "title": "かんじ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {冠辞} • - {stereotyped epithet}",
+      "detail": "- {官事}"
+    },
+    {
+      "title": "かんじとる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感じ取る} • - {feel} , sự sờ mó, xúc giác, cảm giác (khi sờ mó), cảm giác đặc biệt (của cái gì), nắm chắc được cái gì, sử dụng thành thạo được cái gì, sờ mó, thấy, cảm thấy, có cảm ",
+      "detail": ""
+    },
+    {
+      "title": "かんしょく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {寒色} • - {cold color}",
+      "detail": "- {感触}"
+    },
+    {
+      "title": "かんじる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感じる} • - {feel} , sự sờ mó, xúc giác, cảm giác (khi sờ mó), cảm giác đặc biệt (của cái gì), nắm chắc được cái gì, sử dụng thành thạo được cái gì, sờ mó, thấy, cảm thấy, có cảm g",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "かんずる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {観ずる} • - {view} , sự nhìn, sự thấy, tầm nhìn, tầm mắt, cái nhìn thấy, cảnh, quang cảnh, dịp được xem, cơ hội được thấy, quan điểm, nhận xét, ý kiến, cách nhìn, dự kiến, ý định, ",
+      "detail": "- {contemplate} , ngắm, thưởng ngoạn, lặng ngắm, dự tính, dự định, liệu trước, chờ đợi (một việc gì), trầm ngâm"
+    },
+    {
+      "title": "かんせい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {完成} • - {complete} , đầy đủ, trọn vẹn, hoàn toàn, hoàn thành, xong, (từ cổ,nghĩa cổ) hoàn toàn, toàn diện (người), hoàn thành, làm xong, làm đầy đủ, bổ sung, làm cho trọn vẹn; l",
+      "detail": "- {completion} , sự hoàn thành, sự làm xong, sự làm cho hoàn toàn, sự làm cho đầy đủ"
+    },
+    {
+      "title": "かんづく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {勘付く} • - {suspect} , đáng ngờ, khả nghi; bị tình nghi, người khả nghi; người bị tình nghi, nghi, ngờ, nghi ngờ, hoài nghi",
+      "detail": "- {sense (danger)}"
+    },
+    {
+      "title": "かんどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {感動} • - {being deeply moved emotionally}",
+      "detail": "- {excitement} , sự kích thích, sự kích động; tình trạng bị kích thích, tình trạng bị kích động, sự nhộn nhịp, sự náo động, sự sôi nổi"
+    },
+    {
+      "title": "かんのうてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {官能的} • - {sensual} , (thuộc) xác thịt, (thuộc) nhục dục, ham nhục dục, ham khoái lạc, dâm dục, (triết học) theo thuyết duy cảm, (từ hiếm,nghĩa hiếm) (thuộc) bộ máy cảm giác, (th",
+      "detail": "- {voluptuous} , khoái lạc; ưa nhục dục, gây khoái lạc; đầy vẻ khoái lạc, khêu gợi"
+    },
+    {
+      "title": "きがきく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気が利く} • - {sensible} , có thể cảm giác được, có thể cảm thấy được, dễ nhận thấy, có cảm giác, cảm thấy, có ý thức, biết lẽ phải, biết phải trái; khôn ngoan, hợp lý, đúng đắn, (t",
+      "detail": "- {smart} , sự đau đớn, sự nhức nhối; nỗi đau khổ, đau đớn, nhức nhối, đau khổ, bị trừng phạt vì, chịu những hậu quả của, mạnh, ác liệt; mau lẹ, nhanh, khéo léo, khôn khéo, nhanh t"
+    },
+    {
+      "title": "ききめ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {効き目} • - {効目}",
+      "detail": "- {利き目}"
+    },
+    {
+      "title": "きしむ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {軋む} • - {jar} , vại, lọ, bình, (điện học) chai, ((thông tục)) on the jar; on a jar; on jar hé mở (cửa), tiếng động chói tai; tiếng ken két làm gai người, sự rung chuyển mạnh, sự",
+      "detail": "- {creak} , tiếng cọt kẹt, tiếng cót két, tiếng kẽo kẹt, cọt kẹt, cót két, kẽo kẹt"
+    },
+    {
+      "title": "きたす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {来す} • - {来たす}",
+      "detail": "- {cause} , nguyên nhân, nguyên do, căn nguyên, lẽ, cớ, lý do, động cơ, (pháp lý) việc kiện, việc tố tụng, mục tiêu, mục đích, sự nghiệp, đại nghĩa, chính nghĩa, vì, theo phe ai, v"
+    },
+    {
+      "title": "きのきいた",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気の利いた} • - {sensible} , có thể cảm giác được, có thể cảm thấy được, dễ nhận thấy, có cảm giác, cảm thấy, có ý thức, biết lẽ phải, biết phải trái; khôn ngoan, hợp lý, đúng đắn, (",
+      "detail": "- {clever} , lanh lợi, thông minh, giỏi, tài giỏi, khéo léo, lành nghề, thần tình, tài tình, hay; khôn ngoan, lâu, (từ Mỹ,nghĩa Mỹ),  (thông tục) tốt bụng, tử tế"
+    },
+    {
+      "title": "きふく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {帰伏} • - {帰服}",
+      "detail": "- {submission} , sự trình, sự đệ trình, sự phục tùng, sự quy phục, (pháp lý) ý kiến trình toà (của luật sư)"
+    },
+    {
+      "title": "きぶん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {奇聞} • - {strange news}",
+      "detail": "- {気分}"
+    },
+    {
+      "title": "きみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {公} • - {prince} , hoàng tử; hoàng thân; ông hoàng, tay cự phách, chúa trùm, xa tăng, Chúa Giê,xu, (xem) regent, (xem) royal, cái đã mất phần quan trọng, cái đã mất bản chất",
+      "detail": "- {lord} , chủ đề, chúa tể, vua, vua (tư bản độc quyền nắm một ngành công nghiệp nào), Chúa,  Thiên chúa, ngài, chúa công (tiếng tôn xưng người quý tộc, người có chức tước lớn, thư"
+    },
+    {
+      "title": "きもち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気持} • - {気持ち}",
+      "detail": "- {feeling} , sự sờ mó, sự bắt mạch, sự cảm thấy; cảm giác, cảm tưởng, sự cảm động, sự xúc động, sự thông cảm, (triết học) cảm tình, cảm nghĩ, ý kiến, (nghệ thuật) cảm xúc; sức tru"
+    },
+    {
+      "title": "きょうがく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {驚愕} • - {驚がく}",
+      "detail": "- {surprise} , sự ngạc nhiên, sự bất ngờ, sự bất thình lình, điều làm ngạc nhiên, thú không ngờ, (định ngữ) bất ngờ, (định ngữ) ngạc nhiên, làm ngạc nhiên, làm kinh ngạc, đột kích,"
+    },
+    {
+      "title": "くすぐる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {擽る} • - {擽ぐる}",
+      "detail": "- {tickle} , sự cù, sự làm cho buồn buồn, cảm giác buồn buồn (muốn cười), cù, làm cho cười, làm cho thích thú, mơn trớn, kích thích, cảm thấy ngưa ngứa, cảm thấy buồn buồn"
+    },
+    {
+      "title": "ぐったり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {completely exhausted} • - {dead tired}",
+      "detail": "- {limp} , tật đi khập khiễng, đi khập khiễng, lê, bay rề rề, chạy ì ạch (máy bay, tàu thuỷ bị thương, bị hỏng), mềm, ủ rũ, ẻo lả, thiếu khí lực"
+    },
+    {
+      "title": "けどる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {気取る} • - {suspect} , đáng ngờ, khả nghi; bị tình nghi, người khả nghi; người bị tình nghi, nghi, ngờ, nghi ngờ, hoài nghi",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "こきみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {小気味} • - {sentiment} , tình, tình cảm, cảm nghĩ, ý kiến, tính chất truyền cảm (trong nghệ thuật), cảm tính, sự đa cảm, sự thương cảm; tính uỷ mị, câu nói chúc tụng xã giao, ẩn ý",
+      "detail": "- {feeling} , sự sờ mó, sự bắt mạch, sự cảm thấy; cảm giác, cảm tưởng, sự cảm động, sự xúc động, sự thông cảm, (triết học) cảm tình, cảm nghĩ, ý kiến, (nghệ thuật) cảm xúc; sức tru"
+    },
+    {
+      "title": "ここち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {心地} • - {feeling} , sự sờ mó, sự bắt mạch, sự cảm thấy; cảm giác, cảm tưởng, sự cảm động, sự xúc động, sự thông cảm, (triết học) cảm tình, cảm nghĩ, ý kiến, (nghệ thuật) cảm xúc",
+      "detail": "- {sensation} , cảm giác, sự xúc động mạnh; sự làm quần chúng xúc động mạnh, tin giật gân"
+    },
+    {
+      "title": "こころもち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {心持ち} • - {feeling} , sự sờ mó, sự bắt mạch, sự cảm thấy; cảm giác, cảm tưởng, sự cảm động, sự xúc động, sự thông cảm, (triết học) cảm tình, cảm nghĩ, ý kiến, (nghệ thuật) cảm xú",
+      "detail": "- {mood} , (ngôn ngữ học) lối, thức, (âm nhạc) điệu, tâm trạng; tính khí, tâm tính, tính tình"
+    },
+    {
+      "title": "こす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {漉す} • - {filter} , cái lọc, máy lọc (xăng, không khí), (nhiếp ảnh) cái lọc (ánh sáng), (raddiô) bộ lọc, (thông tục) đầu lọc (ở đầu điếu thuốc lá), lọc, ngấm qua; thấm qua; thấm ",
+      "detail": "- {strain} , sự căng, sự căng thẳng; trạng thái căng, trạng thái căng thẳng, (kỹ thuật) sức căng, giọng, điệu nói, (âm nhạc) ((thường) số nhiều) giai điệu, nhạc điệu; đoạn nhạc, kh"
+    },
+    {
+      "title": "ご近所",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "@ごきんじょ • * Danh từ",
+      "detail": "- Người hàng xóm , lối xóm"
+    },
+    {
+      "title": "さっする",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {察する} • - {guess} , sự đoán, sự ước chừng, đoán, phỏng đoán, ước chừng, (từ Mỹ,nghĩa Mỹ),  (thông tục) nghĩ, chắc rằng",
+      "detail": "- {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, chiều, đầ"
+    },
+    {
+      "title": "さっち",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {察知} • - {sense} , giác quan, tri giác, cảm giác, ý thức, khả năng phán đoán, khả năng thưởng thức, sự khôn ngoan; sự thông minh, nghĩa, ý nghĩa, ý nghĩa, tình cảm chung, hướng, ",
+      "detail": "- {infer} , suy ra, luận ra; kết luận, đưa đến kết luận, hàm ý, gợi ý, đoán, phỏng đoán"
+    },
+    {
+      "title": "さわり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {障り} • - {hindrance} , sự cản trở, trở lực; cái chướng ngại",
+      "detail": "- {obstacle} , vật chướng ngại, trở lực, sự cản trở, sự trở ngại"
+    },
+    {
+      "title": "さわる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {障る} • - {hinder} , ở đằng sau, cản trở, gây trở ngại",
+      "detail": "- {interfere with}"
+    },
+    {
+      "title": "さんしゅつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {産出} • - {yield} , sản lượng, hoa lợi (thửa ruộng); hiệu suất (máy...), (tài chính) lợi nhuận, lợi tức, (kỹ thuật) sự cong, sự oằn, (nông nghiệp) sản xuất, sản ra, mang lại, (tài",
+      "detail": "- {produce} , sản lượng, sản vật, sản phẩm, kết quả, trình ra, đưa ra, giơ ra, sản xuất, chế tạo, viết ra (một cuốn sách); xuất bản (sách, phim...), gây ra (một cảm giác...), đem l"
+    },
+    {
+      "title": "しのびよる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {忍び寄る} • - {creep} , (số nhiều) sự ghê rợn, sự rùng mình, sự sởn gáy, sự khiếp đảm, sự hãi hùng, sự bó, sự trườn, lỗ hốc (trong hàng rào...), (địa lý,địa chất) sự lở (đá...), (vậ",
+      "detail": "- {steal up}"
+    },
+    {
+      "title": "じょうい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {上意} • - {will or decree (esp. of shogun)}",
+      "detail": "- {emperor's wishes}"
+    },
+    {
+      "title": "じょうかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {乗艦} • - {joining one's warship}",
+      "detail": "- {条款}"
+    },
+    {
+      "title": "しょうげき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {笑劇} • - {(theatrical) farce}",
+      "detail": "- {衝撃}"
+    },
+    {
+      "title": "じょうしきてき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {常識的} • - {ordinary} , thường, thông thường, bình thường, tầm thường, (quân sự) ((viết tắt) O.S) binh nhì hải quân, điều thông thường, điều bình thường, cơm bữa (ở quán ăn), (từ ",
+      "detail": "- {sensible} , có thể cảm giác được, có thể cảm thấy được, dễ nhận thấy, có cảm giác, cảm thấy, có ý thức, biết lẽ phải, biết phải trái; khôn ngoan, hợp lý, đúng đắn, (từ hiếm,nghĩ"
+    },
+    {
+      "title": "あおぎたてる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {扇ぎ立てる} • - {煽ぎ立てる}",
+      "detail": "- {fincessantly}"
+    },
+    {
+      "title": "あおる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {呷る} • - {gulp down (drink)}",
+      "detail": "- {slurp} , tiếng uống xì xụp, tiếng nhai nhóp nhép, tiếng soàm soạp (khi ăn uống), <thgt> nhai nhóp nhép; húp sùm sụp, ăn uống soàm soạp"
+    },
+    {
+      "title": "あからさま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明白} • - {obvious} , rõ ràng, rành mạch, hiển nhiên",
+      "detail": "- {overt} , công khai, không úp mở"
+    },
+    {
+      "title": "あくま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {悪魔} • - {devil} , ma, quỷ, điều quái gỡ, điều ghê gớm, điều khủng khiếp, sự giận dữ, sự tức giận, người hung ác, người nanh ác, người ác độc, người quỷ quyệt, người xảo quyệt, n",
+      "detail": "- {demon} , ma quỷ, yêu ma, ma quái, người độc ác, người ác hiểm, người hung ác, (từ lóng) thằng bé tinh khôn quỷ quái, ma men, máu ghen, làm việc khoẻ như trâu, anh ta là một trun"
+    },
+    {
+      "title": "あけすけ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {明け透け} • - {honest} , lương thiện, trung thực, chân thật, kiếm được một cách lương thiện; chính đáng, thật, không giả mạo (đồ vật, hàng hoá...), (đùa và có ý kẻ cả) tốt, xứng đán",
+      "detail": "- {open} , mở, ngỏ, mở rộng, không hạn chế; không cấm, trần, không có mui che; không gói, không bọc, trống, hở, lộ thiên, thoáng rộng, thông, không bị tắn nghẽn, công khai, rõ ràng"
+    },
+    {
+      "title": "あさましい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {浅ましい} • - {wretched} , khốn khổ, cùng khổ; bất hạnh, xấu, tồi, đáng chê, thảm hại, quá tệ",
+      "detail": "- {miserable} , cực khổ, khốn khổ, khổ sở, cùng khổ; đáng thương, tồi tàn, nghèo nàn"
+    },
+    {
+      "title": "あずま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {東} • - {east} , hướng đông, phương đông, phía đông, miền đông, gió đông, Viễn đông, Trung đông, Cận đông, dù cho đi khắp bốn phương, về nhà mới thấy quê hương đâu bằng, đông, về",
+      "detail": "- {Eastern Japan}"
+    },
+    {
+      "title": "あそびじかん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {遊び時間} • - {playtime} , giờ ra chơi (ở trường học)",
+      "detail": "- {recess} , thời gian ngừng họp (quốc hội...), (từ Mỹ,nghĩa Mỹ) kỳ nghỉ (trường trung học, đại học), (từ Mỹ,nghĩa Mỹ) giờ giải lao, giờ ra chơi chính (trường học), (từ hiếm,nghĩa "
+    },
+    {
+      "title": "あっき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {悪鬼} • - {evil spirit}",
+      "detail": "- {demon} , ma quỷ, yêu ma, ma quái, người độc ác, người ác hiểm, người hung ác, (từ lóng) thằng bé tinh khôn quỷ quái, ma men, máu ghen, làm việc khoẻ như trâu, anh ta là một trun"
+    },
+    {
+      "title": "あっせんしゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {斡旋者} • - {mediator} , người điều đình, người dàn xếp",
+      "detail": "- {intermediary} , ở giữa, trung gian, đóng vai trò hoà giải, người làm trung gian, người hoà giải, vật ở giữa, vật trung gian, hình thức trung gian, giai đoạn trung gian, phương t"
+    },
+    {
+      "title": "あって",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {当て} • - {当って}",
+      "detail": "- {object} , đồ vật, vật thể, đối tượng; (triết học) khách thể, mục tiêu, mục đích, người đáng thương, người lố lăng, vật đáng khinh, vật lố lăng, (ngôn ngữ học) bổ ngữ, không thàn"
+    },
+    {
+      "title": "あつい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暑い} • - {hot} , nóng, nóng bức, cay nồng, cay bỏng (ớt, tiêu...), nồng nặc, còn ngửi thấy rõ (hơi thú săn), nóng nảy, sôi nổi, hăng hái; gay gắt, kịch liệt, nóng hổi, sốt dẻo (t",
+      "detail": "- {warm} , ấm; làm cho ấm, (hội họa) ấm (màu sắc), (thể dục,thể thao) còn nồng, chưa bay hết; còn mới, còn rõ (hơi, dấu vết của những con thú), sôi nổi, nhiệt tình, nhiệt liệt, niề"
+    },
+    {
+      "title": "あつぼったい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {厚ぼったい} • - {very thick}",
+      "detail": "- {heavy} , nặng, nặng nề ((nghĩa đen) & (nghĩa bóng)), (+ with) chất nặng, chứa đầy, nặng trĩu, nặng, khó tiêu (thức ăn), (quân sự) nặng trọng, nhiều, bội, rậm rạp, lớn, to, dữ dộ"
+    },
+    {
+      "title": "あつまる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {集まる} • - {集る}",
+      "detail": "- {gather} , tập hợp, tụ họp lại, hái, lượm, thu thập, lấy, lấy lại, chun, nhăn, hiểu, nắm được; kết luận, suy ra, tập hợp lại, tụ họp lại, kéo đến, to ra, phóng đại, tăng lên, (y "
+    },
+    {
+      "title": "あつめる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {集める} • - {collect} , tập hợp lại, (thông tục) đến lấy, đi lấy, thu lượm, thu thập, góp nhặt, sưu tầm, tập trung (tư tưởng...), suy ra, rút ra, tập hợp, tụ hợp lại, dồn lại, ứ lạ",
+      "detail": "- {assemble} , tập hợp, tụ tập, nhóm họp, sưu tập, thu thập, (kỹ thuật) lắp ráp"
+    },
+    {
+      "title": "あて",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {宛} • - {宛て}",
+      "detail": "- {addressed to}"
+    },
+    {
+      "title": "あてど",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {当て所} • - {aim} , sự nhắm, sự nhắm, đích (để nhắm bắn), mục đích, mục tiêu, ý định, nhắm, nhắm, chĩa, giáng, nện, ném, hướng vào, tập trung vào, xoáy vào, nhắm, nhắm, nhắm mục đí",
+      "detail": "- {goal} , (thể dục,thể thao) khung thành gồm, (thể dục,thể thao) bàn thắng, điểm, đích; mục đích, mục tiêu"
+    },
+    {
+      "title": "あてみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {当て身} • - {strike} , đánh, đập, đánh, điểm, đúc, giật (cá, khi câu), dò đúng, đào đúng (mạch dầu, mạch mỏ...), đánh, tấn công, đập vào, làm cho phải chú ý, gây ấn tượng, thình lì",
+      "detail": "- {blow} , cú đánh đòn, tai hoạ, điều gây xúc động mạnh, cú choáng người, chống lại, giúp đỡ, ủng hộ; đấu tranh cho (tự do...), sự nở hoa, ngọn gió, hơi thổi; sự thổi (kèn...); sự "
+    },
+    {
+      "title": "あらためる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {改める} • - {change} , sự đổi, sự thay đổi, sự biến đổi, trăng non, bộ quần áo sạch (để dự phòng) ((cũng) a change of clothes), tiền đổi, tiền lẻ, tiền phụ lại (cho khách hàng), nơ",
+      "detail": "- {alter} , thay đổi, biến đổi, đổi, thay đổi; sửa đổi, sửa lại, (Mỹ,  Uc) thiến, hoạn (súc vật)"
+    },
+    {
+      "title": "あらわに",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {frankly} , thẳng thắn, trung thực",
+      "detail": ""
+    },
+    {
+      "title": "ありのまま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {有りのまま} • - {the truth}",
+      "detail": "- {fact} , việc, sự việc, sự thật, sự kiện, thực tế, cơ sở lập luận, trên thực tế, thực tế là, nói tóm lại"
+    },
+    {
+      "title": "ありゅう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {亜流} • - {bad second}",
+      "detail": "- {epigone} , người kế nghiệp, người bắt chước"
+    },
+    {
+      "title": "あるがまま",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {the truth} • - {fact} , việc, sự việc, sự thật, sự kiện, thực tế, cơ sở lập luận, trên thực tế, thực tế là, nói tóm lại",
+      "detail": "- {as it is}"
+    },
+    {
+      "title": "あんぐ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗愚} • - {闇愚}",
+      "detail": "- {imbecility} , tính khờ dại, tính ngu đần, hành động khờ dại; lời nói khờ dại, (từ hiếm,nghĩa hiếm) sự yếu sức khoẻ"
+    },
+    {
+      "title": "あんたん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗澹} • - {暗たん}",
+      "detail": "- {dark} , tối, tối tăm, tối mò; mù mịt, u ám, ngăm ngăm đen, đen huyền, thẫm sẫm (màu), mờ mịt, mơ hồ, không rõ ràng, không minh bạch, tối tăm, dốt nát, ngu dốt, bí mật, kín đáo, "
+    },
+    {
+      "title": "あんたんたる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {暗澹たる} • - {dark} , tối, tối tăm, tối mò; mù mịt, u ám, ngăm ngăm đen, đen huyền, thẫm sẫm (màu), mờ mịt, mơ hồ, không rõ ràng, không minh bạch, tối tăm, dốt nát, ngu dốt, bí mật",
+      "detail": "- {gloomy} , tối tăm, u ám, ảm đạm, buồn rầu, u sầu"
+    },
+    {
+      "title": "あんていした",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {安定した} • - {steady} , vững, vững chắc, vững vàng, điều đặn, đều đều, kiên định, không thay đổi, vững vàng, bình tĩnh, điềm tĩnh, đứng đắn, chính chắn, hãy bình tĩnh, thôi, (hàng ",
+      "detail": "- {stable} , vững vàng; ổn định, kiên định, kiên quyết, (vật lý) ổn định, bền, chuồng (ngựa, bò, trâu...), đàn ngựa đua (ở một chuồng nào), (số nhiều) (quân sự) công tác ở chuồng n"
+    },
+    {
+      "title": "いき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {生き} • - {freshness} , sự tươi (hoa...), sự tươi mát, sự mát mẻ (không khí...), tính chất mới (tin tức...), sự khoẻ khắn, sảng khoái",
+      "detail": "- {stet} , (ngành in) giữ nguyên chữ cũ, viết ký hiệu \"giữ nguyên như cũ\" , bỏ chữ chữa, xoá chữ chữa"
+    },
+    {
+      "title": "いさぎよい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {潔い} • - {manly} , có tính chất đàn ông; có đức tính đàn ông; hùng dũng, mạnh mẽ, can đảm, kiên cường, có vẻ đàn ông (đàn bà), hợp với đàn ông (đồ dùng)",
+      "detail": "- {sportsmanlike} , xứng đáng với một nhà thể thao, hợp với nhà thể thao, đúng là một người có tinh thần thượng võ, đúng là một người thẳng thắn, đúng là một người trung thực; đúng"
+    },
+    {
+      "title": "いし",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {頤使} • - {having person under one's control}",
+      "detail": "- {倚子}"
+    },
+    {
+      "title": "いしくれ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石塊} • - {石ころ}",
+      "detail": "- {stone} , đá, đá (mưa đá), đá quý, ngọc, (y học) sỏi (thận, bóng đái...), (thực vật học) hạch (quả cây), (giải phẫu) hòn dái, (số nhiều không đổi) Xtôn (đơn vị trọng lượng khoảng"
+    },
+    {
+      "title": "いしころ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {石塊} • - {石ころ}",
+      "detail": "- {stone} , đá, đá (mưa đá), đá quý, ngọc, (y học) sỏi (thận, bóng đái...), (thực vật học) hạch (quả cây), (giải phẫu) hòn dái, (số nhiều không đổi) Xtôn (đơn vị trọng lượng khoảng"
+    },
+    {
+      "title": "いじょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {囲繞} • - {surrounding} , bao quanh, vây quanh, phụ cận",
+      "detail": "- {enclosure} , sự rào lại (đất đai...), hàng rào vây quanh, đất có rào vây quanh, tài liệu gửi kèm (theo thư)"
+    },
+    {
+      "title": "いちぎょう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一行} • - {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, ph",
+      "detail": "- {row} , hàng, dây, dãy nhà phố, hàng ghế (trong rạp hát...), hàng cây, luống (trong vườn), việc rất khó làm ((từ Mỹ,nghĩa Mỹ)) một việc hắc búa, không đáng một trinh, (từ Mỹ,nghĩ"
+    },
+    {
+      "title": "いちぐん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一群} • - {group} , nhóm, (hoá học) nhóm, gốc, hợp thành nhóm; tập hợp lại, phân loại, phân loại, phân hạng, phân phối theo nhóm, (nghệ thuật) tạo nên sự hoà hợp màu sắc",
+      "detail": "- {flock} , cụm, túm (bông, len), (số nhiều) len phế phẩm, bông phế phẩm (để nhồi nệm), bột len, bột vải (để rắc lên giấy dán tường), (số nhiều) (hoá học) kết tủa xốp, chất lẳng xố"
+    },
+    {
+      "title": "いちげんか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一元化} • - {unification} , sự thống nhất, sự hợp nhất",
+      "detail": "- {centralization} , sự tập trung, sự tập quyền trung ương"
+    },
+    {
+      "title": "いちこ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {市子} • - {sorceress} , mụ phù thuỷ",
+      "detail": "- {medium} , người trung gian, vật môi giới, trung dung, sự chiết trung, bà đồng, đồng cốt, (nghệ thuật) chất pha màu, hoàn cảnh, môi trường, phương tiện, dụng cụ, trung bình, trun"
+    },
+    {
+      "title": "いちだん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一段} • - {more} , nhiều hơn, lớn hơn, đông hơn, hơn nữa, thêm nữa, thêm nữa, hơn, nhiều hơn, thêm nữa, hơn nữa; quan trọng hơn, quan trọng hơn nữa, đã chết, càng ngày càng, càng ",
+      "detail": "- {much more}"
+    },
+    {
+      "title": "いちゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "[noun] (tiếng Okinawa trung đại, từ độc hiện) Định nghĩa mục từ này không chắc chắn. Khả năng bao gồm:; tên một vị thần • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "いちゃいちゃ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {flirt} , sự giật; cái giật, người ve vãn, người tán tỉnh, người thích được ve vãn, người thích được tán tỉnh, búng mạnh, rung mạnh, phẩy mạnh, vẫy mạnh (đuôi chim, quạt), nội độ",
+      "detail": ""
+    },
+    {
+      "title": "いっこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一校} • - {whole school}",
+      "detail": "- {the first proof}"
+    },
+    {
+      "title": "いったい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一帯} • - {region} , vùng, miền, tầng lớp (quyển khí...), lĩnh vực, khoảng, địa ngục, âm ti, trời, thiên đường",
+      "detail": "- {zone} , (địa lý,địa chất) đới, khu vực, miền; vùng, (từ cổ,nghĩa cổ),  (thơ ca) dây nịt, dây dưng, chia thành đới, chia thành khu vực, quy vùng"
+    },
+    {
+      "title": "いっとう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一頭} • - {head (of cattle)}",
+      "detail": "- {一統}"
+    },
+    {
+      "title": "いっとういっぱ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一党一派} • - {party} , đảng, đảng Cộng sản, sự đứng về phe (trong vấn đề chính trị); sự trung thành với phe đảng, (định ngữ) (thuộc) đảng, có tính chất đảng phái, tiệc, buổi liên h",
+      "detail": "- {faction} , bè phái, bè cánh, óc bè phái, tư tưởng bè phái"
+    },
+    {
+      "title": "いっぱ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一派} • - {school} , đàn cá, bầy cá, hợp thành đàn, bơi thành bầy (cá...), trường học, học đường, trường sở, phòng học, trường (toàn thể học sinh một trường), (nghĩa bóng) trường,",
+      "detail": "- {sect} , bè phái, môn phái, giáo phái"
+    },
+    {
+      "title": "いっぱん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {一斑} • - {spot (glimpse, outline)}",
+      "detail": "- {一半}"
+    },
+    {
+      "title": "いと",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {糸} • - {thread} , chỉ, sợi chỉ, sợi dây, (nghĩa bóng) dòng, mạch, đường ren, (địa lý,địa chất) mạch nhỏ (quặng), ướt sạch, ướt như chuột lột, tính mệnh như treo đầu sợi tóc, tín",
+      "detail": "- {yarn} , sợi, chỉ, (thông tục) chuyện huyên thiên; chuyện bịa, (thông tục) nói chuyện huyên thiên; kể chuyện bịa"
+    },
+    {
+      "title": "いどう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {移動} • - {removal} , việc dời đi, việc di chuyển; sự dọn (đồ đạc...), sự dọn nhà, sự đổi chỗ ở, sự tháo (lốp xe...), sự cách chức (viên chức), sự tẩy trừ (thói tham nhũng, sự loạ",
+      "detail": "- {migration} , sự di trú, sự chuyển trường (từ trường đại học này sang trường đại học khác), đoàn người di trú; bầy chim di trú"
+    },
+    {
+      "title": "いやしい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {卑しい} • - {greedy} , tham ăn, háu ăn, tham lam, hám, thèm khát, thiết tha",
+      "detail": "- {vulgar} , thông thường, thường, thông tục, thô bỉ, thô tục, kỷ nguyên Cơ đốc, tiếng nói dân tộc (đối lại với tiếng La tinh), the vulgar quần chúng, thường dân"
+    },
+    {
+      "title": "いれかえ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {入れ替え} • - {入れ換え}",
+      "detail": "- {replacement} , sự thay thế; vật thay thế, người thay thế, sự đặt lại chỗ c"
+    },
+    {
+      "title": "いれかわり",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {入れ替わり} • - {substitution} , sự thế, sự thay thế, sự đổi",
+      "detail": "- {replacement} , sự thay thế; vật thay thế, người thay thế, sự đặt lại chỗ c"
+    },
+    {
+      "title": "いれずみ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {入れ墨} • - {入墨}",
+      "detail": "- {刺青}"
+    },
+    {
+      "title": "いろ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {色} • - {colour} , màu, sắc, màu sắc, (số nhiều) thuốc vẽ, thuốc màu, nghệ thuật vẽ màu, nước da, sắc da (mặt), màu sắc, vẻ, sắc thái, nét, (số nhiều) cờ; màu cờ, sắc áo (để phân",
+      "detail": "- {sensuality} , tính ham khoái lạc dâm dục; thú nhục dục"
+    },
+    {
+      "title": "いろけ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {色気} • - {interest in the opposite sex}",
+      "detail": "- {sex appeal} , sự hấp dẫn giới tính"
+    },
+    {
+      "title": "いろつや",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {色艶} • - {colour and lustre}",
+      "detail": "- {complexion} , nước da, (nghĩa bóng) vẻ ngoài; tính chất (công việc); hình thái, cục diện"
+    },
+    {
+      "title": "いろどる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {彩る} • - {色取る}",
+      "detail": "- {colour} , màu, sắc, màu sắc, (số nhiều) thuốc vẽ, thuốc màu, nghệ thuật vẽ màu, nước da, sắc da (mặt), màu sắc, vẻ, sắc thái, nét, (số nhiều) cờ; màu cờ, sắc áo (để phân biệt gi"
+    },
+    {
+      "title": "いろめく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {色めく} • - {colour} , màu, sắc, màu sắc, (số nhiều) thuốc vẽ, thuốc màu, nghệ thuật vẽ màu, nước da, sắc da (mặt), màu sắc, vẻ, sắc thái, nét, (số nhiều) cờ; màu cờ, sắc áo (để ph",
+      "detail": "- {be tinged}"
+    },
+    {
+      "title": "いわ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岩} • - {磐}",
+      "detail": "- {rock} , đá, ((thường) số nhiều) (từ Mỹ,nghĩa Mỹ),  (thông tục) tiền, kẹo cứng, kẹo hạnh nhân cứng, (như) rock,pigeon, (từ lóng) kiết, không một đồng xu dính túi, xây dựng trên n"
+    },
+    {
+      "title": "いわね",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {岩根} • - {rock} , đá, ((thường) số nhiều) (từ Mỹ,nghĩa Mỹ),  (thông tục) tiền, kẹo cứng, kẹo hạnh nhân cứng, (như) rock,pigeon, (từ lóng) kiết, không một đồng xu dính túi, xây dự",
+      "detail": ""
+    },
+    {
+      "title": "いん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {陰} • - {yin} , Âm (trong thuyết Âm dương của Trung Quốc)",
+      "detail": "- {尹}"
+    },
+    {
+      "title": "あそぶ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {遊ぶ} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự",
+      "detail": "- {make visit (esp. for pleasure)}"
+    },
+    {
+      "title": "えんぎ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {縁起} • - {omen} , điềm, báo hiệu, chỉ điểm, là điểm",
+      "detail": "- {演義}"
+    },
+    {
+      "title": "えんずる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {演ずる} • - {perform} , làm (công việc...); thực hiện (lời hứa...); thi hành (lệnh); cử hành (lễ); hoàn thành (nhiệm vụ), biểu diễn, trình bày (kịch, điệu nhảy...); đóng, đóng một ",
+      "detail": "- {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự đánh bạc"
+    },
+    {
+      "title": "かがやく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {輝く} • - {shine} , ánh sáng, ánh nắng, nước bóng, (từ lóng) sự cãi nhau; sự huyên náo; sự chấn động dư luận, (từ Mỹ,nghĩa Mỹ),  (từ lóng) trò chơi khăm, trò chơi xỏ, (từ Mỹ,nghĩa",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "ぎきょく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戯曲} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự",
+      "detail": "- {drama} , kịch; tuồng (cổ), (the drama) nghệ thuật kịch; nghệ thuật tuồng, sự việc có tính kịch"
+    },
+    {
+      "title": "きょうげん",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {狂言} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự",
+      "detail": "- {drama} , kịch; tuồng (cổ), (the drama) nghệ thuật kịch; nghệ thuật tuồng, sự việc có tính kịch"
+    },
+    {
+      "title": "きらきら",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng • - {sparkle} , sự lấp lánh, sự lóng lánh; ",
+      "detail": "- {glisten} , tia sáng long lanh, ánh lấp lánh, sáng long lanh, lấp lánh"
+    },
+    {
+      "title": "ぎらぎら",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {glare} , ánh sáng, ánh chói, vẻ hào nhoáng loè loẹt, cái nhìn trừng trừng; cái nhìn giận dữ, chiếu sáng, chói loà (mặt trời...), nhìn trừng trừng; nhìn giận dữ, tỏ vẻ (giận dữ..",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "きらめき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煌めき} • - {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng",
+      "detail": "- {glimmer} , tia sáng le lói; ngọn lửa chập chờn; ánh sáng lờ mờ, ý niệm mơ hồ, ý nghĩ mơ hồ (về vấn đề gì), le lói; chập chờn (ánh đèn...), tiêu tan (hy vong, kế hoạch...)"
+    },
+    {
+      "title": "きらめく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {煌く} • - {煌めく}",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "けいばつ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {刑罰} • - {judgement} , sự xét xử, quyết định của toà; phán quyết, án, sự trừng phạt, sự trừng trị; điều bất hạnh (coi như sự trừng phạt của trời), sự phê bình, sự chỉ trích, ý ki",
+      "detail": "- {penalty} , hình phạt, tiền phạt, (thể dục,thể thao) quả phạt đền (bóng đá), (định ngữ),  (thể dục,thể thao) phạt đền, gánh lấy hậu quả tai hại của, chịu mọi thiệt thòi về"
+    },
+    {
+      "title": "げき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {隙} • - {透き}",
+      "detail": "- {chance or opportunity}"
+    },
+    {
+      "title": "さす",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {点す} • - {灯す}",
+      "detail": "- {light (fire)}"
+    },
+    {
+      "title": "ざれる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戯れる} • - {be playful}",
+      "detail": "- {gambol} , sự nhảy nhót, sự nô giỡn"
+    },
+    {
+      "title": "しばい",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {芝居} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự",
+      "detail": "- {drama} , kịch; tuồng (cổ), (the drama) nghệ thuật kịch; nghệ thuật tuồng, sự việc có tính kịch"
+    },
+    {
+      "title": "じゃれる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戯れる} • - {be playful}",
+      "detail": "- {gambol} , sự nhảy nhót, sự nô giỡn"
+    },
+    {
+      "title": "する",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {為る} • - {do} , làm, thực hiện, làm, làm cho, gây cho, làm, học (bài...); giải (bài toán); dịch, ((thường) thời hoàn thành & động tính từ quá khứ) làm xong, xong, hết, dọn, thu d",
+      "detail": "- {try} , sự thử, sự làm thử, thử, thử xem, làm thử, dùng thử, thử thách, cố gắng, gắng sức, gắng làm, xử, xét xử, làm mệt mỏi, thử, thử làm; toan làm, chực làm, cố, cố gắng, cố là"
+    },
+    {
+      "title": "せんこう",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {先攻} • - {batting first}",
+      "detail": "- {浅紅}"
+    },
+    {
+      "title": "たわむれ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戯れ} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự",
+      "detail": "- {sport} , thể thao, sự giải trí; sự chơi đùa, sự nô đùa; trò đùa, trò cười, trò trớ trêu, cuộc giải trí, cuộc vui chơi ngoài trời (đi săn, đi câu...), (từ lóng) người tốt, người "
+    },
+    {
+      "title": "たわむれる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {戯れる} • - {be playful}",
+      "detail": "- {gambol} , sự nhảy nhót, sự nô giỡn"
+    },
+    {
+      "title": "ぴかぴか",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng • - {sparkle} , sự lấp lánh, sự lóng lánh; ",
+      "detail": ""
+    },
+    {
+      "title": "ぴかぴかひかる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {ぴかぴか光る} • - {sparkle} , sự lấp lánh, sự lóng lánh; ánh lấp lánh, sự sắc sảo, sự linh lợi, lấp lánh, lóng lánh, tỏ ra sắc sảo, tỏ ra linh lợi (trí tuệ...), làm lấp lánh, làm lóng",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "ぴかぴか光る",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {ぴかぴかひかる} • - {sparkle} , sự lấp lánh, sự lóng lánh; ánh lấp lánh, sự sắc sảo, sự linh lợi, lấp lánh, lóng lánh, tỏ ra sắc sảo, tỏ ra linh lợi (trí tuệ...), làm lấp lánh, làm lón",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "ひかりかがやく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {光り輝く} • - {shine} , ánh sáng, ánh nắng, nước bóng, (từ lóng) sự cãi nhau; sự huyên náo; sự chấn động dư luận, (từ Mỹ,nghĩa Mỹ),  (từ lóng) trò chơi khăm, trò chơi xỏ, (từ Mỹ,ngh",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "ひかる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {光る} • - {shine} , ánh sáng, ánh nắng, nước bóng, (từ lóng) sự cãi nhau; sự huyên náo; sự chấn động dư luận, (từ Mỹ,nghĩa Mỹ),  (từ lóng) trò chơi khăm, trò chơi xỏ, (từ Mỹ,nghĩa",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "またたく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {瞬く} • - {wink} , sự nháy mắt, nháy mắt, khonh khắc, giấc ngủ ngắn (ban ngày), nháy mắt, nháy mắt ra hiệu, lấy lánh, nhấp nháy (ngọn đèn, sao), nháy, chớp, nhấp nháy, biểu lộ bằn",
+      "detail": "- {waver} , rung rinh, chập chờn (ngọn lửa); rung rung (giọng nói), (quân sự) nao núng, núng thế, (nghĩa bóng) lung lay, do dự, lưỡng lự, ngập ngừng; dao động"
+    },
+    {
+      "title": "めくばせ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {目配せ} • - {exchanging looks}",
+      "detail": "- {winking} , sự nháy (mắt), sự lấp lánh, sự nhấp nháy (sao...), (thông tục) trong khonh khắc, trong nháy mắt, nhấp nháy, lấp lánh"
+    },
+    {
+      "title": "ゆうぎ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {友誼} • - {友宜}",
+      "detail": "- {friendship} , tình bạn, tình hữu nghị"
+    },
+    {
+      "title": "プレイ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự đánh bạc",
+      "detail": "- {prey} , mồi, (nghĩa bóng) mồi, nạn nhân (của ai, của bệnh hoạn, của sự sợ hãi...), (+ upon) rình mồi, tìm mồi, bắt mồi (mãnh thú), cướp bóc (ai), làm hao mòn (bệnh tật); giày vò"
+    },
+    {
+      "title": "プレー",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự đánh bạc",
+      "detail": ""
+    },
+    {
+      "title": "光り輝く",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {ひかりかがやく} • - {shine} , ánh sáng, ánh nắng, nước bóng, (từ lóng) sự cãi nhau; sự huyên náo; sự chấn động dư luận, (từ Mỹ,nghĩa Mỹ),  (từ lóng) trò chơi khăm, trò chơi xỏ, (từ Mỹ,",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "光る",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {ひかる} • - {shine} , ánh sáng, ánh nắng, nước bóng, (từ lóng) sự cãi nhau; sự huyên náo; sự chấn động dư luận, (từ Mỹ,nghĩa Mỹ),  (từ lóng) trò chơi khăm, trò chơi xỏ, (từ Mỹ,nghĩ",
+      "detail": "- {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng"
+    },
+    {
+      "title": "戯れ",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {たわむれ} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, ",
+      "detail": "- {sport} , thể thao, sự giải trí; sự chơi đùa, sự nô đùa; trò đùa, trò cười, trò trớ trêu, cuộc giải trí, cuộc vui chơi ngoài trời (đi săn, đi câu...), (từ lóng) người tốt, người "
+    },
+    {
+      "title": "戯れる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {たわむれる} • - {ざれる}",
+      "detail": "- {じゃれる}"
+    },
+    {
+      "title": "指す",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {さす} • - {point} , mũi nhọn (giùi...) mũi kim, đầu ngòi bút; nhánh gạc (hươu nai); cánh (sao), dụng cụ có mũi nhọn, kim khắc, kim trổ, (địa lý,địa chất) mũi đất, (quân sự) đội mũ",
+      "detail": "- {put up umbrella}"
+    },
+    {
+      "title": "演ずる",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {えんずる} • - {perform} , làm (công việc...); thực hiện (lời hứa...); thi hành (lệnh); cử hành (lễ); hoàn thành (nhiệm vụ), biểu diễn, trình bày (kịch, điệu nhảy...); đóng, đóng một",
+      "detail": "- {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự đánh bạc"
+    },
+    {
+      "title": "演戯",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {えんぎ} • - {drama} , kịch; tuồng (cổ), (the drama) nghệ thuật kịch; nghệ thuật tuồng, sự việc có tính kịch",
+      "detail": "- {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự, sự đánh bạc"
+    },
+    {
+      "title": "為る",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {なる} • - {change} , sự đổi, sự thay đổi, sự biến đổi, trăng non, bộ quần áo sạch (để dự phòng) ((cũng) a change of clothes), tiền đổi, tiền lẻ, tiền phụ lại (cho khách hàng), nơi",
+      "detail": "- {be of use}"
+    },
+    {
+      "title": "煌く",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {きらめく} • - {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng",
+      "detail": "- {glisten} , tia sáng long lanh, ánh lấp lánh, sáng long lanh, lấp lánh"
+    },
+    {
+      "title": "煌めき",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {きらめき} • - {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng",
+      "detail": "- {glimmer} , tia sáng le lói; ngọn lửa chập chờn; ánh sáng lờ mờ, ý niệm mơ hồ, ý nghĩ mơ hồ (về vấn đề gì), le lói; chập chờn (ánh đèn...), tiêu tan (hy vong, kế hoạch...)"
+    },
+    {
+      "title": "煌めく",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {きらめく} • - {glitter} , ánh sáng lấp lánh, sự lộng lẫy; vẻ tráng lệ, vẻ rực rỡ, lấp lánh, rực rỡ, chói lọi, (tục ngữ) chớ thấy sáng mà ngỡ là vàng",
+      "detail": "- {glisten} , tia sáng long lanh, ánh lấp lánh, sáng long lanh, lấp lánh"
+    },
+    {
+      "title": "狂言",
+      "reading": "Từ vựng & Diễn đạt mở rộng",
+      "subtitle": "- {きょうげん} • - {play} , sự vui chơi, sự nô đùa, sự đùa giỡn; trò chơi, trò đùa, (thể dục,thể thao) sự đấu, sự chơi; trận đấu; cách chơi, lối chơi, (nghĩa bóng) lối chơi, cách xử sự,",
+      "detail": "- {drama} , kịch; tuồng (cổ), (the drama) nghệ thuật kịch; nghệ thuật tuồng, sự việc có tính kịch"
     }
   ]
 }
