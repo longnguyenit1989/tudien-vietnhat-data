@@ -1,0 +1,189 @@
+{
+  "id": "pack_onomatopoeia",
+  "category": "Giao tiếp tự nhiên",
+  "title": "Từ Tượng Thanh & Tượng Hình (Giongo / Gitaigo)",
+  "subtitle": "30+ từ cực hay dùng trong hội thoại hàng ngày và đề thi JLPT N3–N1",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "ドキドキ",
+      "reading": "どきどき",
+      "subtitle": "Hồi hộp, tim đập thình thịch",
+      "detail": "面接の前はとてもドキドキしました。"
+    },
+    {
+      "title": "ワクワク",
+      "reading": "わくわく",
+      "subtitle": "Háo hức, phấn khích chờ đợi",
+      "detail": "明日の旅行が楽しみでワクワクしています。"
+    },
+    {
+      "title": "ペラペラ",
+      "reading": "ぺらぺら",
+      "subtitle": "Nói ngoại ngữ lưu loát, trôi chảy",
+      "detail": "彼は日本語がペラペラです。"
+    },
+    {
+      "title": "ギリギリ",
+      "reading": "ぎりぎり",
+      "subtitle": "Sát nút, vừa kịp giờ",
+      "detail": "終電にギリギリ間に合いました。"
+    },
+    {
+      "title": "ピカピカ",
+      "reading": "ぴかぴか",
+      "subtitle": "Sáng bóng, mới tinh",
+      "detail": "掃除をして床がピカピカになりました。"
+    },
+    {
+      "title": "のんびり",
+      "reading": "のんびり",
+      "subtitle": "Thong thả, thư giãn, nhàn nhã",
+      "detail": "休日は家でゆっくり・のんびり過ごします。"
+    },
+    {
+      "title": "すっきり",
+      "reading": "すっきり",
+      "subtitle": "Sảng khoái, gọn gàng, nhẹ nhõm",
+      "detail": "シャワーを浴びて気分がすっきりしました。"
+    },
+    {
+      "title": "びっくり",
+      "reading": "びっくり",
+      "subtitle": "Giật mình, ngạc nhiên",
+      "detail": "突然のニュースにびっくりしました。"
+    },
+    {
+      "title": "しっかり",
+      "reading": "しっかり",
+      "subtitle": "Chắc chắn, nghiêm túc, vững vàng",
+      "detail": "基礎をしっかり身につけることが大切です。"
+    },
+    {
+      "title": "はっきり",
+      "reading": "はっきり",
+      "subtitle": "Rõ ràng, dứt khoát",
+      "detail": "自分の意見をはっきり伝えます。"
+    },
+    {
+      "title": "うっかり",
+      "reading": "うっかり",
+      "subtitle": "Lơ đễnh, vô ý quên mất",
+      "detail": "うっかり傘を電車に忘れてしまいました。"
+    },
+    {
+      "title": "ぐっすり",
+      "reading": "ぐっすり",
+      "subtitle": "Ngủ say giấc",
+      "detail": "昨夜は疲れてぐっすり眠れました。"
+    },
+    {
+      "title": "ぼんやり",
+      "reading": "ぼんやり",
+      "subtitle": "Lơ mơ, thẫn thờ, mờ nhạt",
+      "detail": "窓の外をぼんやり眺めていました。"
+    },
+    {
+      "title": "こっそり",
+      "reading": "こっそり",
+      "subtitle": "Lén lút, âm thầm",
+      "detail": "サプライズのためにこっそり準備しました。"
+    },
+    {
+      "title": "ぴったり",
+      "reading": "ぴったり",
+      "subtitle": "Vừa khít, đúng chuẩn",
+      "detail": "この靴は私の足にぴったりです。"
+    },
+    {
+      "title": "たっぷり",
+      "reading": "たっぷり",
+      "subtitle": "Đầy ắp, dồi dào, thoải mái",
+      "detail": "野菜がたっぷり入ったスープを作りました。"
+    },
+    {
+      "title": "ばっちり",
+      "reading": "ばっちり",
+      "subtitle": "Hoàn hảo, ngon lành, chuẩn bị kỹ",
+      "detail": "試験の準備はばっちりです！"
+    },
+    {
+      "title": "ぐんぐん",
+      "reading": "ぐんぐん",
+      "subtitle": "Tăng tiến vùn vụt, phát triển nhanh",
+      "detail": "毎日話していたら日本語がぐんぐん上達した。"
+    },
+    {
+      "title": "コツコツ",
+      "reading": "こつこつ",
+      "subtitle": "Cần mẫn, tích lũy từng chút một",
+      "detail": "毎日コツコツ単語を覚えています。"
+    },
+    {
+      "title": "イライラ",
+      "reading": "いらいら",
+      "subtitle": "Bực bội, sốt ruột, cáu kỉnh",
+      "detail": "渋滞で遅れそうになりイライラした。"
+    },
+    {
+      "title": "ニコニコ",
+      "reading": "にこにこ",
+      "subtitle": "Cười tươi, mỉm cười hiền hậu",
+      "detail": "彼女はいつもニコニコして優しいです。"
+    },
+    {
+      "title": "フラフラ",
+      "reading": "ふらふら",
+      "subtitle": "Choáng váng, lảo đảo (mệt/thiếu ngủ)",
+      "detail": "寝不足で頭がフラフラします。"
+    },
+    {
+      "title": "クタクタ",
+      "reading": "くたくた",
+      "subtitle": "Mệt lử, kiệt sức",
+      "detail": "一日中歩いてもうクタクタです。"
+    },
+    {
+      "title": "ボロボロ",
+      "reading": "ぼろぼろ",
+      "subtitle": "Cũ rách, tả tơi, tơi bời",
+      "detail": "使い込んだ辞書がボロボロになりました。"
+    },
+    {
+      "title": "ツルツル",
+      "reading": "つるつる",
+      "subtitle": "Trơn láng; tiếng húp mì",
+      "detail": "雪の道がツルツルして滑りやすいです。"
+    },
+    {
+      "title": "サクサク",
+      "reading": "さくさく",
+      "subtitle": "Giòn rụm; làm việc/chạy app nhanh mượt",
+      "detail": "このアプリは動きがサクサクして快適です。"
+    },
+    {
+      "title": "モチモチ",
+      "reading": "もちもち",
+      "subtitle": "Dẻo dai (bánh mochi, cơm ngon)",
+      "detail": "炊きたてのご飯がモチモチで美味しい。"
+    },
+    {
+      "title": "ホカホカ",
+      "reading": "ほかほか",
+      "subtitle": "Nóng hổi, bốc khói",
+      "detail": "冬はホカホカの肉まんが食べたくなります。"
+    },
+    {
+      "title": "ザワザワ",
+      "reading": "ざわざわ",
+      "subtitle": "Xôn xao, ồn ào tiếng nói chuyện",
+      "detail": "発表の前は会場がザワザワしていた。"
+    },
+    {
+      "title": "シーン",
+      "reading": "しーん",
+      "subtitle": "Im phăng phắc, tĩnh lặng",
+      "detail": "先生が入ってくると教室がシーンとなった。"
+    }
+  ]
+}

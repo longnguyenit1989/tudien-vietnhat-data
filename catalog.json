@@ -1,11 +1,31 @@
 [
   {
+    "id": "pack_adverbs_particles",
+    "category": "Chuyên sâu JLPT",
+    "title": "Phó từ & Trợ từ dễ nhầm lẫn (JLPT N5–N1)",
+    "subtitle": "Phân biệt sắc thái tinh tế giúp tránh bẫy đề thi JLPT & nói tự nhiên",
+    "itemCount": 18,
+    "sizeLabel": "~4 KB",
+    "url": "https://tudien-vietnhat-data.pages.dev/pack_adverbs_particles.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+  },
+  {
+    "id": "pack_business_email",
+    "category": "Chuyên sâu đi làm",
+    "title": "Mẫu Email & Họp hành Công sở Nhật",
+    "subtitle": "Các cụm câu chuẩn mực cho email khách hàng, báo cáo, xin nghỉ, họp nhóm",
+    "itemCount": 12,
+    "sizeLabel": "~4 KB",
+    "url": "https://tudien-vietnhat-data.pages.dev/pack_business_email.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+  },
+  {
     "id": "pack_dokkai",
     "category": "Đọc hiểu (Dokkai)",
     "title": "Đọc hiểu song ngữ Nhật – Việt (N5–N2)",
     "subtitle": "Các bài đọc ngắn về văn hóa, công việc & đời sống tại Nhật",
-    "itemCount": 5,
-    "sizeLabel": "~3 KB",
+    "itemCount": 10,
+    "sizeLabel": "~7 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_dokkai.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
   },
@@ -68,6 +88,36 @@
     "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_kaigo.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+  },
+  {
+    "id": "pack_kanji_compounds",
+    "category": "Chuyên sâu JLPT",
+    "title": "Từ ghép Hán tự (Jukugo) trọng tâm N3–N1",
+    "subtitle": "Các từ ghép 2 chữ Kanji xuất hiện nhiều nhất trong đọc hiểu & báo chí Nhật",
+    "itemCount": 20,
+    "sizeLabel": "~4 KB",
+    "url": "https://tudien-vietnhat-data.pages.dev/pack_kanji_compounds.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+  },
+  {
+    "id": "pack_keigo_business",
+    "category": "Chuyên sâu đi làm",
+    "title": "Kính ngữ Công sở Nhật Bản (Keigo)",
+    "subtitle": "Quy đổi Động từ thường → Tôn kính ngữ (尊敬語) & Khiêm nhường ngữ (謙譲語)",
+    "itemCount": 20,
+    "sizeLabel": "~6 KB",
+    "url": "https://tudien-vietnhat-data.pages.dev/pack_keigo_business.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+  },
+  {
+    "id": "pack_onomatopoeia",
+    "category": "Giao tiếp tự nhiên",
+    "title": "Từ Tượng Thanh & Tượng Hình (Giongo / Gitaigo)",
+    "subtitle": "30+ từ cực hay dùng trong hội thoại hàng ngày và đề thi JLPT N3–N1",
+    "itemCount": 30,
+    "sizeLabel": "~6 KB",
+    "url": "https://tudien-vietnhat-data.pages.dev/pack_onomatopoeia.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
   },
   {
     "id": "pack_places_names",

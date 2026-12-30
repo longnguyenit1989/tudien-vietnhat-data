@@ -1,0 +1,129 @@
+{
+  "id": "pack_keigo_business",
+  "category": "Chuyên sâu đi làm",
+  "title": "Kính ngữ Công sở Nhật Bản (Keigo)",
+  "subtitle": "Quy đổi Động từ thường → Tôn kính ngữ (尊敬語) & Khiêm nhường ngữ (謙譲語)",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "行く / 来る → いらっしゃる (Tôn kính) / 参る (Khiêm nhường)",
+      "reading": "いく・くる → いらっしゃる / まいる",
+      "subtitle": "Đi / Đến (Kính ngữ)",
+      "detail": "社長は明日大阪へいらっしゃいます。/ 私が伺います。"
+    },
+    {
+      "title": "いる → いらっしゃる (Tôn kính) / おる (Khiêm nhường)",
+      "reading": "いる → いらっしゃる / おる",
+      "subtitle": "Ở / Có mặt",
+      "detail": "田中部長はいらっしゃいますか。/ 私は社におります。"
+    },
+    {
+      "title": "見る → ご覧になる (Tôn kính) / 拝見する (Khiêm nhường)",
+      "reading": "みる → ごらんになる / はいけんする",
+      "subtitle": "Xem / Đọc",
+      "detail": "資料をご覧になりましたか。/ メールを拝見いたしました。"
+    },
+    {
+      "title": "言う → おっしゃる (Tôn kính) / 申す・申し上げる (Khiêm nhường)",
+      "reading": "いう → おっしゃる / もうす",
+      "subtitle": "Nói",
+      "detail": "お客様がおっしゃる通りです。/ グエンと申します。"
+    },
+    {
+      "title": "する → なさる (Tôn kính) / いたす (Khiêm nhường)",
+      "reading": "する → なさる / いたす",
+      "subtitle": "Làm",
+      "detail": "週末はいかがなさいましたか。/ すぐに対応いたします。"
+    },
+    {
+      "title": "食べる・飲む → 召し上がる (Tôn kính) / いただく (Khiêm nhường)",
+      "reading": "たべる・のむ → めしあがる / いただく",
+      "subtitle": "Ăn / Uống",
+      "detail": "どうぞ召し上がってください。/ 美味しくいただきました。"
+    },
+    {
+      "title": "知る → ご存じだ (Tôn kính) / 存じる (Khiêm nhường)",
+      "reading": "しる → ごぞんじだ / ぞんじる",
+      "subtitle": "Biết",
+      "detail": "その件をご存じでしょうか。/ 存じ上げております。"
+    },
+    {
+      "title": "聞く・訪ねる → 伺う (Khiêm nhường)",
+      "reading": "きく・たずねる → うかがう",
+      "subtitle": "Hỏi / Ghé thăm",
+      "detail": "一点伺ってもよろしいでしょうか。/ 明日御社へ伺います。"
+    },
+    {
+      "title": "会う → お目にかかる (Khiêm nhường)",
+      "reading": "あう → おめにかかる",
+      "subtitle": "Gặp gỡ",
+      "detail": "お目にかかれて光栄です。"
+    },
+    {
+      "title": "あげる → 差し上げる (Khiêm nhường)",
+      "reading": "あげる → さしあげる",
+      "subtitle": "Tặng / Gửi cho cấp trên",
+      "detail": "ささやかですがお土産を差し上げます。"
+    },
+    {
+      "title": "もらう → いただく (Khiêm nhường)",
+      "reading": "もらう → いただく",
+      "subtitle": "Nhận từ cấp trên/khách",
+      "detail": "貴重なご意見をいただきありがとうございます。"
+    },
+    {
+      "title": "くれる → くださる (Tôn kính)",
+      "reading": "くれる → くださる",
+      "subtitle": "Cấp trên/khách cho mình",
+      "detail": "部長が丁寧にご指導くださいました。"
+    },
+    {
+      "title": "待つ → お待ちいただく / お待ち申し上げる",
+      "reading": "まつ → おまちいただく",
+      "subtitle": "Chờ đợi",
+      "detail": "少々お待ちいただけますでしょうか。"
+    },
+    {
+      "title": "確認する → ご確認いただく / 確認いたす",
+      "reading": "かくにんする → ごかくにんいただく",
+      "subtitle": "Xác nhận / Kiểm tra",
+      "detail": "添付ファイルをご確認いただけますと幸いです。"
+    },
+    {
+      "title": "謝る → お詫び申し上げる",
+      "reading": "あやまる → おわびもうしあげる",
+      "subtitle": "Xin lỗi trang trọng",
+      "detail": "ご迷惑をおかけし、深くお詫び申し上げます。"
+    },
+    {
+      "title": "伝える → お伝えする / 申し伝える",
+      "reading": "つたえる → おつたえする",
+      "subtitle": "Nhắn lại / Truyền đạt",
+      "detail": "戻りましたらすぐにお伝えいたします。"
+    },
+    {
+      "title": "休む → お休みになる",
+      "reading": "やすむ → おやすみになる",
+      "subtitle": "Nghỉ ngơi",
+      "detail": "本日はお休みになってください。"
+    },
+    {
+      "title": "座る → お掛けになる",
+      "reading": "すわる → おかけになる",
+      "subtitle": "Ngồi xuống",
+      "detail": "どうぞこちらにお掛けください。"
+    },
+    {
+      "title": "読む → お読みになる / 拝読する",
+      "reading": "よむ → およみになる / はいどくする",
+      "subtitle": "Đọc (tài liệu/thư)",
+      "detail": "ご著書を拝読いたしました。"
+    },
+    {
+      "title": "借りる → 拝借する",
+      "reading": "かりる → はいしゃくする",
+      "subtitle": "Mượn",
+      "detail": "お知恵を拝借できますでしょうか。"
+    }
+  ]
+}

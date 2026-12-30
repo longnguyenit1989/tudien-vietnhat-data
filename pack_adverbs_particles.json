@@ -1,0 +1,117 @@
+{
+  "id": "pack_adverbs_particles",
+  "category": "Chuyên sâu JLPT",
+  "title": "Phó từ & Trợ từ dễ nhầm lẫn (JLPT N5–N1)",
+  "subtitle": "Phân biệt sắc thái tinh tế giúp tránh bẫy đề thi JLPT & nói tự nhiên",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "は vs が",
+      "reading": "わ vs が",
+      "subtitle": "は nhấn mạnh chủ đề/so sánh; が nhấn mạnh chủ ngữ mới hoặc thông tin chính",
+      "detail": "私は学生です (Chủ đề: tôi) / 私がやります (Chính tôi sẽ làm)."
+    },
+    {
+      "title": "に vs で (Địa điểm)",
+      "reading": "に vs で",
+      "subtitle": "に chỉ nơi tồn tại/đích đến; で chỉ nơi diễn ra hành động",
+      "detail": "東京に住んでいます (tồn tại) / 図書館で勉強します (hành động)."
+    },
+    {
+      "title": "せっかく",
+      "reading": "せっかく",
+      "subtitle": "Cất công, hiếm có dịp (đừng lãng phí)",
+      "detail": "せっかく日本に来たから、富士山を見たい。"
+    },
+    {
+      "title": "わざわざ",
+      "reading": "わざわざ",
+      "subtitle": "Cất công làm việc không bắt buộc (cảm kích hoặc mỉa mai)",
+      "detail": "遠くからわざわざお越しいただきありがとうございます。"
+    },
+    {
+      "title": "さすが",
+      "reading": "さすが",
+      "subtitle": "Quả nhiên là, đúng là (khen ngợi xứng danh)",
+      "detail": "さすがプロだけあって、仕事がとても早い。"
+    },
+    {
+      "title": "やっぱり / やはり",
+      "reading": "やっぱり",
+      "subtitle": "Quả nhiên là; suy cho cùng vẫn là",
+      "detail": "いろいろ迷ったけど、やっぱりこれにします。"
+    },
+    {
+      "title": "ちょうど",
+      "reading": "ちょうど",
+      "subtitle": "Vừa đúng, vừa khít (thời gian/số lượng)",
+      "detail": "今ちょうど駅に着いたところです。"
+    },
+    {
+      "title": "やっと",
+      "reading": "やっと",
+      "subtitle": "Cuối cùng cũng (sau nhiều vất vả, kết quả tốt)",
+      "detail": "三回目の挑戦でやっと合格できました。"
+    },
+    {
+      "title": "ついに",
+      "reading": "ついに",
+      "subtitle": "Cuối cùng thì (kết quả lớn, có thể tốt hoặc xấu)",
+      "detail": "長年の夢がついに実現しました。"
+    },
+    {
+      "title": "いつの間にか",
+      "reading": "いつのまにか",
+      "subtitle": "Lúc nào không hay",
+      "detail": "いつの間にか外が暗くなっていた。"
+    },
+    {
+      "title": "めったに〜ない",
+      "reading": "めったに〜ない",
+      "subtitle": "Hiếm khi (luôn đi với phủ định)",
+      "detail": "私はめったに風邪を引きません。"
+    },
+    {
+      "title": "なかなか〜ない",
+      "reading": "なかなか〜ない",
+      "subtitle": "Mãi mà không... (khó đạt được)",
+      "detail": "漢字がなかなか覚えられません。"
+    },
+    {
+      "title": "必ずしも〜ない",
+      "reading": "かならずしも〜ない",
+      "subtitle": "Không nhất thiết cứ... là...",
+      "detail": "高ければ必ずしも良いわけではない。"
+    },
+    {
+      "title": "せめて",
+      "reading": "せめて",
+      "subtitle": "Ít nhất thì cũng... (mong muốn tối thiểu)",
+      "detail": "忙しくても、せめて日曜日は休みたい。"
+    },
+    {
+      "title": "むしろ",
+      "reading": "むしろ",
+      "subtitle": "Thà rằng... còn hơn / Đúng hơn là...",
+      "detail": "彼は厳しいというより、むしろ優しい人だ。"
+    },
+    {
+      "title": "いわゆる",
+      "reading": "いわゆる",
+      "subtitle": "Cái gọi là...",
+      "detail": "これが、いわゆる『報連相』というものです。"
+    },
+    {
+      "title": "あらかじめ",
+      "reading": "あらかじめ",
+      "subtitle": "Trước, sẵn trước (trang trọng hơn 事前に)",
+      "detail": "あらかじめ資料に目を通しておいてください。"
+    },
+    {
+      "title": "ひとまず",
+      "reading": "ひとまず",
+      "subtitle": "Tạm thời trước mắt",
+      "detail": "ひとまず今の案で進めてみましょう。"
+    }
+  ]
+}

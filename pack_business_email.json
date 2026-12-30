@@ -1,0 +1,81 @@
+{
+  "id": "pack_business_email",
+  "category": "Chuyên sâu đi làm",
+  "title": "Mẫu Email & Họp hành Công sở Nhật",
+  "subtitle": "Các cụm câu chuẩn mực cho email khách hàng, báo cáo, xin nghỉ, họp nhóm",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "いつも大変お世話になっております。",
+      "reading": "いつもたいへんおせわになっております。",
+      "subtitle": "Mở đầu email khách hàng: Cảm ơn quý công ty luôn hỗ trợ.",
+      "detail": "株式会社〇〇 営業部 佐藤様 — いつも大変お世話になっております。"
+    },
+    {
+      "title": "お疲れ様です。〇〇です。",
+      "reading": "おつかれさまです。",
+      "subtitle": "Mở đầu email nội bộ công ty",
+      "detail": "お疲れ様です。開発部のグエンです。"
+    },
+    {
+      "title": "ご連絡ありがとうございます。",
+      "reading": "ごれんらくありがとうございます。",
+      "subtitle": "Cảm ơn đã liên lạc",
+      "detail": "早速のご連絡ありがとうございます。"
+    },
+    {
+      "title": "添付ファイルをご確認ください。",
+      "reading": "てんぷファイルをごかくにんください。",
+      "subtitle": "Nhờ kiểm tra file đính kèm",
+      "detail": "本日の議事録を添付いたしますので、ご確認ください。"
+    },
+    {
+      "title": "お忙しいところ恐れ入りますが、",
+      "reading": "おいそがしいところおそれいりますが、",
+      "subtitle": "Xin lỗi làm phiền lúc anh/chị bận, nhưng...",
+      "detail": "お忙しいところ恐れ入りますが、明日までにご返信いただけますと幸いです。"
+    },
+    {
+      "title": "ご確認のほどよろしくお願いいたします。",
+      "reading": "ごかくにんのほどよろしくおねがいいたします。",
+      "subtitle": "Kính nhờ anh/chị kiểm tra giúp (kết email nhờ việc)",
+      "detail": "以上、ご確認のほどよろしくお願いいたします。"
+    },
+    {
+      "title": "取り急ぎご報告まで。",
+      "reading": "とりいそぎごほうこくまで。",
+      "subtitle": "Xin báo cáo gấp trước (kết email báo nhanh)",
+      "detail": "まずは取り急ぎご報告まで。詳細は追ってご連絡いたします。"
+    },
+    {
+      "title": "ご迷惑をおかけし申し訳ございません。",
+      "reading": "ごめいわくをおかけしもうしわけございません。",
+      "subtitle": "Xin lỗi vì đã gây phiền phức",
+      "detail": "返信が遅くなり、ご迷惑をおかけし申し訳ございません。"
+    },
+    {
+      "title": "日程を調整させていただけますでしょうか。",
+      "reading": "にっていをちょうせいさせていただけますでしょうか。",
+      "subtitle": "Xin phép điều chỉnh lịch hẹn",
+      "detail": "打ち合わせの日程を調整させていただけますでしょうか。"
+    },
+    {
+      "title": "以下の通りご報告いたします。",
+      "reading": "いかのとおりごほうこくいたします。",
+      "subtitle": "Xin báo cáo theo nội dung dưới đây",
+      "detail": "今週の進捗を以下の通りご報告いたします。"
+    },
+    {
+      "title": "ご不明な点がございましたら、お知らせください。",
+      "reading": "ごふめいなてんがございましたら、おしらせください。",
+      "subtitle": "Nếu có điểm nào chưa rõ xin hãy báo lại",
+      "detail": "ご不明な点がございましたら、いつでもお気軽にお知らせください。"
+    },
+    {
+      "title": "引き続きよろしくお願いいたします。",
+      "reading": "ひきつづきよろしくおねがいいたします。",
+      "subtitle": "Kết email chuẩn: Rất mong tiếp tục nhận được sự hợp tác",
+      "detail": "今後とも引き続きよろしくお願いいたします。"
+    }
+  ]
+}

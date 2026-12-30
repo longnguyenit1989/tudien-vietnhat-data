@@ -1,0 +1,129 @@
+{
+  "id": "pack_kanji_compounds",
+  "category": "Chuyên sâu JLPT",
+  "title": "Từ ghép Hán tự (Jukugo) trọng tâm N3–N1",
+  "subtitle": "Các từ ghép 2 chữ Kanji xuất hiện nhiều nhất trong đọc hiểu & báo chí Nhật",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "傾向",
+      "reading": "けいこう (KHUYNH HƯỚNG)",
+      "subtitle": "Xu hướng, khuynh hướng",
+      "detail": "若者の間でキャッシュレス化が進む傾向にある。"
+    },
+    {
+      "title": "対策",
+      "reading": "たいさく (ĐỐI SÁCH)",
+      "subtitle": "Biện pháp ứng phó, giải pháp",
+      "detail": "台風に対する万全の対策を講じる。"
+    },
+    {
+      "title": "普及",
+      "reading": "ふきゅう (PHỔ CẬP)",
+      "subtitle": "Phổ biến rộng rãi",
+      "detail": "スマートフォンが世界中に普及した。"
+    },
+    {
+      "title": "促進",
+      "reading": "そくしん (XÚC TIẾN)",
+      "subtitle": "Thúc đẩy, đẩy mạnh",
+      "detail": "地域経済の活性化を促進する。"
+    },
+    {
+      "title": "維持",
+      "reading": "いじ (DUY TRÌ)",
+      "subtitle": "Duy trì, giữ vững",
+      "detail": "高い品質を維持するために検査を徹底する。"
+    },
+    {
+      "title": "削減",
+      "reading": "さくげん (TƯỚC GIẢM)",
+      "subtitle": "Cắt giảm (chi phí, thời gian)",
+      "detail": "無駄なコストを削減する工夫が必要だ。"
+    },
+    {
+      "title": "拡充",
+      "reading": "かくじゅう (KHUẾCH SUNG)",
+      "subtitle": "Mở rộng và làm phong phú thêm",
+      "detail": "サポート体制をさらに拡充する予定です。"
+    },
+    {
+      "title": "徹底",
+      "reading": "てってい (TRIỆT ĐỂ)",
+      "subtitle": "Thực hiện triệt để, nghiêm ngặt",
+      "detail": "情報セキュリティの徹底が求められる。"
+    },
+    {
+      "title": "把握",
+      "reading": "はあく (BÁ ÁC)",
+      "subtitle": "Nắm bắt, hiểu rõ tình hình",
+      "detail": "現場の状況を正確に把握する。"
+    },
+    {
+      "title": "検証",
+      "reading": "けんしょう (KIỂM CHỨNG)",
+      "subtitle": "Kiểm chứng, xác minh",
+      "detail": "仮説を実験データで検証する。"
+    },
+    {
+      "title": "推進",
+      "reading": "すいしん (THÔI TIẾN)",
+      "subtitle": "Xúc tiến, đẩy mạnh triển khai",
+      "detail": "社内のデジタル化を推進しています。"
+    },
+    {
+      "title": "連携",
+      "reading": "れんけい (LIÊN HUỀ)",
+      "subtitle": "Liên kết, phối hợp chặt chẽ",
+      "detail": "他部署と密に連携して進めます。"
+    },
+    {
+      "title": "配慮",
+      "reading": "はいりょ (PHỐI LỰ)",
+      "subtitle": "Sự quan tâm, chu đáo",
+      "detail": "高齢者への配慮を忘れない設計。"
+    },
+    {
+      "title": "貢献",
+      "reading": "こうけん (CỐNG HIẾN)",
+      "subtitle": "Đóng góp, cống hiến",
+      "detail": "社会の発展に貢献する仕事がしたい。"
+    },
+    {
+      "title": "克服",
+      "reading": "こくふく (KHẮC PHỤC)",
+      "subtitle": "Vượt qua, khắc phục",
+      "detail": "苦手な発音を毎日練習して克服した。"
+    },
+    {
+      "title": "簡潔",
+      "reading": "かんけつ (GIẢN KHIẾT)",
+      "subtitle": "Ngắn gọn, súc tích",
+      "detail": "結論から簡潔に説明する。"
+    },
+    {
+      "title": "迅速",
+      "reading": "じんそく (TẤN TỐC)",
+      "subtitle": "Nhanh chóng, kịp thời",
+      "detail": "迅速な対応に感謝申し上げます。"
+    },
+    {
+      "title": "柔軟",
+      "reading": "じゅうなん (NHU NHUYỄN)",
+      "subtitle": "Linh hoạt, mềm dẻo",
+      "detail": "状況に応じて柔軟に対応する。"
+    },
+    {
+      "title": "不可欠",
+      "reading": "ふかけつ (BẤT KHẢ KHUYẾT)",
+      "subtitle": "Không thể thiếu, thiết yếu",
+      "detail": "成功には継続的な努力が不可欠だ。"
+    },
+    {
+      "title": "画期的",
+      "reading": "かっきてき (HOẠCH KỲ ĐÍCH)",
+      "subtitle": "Mang tính đột phá",
+      "detail": "画期的なアイデアが採用された。"
+    }
+  ]
+}
