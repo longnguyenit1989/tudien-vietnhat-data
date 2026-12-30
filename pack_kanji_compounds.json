@@ -3,7 +3,7 @@
   "category": "Chuyên sâu JLPT",
   "title": "Từ ghép Hán tự (Jukugo) trọng tâm N3–N1",
   "subtitle": "Các từ ghép 2 chữ Kanji xuất hiện nhiều nhất trong đọc hiểu & báo chí Nhật",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc 500+ Từ ghép Hán tự (Jukugo) từ OVDP (GNU GPL v2+)",
   "items": [
     {
       "title": "傾向",
@@ -124,6 +124,2886 @@
       "reading": "かっきてき (HOẠCH KỲ ĐÍCH)",
       "subtitle": "Mang tính đột phá",
       "detail": "画期的なアイデアが採用された。"
+    },
+    {
+      "title": "一一",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちいち} • - {いついつ}",
+      "detail": "- {one by one}"
+    },
+    {
+      "title": "一丁",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちょう} • - {one block (city)}",
+      "detail": "- {piece} , mảnh, mẩu, miếng, viên, cục, khúc..., bộ phận, mảnh rời, (thương nghiệp) đơn vị, cái, chiếc, tấm cuộn (vải); thùng (rượu...), bức (tranh); bài (thơ); bản (nhạc); vở (kị"
+    },
+    {
+      "title": "一三",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一世",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせ} • - {いっせい}",
+      "detail": "- {lifetime} , đời, cả cuộc đời, suốt đời"
+    },
+    {
+      "title": "一両",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちりょう} • - {one vehicle}",
+      "detail": "- {one ryou (old coin)}"
+    },
+    {
+      "title": "一丸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちがん} • - {lump} , cục, tảng, miếng, cái bướu, chỗ sưng u lên, chỗ u lồi lên, cả mớ, toàn bộ, toàn thể, người đần độn, người chậm chạp, đại ích kỷ, cảm thấy cổ họng như nghẹn tắ",
+      "detail": "- {(into) one}"
+    },
+    {
+      "title": "一久",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一之",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一也",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一事",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじ} • - {one thing}",
+      "detail": ""
+    },
+    {
+      "title": "一二",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちに} • - {the first and second}",
+      "detail": "- {few} , ít vải, (a few) một vài, một ít, ít, số ít, vài, một số kha khá, một số khá nhiều, thiểu số; số được chọn lọc, một số, một số không lớn"
+    },
+    {
+      "title": "一人",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちにん} • - {ひとり}",
+      "detail": "- {one person}"
+    },
+    {
+      "title": "一仁",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一介",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかい} • - {mere} , (thơ ca) ao; hồ, chỉ là",
+      "detail": "- {only ...}"
+    },
+    {
+      "title": "一代",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだい} • - {generation} , sự sinh ra, sự phát sinh ra, thế hệ, đời, (điện học) sự phát điện",
+      "detail": "- {lifetime} , đời, cả cuộc đời, suốt đời"
+    },
+    {
+      "title": "一件",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけん} • - {matter} , chất, vật chất, đề, chủ đề, nội dung, vật, vật phẩm, việc, chuyện, điều, sự kiện, vấn đề, việc quan trọng, chuyện quan trọng, số ước lượng, khoảng độ (thời ",
+      "detail": "- {item} , khoản (ghi số...), món (ghi trong đơn hàng...); tiết mục, tin tức; (từ lóng) món tin (có thể đăng báo...)"
+    },
+    {
+      "title": "一任",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちにん} • - {entrusting}",
+      "detail": ""
+    },
+    {
+      "title": "一会",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一伸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一位",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちい} • - {first place}",
+      "detail": "- {first rank}"
+    },
+    {
+      "title": "一佐",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさ} • - {colonel (JSDF)}",
+      "detail": ""
+    },
+    {
+      "title": "一体",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったい} • - {one object}",
+      "detail": "- {one body}"
+    },
+    {
+      "title": "一例",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちれい} • - {example} , thí dụ, ví dụ, mẫu, gương mẫu, gương, cái để làm gương, tiền lệ, lệ trước, vật so sánh, cái tương đương, dùng làm thí dụ, dùng làm mẫu; dùng làm gương",
+      "detail": "- {instance} , thí dụ, ví dụ (chứng minh, minh hoạ), trường hợp cá biệt, (pháp lý) sự xét xử, theo đề nghị của, theo sự gợi ý của, trước tiên ở giai đoạn đầu, đưa (sự kiện...) làm "
+    },
+    {
+      "title": "一俵",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴょう} • - {one (straw) bagful}",
+      "detail": ""
+    },
+    {
+      "title": "一個",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {piece} , mảnh, mẩu, miếng, viên, cục, khúc..., bộ phận, mảnh rời, (thương nghiệp) đơn vị, cái, chiếc, tấm cuộn (vải); thùng (rượu...), bức (tranh); bài (thơ); bản (nhạ",
+      "detail": "- {fragment} , mảnh, mảnh vỡ, khúc, đoạn, mấu (của cái gì không liên tục hay chưa hoàn thành), tác phẩm chưa hoàn thành"
+    },
+    {
+      "title": "一倍",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちばい} • - {one share}",
+      "detail": "- {one amount}"
+    },
+    {
+      "title": "一儀",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぎ} • - {incident} , (+ to) vốn có, vốn gắn liền với, vốn liên quan với, (vật lý) tới, (pháp lý) phụ thuộc vào, gắn liền với, việc xảy ra, việc bất ngờ xảy ra, việc tình cờ xảy",
+      "detail": ""
+    },
+    {
+      "title": "一億",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちおく} • - {100,000,000}",
+      "detail": "- {one hundred million}"
+    },
+    {
+      "title": "一儲",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひともうけ} • - {money-making} , sự làm tiền, sự mang lợi, sự đúc tiền, mang lợi, có thể làm lợi",
+      "detail": ""
+    },
+    {
+      "title": "一元",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちげん} • - {unitary} , đơn nhất, nguyên khối, nhất thể, thuộc về đơn vị",
+      "detail": ""
+    },
+    {
+      "title": "一先",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとまず} • - {for the present}",
+      "detail": "- {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận, cạch đến g"
+    },
+    {
+      "title": "一光",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一党",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとう} • - {party} , đảng, đảng Cộng sản, sự đứng về phe (trong vấn đề chính trị); sự trung thành với phe đảng, (định ngữ) (thuộc) đảng, có tính chất đảng phái, tiệc, buổi liên h",
+      "detail": "- {clique} , bọn, phường, tụi, bè lũ"
+    },
+    {
+      "title": "一入",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとしお} • - {still more}",
+      "detail": "- {especially} , đặc biệt là, nhất là"
+    },
+    {
+      "title": "一具",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぐ} • - {one set}",
+      "detail": ""
+    },
+    {
+      "title": "一円",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちえん} • - {whole district}",
+      "detail": "- {one yen}"
+    },
+    {
+      "title": "一冊",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさつ} • - {one copy (e.g. book)}",
+      "detail": ""
+    },
+    {
+      "title": "一再",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさい} • - {once or twice}",
+      "detail": "- {repeatedly} , lặp đi lặp lại nhiều lần"
+    },
+    {
+      "title": "一刀",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとう} • - {sword (blade)}",
+      "detail": "- {single stroke}"
+    },
+    {
+      "title": "一分",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぶ} • - {one tenth}",
+      "detail": "- {one hundredth}"
+    },
+    {
+      "title": "一切",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさい} • - {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng ng",
+      "detail": "- {everything} , mọi vật, tất cả, mọi cái, tất cả mọi thứ, cái quan trọng bậc nhất, điều quan trọng bậc nhất"
+    },
+    {
+      "title": "一列",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちれつ} • - {row} , hàng, dây, dãy nhà phố, hàng ghế (trong rạp hát...), hàng cây, luống (trong vườn), việc rất khó làm ((từ Mỹ,nghĩa Mỹ)) một việc hắc búa, không đáng một trinh, ",
+      "detail": "- {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, phòng tuyến"
+    },
+    {
+      "title": "一別",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちべつ} • - {parting} , sự chia ly, sự chia tay, sự từ biệt, đường ngôi (của tóc), chỗ rẽ, ngã ba",
+      "detail": ""
+    },
+    {
+      "title": "一利",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちり} • - {one advantage}",
+      "detail": ""
+    },
+    {
+      "title": "一刻",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこく} • - {minute} , phút, một lúc, một lát, một thời gian ngắn, (toán học) phút (1 thoành 0 của một độ), (ngoại giao) giác the, (số nhiều) biên bản, đúng giờ, ngay khi, tính ph",
+      "detail": "- {moment} , chốc, lúc, lát, tầm quan trọng, tính trọng yếu, (kỹ thuật),  (vật lý) Mômen"
+    },
+    {
+      "title": "一割",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちわり} • - {ten percent}",
+      "detail": ""
+    },
+    {
+      "title": "一助",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょ} • - {help} , sự giúp đỡ, sự cứu giúp, sự giúp ích, phương cứu chữa, lối thoát, phần đưa mời (đồ ăn, đồ uống), (từ Mỹ,nghĩa Mỹ) người làm, người giúp việc trong nhà, giúp đ",
+      "detail": ""
+    },
+    {
+      "title": "一勝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょう} • - {one win or victory}",
+      "detail": ""
+    },
+    {
+      "title": "一勺",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゃく} • - {one shaku}",
+      "detail": ""
+    },
+    {
+      "title": "一匹",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴき} • - {one animal}",
+      "detail": "- {two-tbolt of cloth}"
+    },
+    {
+      "title": "一区",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっく} • - {district} , địa hạt, khu vực, quận, huyện, khu, vùng, miền, (từ Mỹ,nghĩa Mỹ) khu vực bầu cử, (tôn giáo) giáo khu nhỏ, thuộc địa hạt, thuộc quận, thuộc huyện, thuộc khu",
+      "detail": "- {ward} , sự trông nom, sự bảo trợ; sự giam giữ, khu, khu vực (thành phố), phòng, khu (nhà thương); phòng giam (nhà tù), (số nhiều) khe răng chìa khoá, (từ cổ,nghĩa cổ) (thể dục,t"
+    },
+    {
+      "title": "一千",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせん} • - {1,000}",
+      "detail": "- {one thousand}"
+    },
+    {
+      "title": "一升",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょう} • - {unit of old Japanese liquid measurement}",
+      "detail": "- {1800 cc}"
+    },
+    {
+      "title": "一半",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱん} • - {half} , (một) nửa, phân chia đôi, nửa giờ, ba mươi phút, phần thưởng một nửa (không hoàn toàn là một nửa), học kỳ (ở những trường học có hai học kỳ trong một năm), vợ",
+      "detail": "- {part} , phần, bộ phận, tập (sách), bộ phận cơ thể, phần việc, nhiệm vụ, vai, vai trò; lời nói của một vai kịch; bản chép lời của một vai kịch, (số nhiều) nơi, vùng, phía, bè, (â"
+    },
+    {
+      "title": "一博",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一双",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそう} • - {pair (of screens)}",
+      "detail": ""
+    },
+    {
+      "title": "一反",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったん} • - {one-tenth hectare}",
+      "detail": ""
+    },
+    {
+      "title": "一叢",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとむら} • - {copse} , (như) coppice, gây bãi cây nhỏ",
+      "detail": "- {crowd} , đám đông, (the crowd) quần chúng, (thông tục) bọn, lũ, nhóm, tụi, cánh, đống, vô số, crowd of sail (hàng hải) sự căng hết (thảy) buồm, sự căng nhiều buồm, anh ta chẳng "
+    },
+    {
+      "title": "一口",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとくち} • - {mouthful} , miếng (đầy mồm)",
+      "detail": "- {one word}"
+    },
+    {
+      "title": "一句",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっく} • - {phrase (verse, line)}",
+      "detail": "- {one haiku-poem}"
+    },
+    {
+      "title": "一台",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだい} • - {one machine}",
+      "detail": "- {one vehicle}"
+    },
+    {
+      "title": "一号",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちごう} • - {number one}",
+      "detail": ""
+    },
+    {
+      "title": "一同",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちどう} • - {all present}",
+      "detail": "- {all concerned}"
+    },
+    {
+      "title": "一名",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちめい} • - {one person}",
+      "detail": "- {another name}"
+    },
+    {
+      "title": "一向",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひたすら} • - {earnestly} , nghiêm túc, nghiêm chỉnh",
+      "detail": "- {いっこう}"
+    },
+    {
+      "title": "一周",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとめぐり} • - {いっしゅう}",
+      "detail": "- {once around}"
+    },
+    {
+      "title": "一味",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちみ} • - {clan} , thị tộc, bè đảng, phe cánh",
+      "detail": "- {ingredient} , phần hợp thành, thành phần"
+    },
+    {
+      "title": "一命",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちめい} • - {life} , sự sống, đời sống, sinh mệnh, tính mệnh, đời, người đời, cuộc sống, sự sinh sống, sự sinh tồn, cách sống, đời sống, cách sinh hoạt, sinh khí, sinh lực, sự hoạ",
+      "detail": "- {command} , lệnh, mệnh lệnh, quyền chỉ huy, quyền điều khiển, sự làm chủ, sự kiềm chế, sự nén, sự tinh thông, sự thành thạo, đội quân (dưới quyền chỉ huy của một sĩ quan), bộ tư "
+    },
+    {
+      "title": "一品",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴん} • - {item} , khoản (ghi số...), món (ghi trong đơn hàng...); tiết mục, tin tức; (từ lóng) món tin (có thể đăng báo...)",
+      "detail": "- {article} , bài báo, điều khoản, mục, đồ, thức, vật phẩm; hàng, (ngôn ngữ học) mạo từ, lúc chết, lúc tắt thở, đặt thành điều khoản, đặt thành mục, cho học việc theo những điều kh"
+    },
+    {
+      "title": "一哉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一員",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちいん} • - {person} , con người, người, (nghĩa xấu) gã, anh chàng, thằng cha, mụ, ả..., bản thân, thân hình, vóc dáng, nhân vật (tiểu thuyết, kịch), (tôn giáo) ngôi, (pháp lý) ph",
+      "detail": "- {member} , (sinh vật học) chân, tay, chi, bộ phạn (của một toàn thể), thành viên, hội viên, vế (của một câu, một phương trình), cái lưỡi"
+    },
+    {
+      "title": "一問",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちもん} • - {question} , câu hỏi, vấn đề; điều bàn đến, điều nói đến, xin đi vào đề, sự nghi ngờ, (từ cổ,nghĩa cổ) sự tra tấn để bắt cung khai, coi như vấn đề đưa ra là đã quyết đ",
+      "detail": ""
+    },
+    {
+      "title": "一喜",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一喝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかつ} • - {cry in thundering voice}",
+      "detail": "- {roar} , tiếng gầm, tiếng rống, tiếng ầm ầm, tiếng la hét, tiếng om sòm, tiếng cười phá lên, gầm, rống lên (sư tử, hổ...), nổ đùng đùng, nổ ầm ầm, vang lên ầm ầm, la thét om sòm,"
+    },
+    {
+      "title": "一回",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかい} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": "- {time} , thời gian, thì giờ, thời, thời buổi, mùa, dịp, cơ hội, thời cơ, thời kỳ, thời đại, đời, thời hạn, kỳ hạn, giờ, lúc, lần, lượt, phen, (âm nhạc) nhịp, hết sức khẩn trương;"
+    },
+    {
+      "title": "一因",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちいん} • - {cause} , nguyên nhân, nguyên do, căn nguyên, lẽ, cớ, lý do, động cơ, (pháp lý) việc kiện, việc tố tụng, mục tiêu, mục đích, sự nghiệp, đại nghĩa, chính nghĩa, vì, the",
+      "detail": ""
+    },
+    {
+      "title": "一団",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだん} • - {body} , thân thể, thể xác, xác chết, thi thể, thân (máy, xe, tàu, cây...), nhóm, đoàn, đội, ban, hội đồng, khối; số lượng lớn; nhiều, con người, người, vật thể, tạo n",
+      "detail": "- {group} , nhóm, (hoá học) nhóm, gốc, hợp thành nhóm; tập hợp lại, phân loại, phân loại, phân hạng, phân phối theo nhóm, (nghệ thuật) tạo nên sự hoà hợp màu sắc"
+    },
+    {
+      "title": "一国",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこく} • - {whole country}",
+      "detail": "- {stubborn} , bướng bỉnh, ương bướng, ngoan cố, ngoan cường, không lay chuyển được; không gò theo được"
+    },
+    {
+      "title": "一堂",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちどう} • - {one building (hall, temple, shrine, room)}",
+      "detail": ""
+    },
+    {
+      "title": "一報",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぽう} • - {information} , sự cung cấp tin tức; sự thông tin, tin tức, tài liệu; kiến thức, (pháp lý) điều buộc tội",
+      "detail": ""
+    },
+    {
+      "title": "一場",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょう} • - {one time (place)}",
+      "detail": ""
+    },
+    {
+      "title": "一塁",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちるい} • - {first base} , (bóng chày) điểm đầu tiên trong bốn điểm phải được chạm bóng",
+      "detail": "- {fort} , pháo đài, công sự, vị trí phòng thủ, phòng ngự, cố thủ, duy trì tình trạng sãn c"
+    },
+    {
+      "title": "一塊",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかい} • - {ひとかたまり}",
+      "detail": "- {one lump}"
+    },
+    {
+      "title": "一塩",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとしお} • - {slightly salted}",
+      "detail": ""
+    },
+    {
+      "title": "一士",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {private first class (JSDF)}",
+      "detail": ""
+    },
+    {
+      "title": "一声",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせい} • - {ひとこえ}",
+      "detail": "- {(a) voice}"
+    },
+    {
+      "title": "一変",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぺん} • - {complete change}",
+      "detail": "- {about-face} , (quân sự) sự quay đằng sau, sự trở mặt, sự thay đổi hẳn thái độ, sự thay đổi hẳn ý kiến, (quân sự) quay đằng sau"
+    },
+    {
+      "title": "一夏",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一夕",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせき} • - {one evening}",
+      "detail": "- {some evenings}"
+    },
+    {
+      "title": "一夜",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちや} • - {ひとや}",
+      "detail": "- {ひとよ}"
+    },
+    {
+      "title": "一夢",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちむ} • - {dream} , giấc mơ, giấc mộng, sự mơ mộng, sự mơ màng, sự mộng tưởng, điều mơ tưởng, điều mơ ước; điều kỳ ảo như trong giấc mơ, mơ, nằm mơ thấy, mơ màng, mơ mộng, vẩn vơ",
+      "detail": "- {fleeting thing}"
+    },
+    {
+      "title": "一大",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだい} • - {one large...}",
+      "detail": ""
+    },
+    {
+      "title": "一天",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってん} • - {the whole sky}",
+      "detail": "- {firmament} , bầu trời"
+    },
+    {
+      "title": "一夫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一失",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしつ} • - {disadvantage (defect, error)}",
+      "detail": ""
+    },
+    {
+      "title": "一女",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょ} • - {daughter} , con gái",
+      "detail": "- {the eldest daughter}"
+    },
+    {
+      "title": "一如",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちにょ} • - {oneness} , tính chất duy nhất, tính chất độc nhất, tính chất thống nhất, tính chất tổng thể, tính chất hoà hợp, tính chất không thay đổi",
+      "detail": ""
+    },
+    {
+      "title": "一子",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {ひとりご}",
+      "detail": "- {ひとりっこ}"
+    },
+    {
+      "title": "一孔",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一字",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじ} • - {letter} , chữ cái, chữ, thư, thư tín, nghĩa chật hẹp, nghĩa mặt chữ, (số nhiều) văn học, văn chương, (từ Mỹ,nghĩa Mỹ) huy hiệu (tặng cho sinh viên có thành tích thể th",
+      "detail": "- {character} , tính nết, tính cách; cá tính, đặc tính, đặc điểm; nét đặc sắc, chí khí, nghị lực, nhân vật, người lập dị, tên tuổi, danh tiếng, tiếng, giấy chứng nhận (về năng lực,"
+    },
+    {
+      "title": "一存",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぞん} • - {one's own discretion (idea, responsibility)}",
+      "detail": ""
+    },
+    {
+      "title": "一宇",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[noun] Một ngôi nhà hay tòa nhà. • [name] Một tên dành cho nam",
+      "detail": "(Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)"
+    },
+    {
+      "title": "一宏",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一宗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅう} • - {sect} , bè phái, môn phái, giáo phái",
+      "detail": "- {denomination} , sự cho tên là, sự đặt tên là, sự gọi tên là; sự gọi, loại, hạng, loại đơn vị (tiền tệ, trọng lượng...); tên chỉ loại, tên chỉ hạng, giáo phái, tiền tệ"
+    },
+    {
+      "title": "一定",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってい} • - {いちじょう}",
+      "detail": "- {fixed} , đứng yên, bất động, cố định, được bố trí trước, (từ Mỹ,nghĩa Mỹ) mọi người đã có đẻ cái cần thiết"
+    },
+    {
+      "title": "一実",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho cả hai giới • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一室",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしつ} • - {one room}",
+      "detail": ""
+    },
+    {
+      "title": "一宮",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên địa danh:; một thành phố của Aichi, Nhật Bản; một thị trấn của Hoi, Aichi, Nhật Bản; một thị trấn của Chōsei, Chiba, Nhật Bản • [noun] Cung điện",
+      "detail": "(Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)"
+    },
+    {
+      "title": "一家",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっか} • - {いっけ}",
+      "detail": "- {house} , nhà ở, căn nhà, toà nhà, nhà, chuồng, quán trọ, quán rượu, tiệm (rượu...), (chính trị) viện (trong quốc hội), rạp hát, nhà hát, người xem, khán giả; buổi biểu diễn (ở n"
+    },
+    {
+      "title": "一宿",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅく} • - {staying one night}",
+      "detail": ""
+    },
+    {
+      "title": "一審",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしん} • - {first instance}",
+      "detail": "- {first trial}"
+    },
+    {
+      "title": "一寸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっすん} • - {one} , một, như thế không thay đổi, (xem) all, kết hôn, lấy nhau, một, một giờ, cú đấm, tính tống thể và tính thống nhất, đã làm lành (với ai), đồng ý (với ai), (xem)",
+      "detail": "- {one sun}"
+    },
+    {
+      "title": "一対",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっつい} • - {pair (of screens or vases, etc.)}",
+      "detail": ""
+    },
+    {
+      "title": "一封",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぷう} • - {sealed letter}",
+      "detail": "- {sealed document}"
+    },
+    {
+      "title": "一将",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょう} • - {general} , chung, chung chung, tổng, (quân sự) tổng hành dinh, (quân sự) bộ tổng tham mưu, thường, người bán bách hoá, bệnh viện đa khoa, bác sĩ đa khoa, người đọc đ",
+      "detail": ""
+    },
+    {
+      "title": "一尉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちい} • - {captain (JSDF)}",
+      "detail": ""
+    },
+    {
+      "title": "一尺",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゃく} • - {approx 30 cm}",
+      "detail": ""
+    },
+    {
+      "title": "一局",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきょく} • - {one game (checkers, etc.)}",
+      "detail": ""
+    },
+    {
+      "title": "一層",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそう} • - {much more}",
+      "detail": "- {still more}"
+    },
+    {
+      "title": "一山",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさん} • - {ひとやま}",
+      "detail": "- {mountain} , núi, (nghĩa bóng) núi, đống to, (xem) molehill, đầu voi đuôi chuột"
+    },
+    {
+      "title": "一巡",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじゅん} • - {beat} , sự đập; tiếng đập, khu vực đi tuần (của cảnh sát); sự đi tuần, (thông tục) cái trội hơn hẳn, cái vượt hơn hẳn, (âm nhạc) nhịp, nhịp đánh (của người chỉ huy d",
+      "detail": "- {round} , tròn, tròn, chẵn, (từ Mỹ,nghĩa Mỹ) khứ hồi, theo vòng tròn, vòng quanh, thẳng thắn, chân thật, nói không úp mở, sang sảng, vang (giọng), lưu loát, trôi chảy (văn), nhan"
+    },
+    {
+      "title": "一己",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {personal} , cá nhân, tư, riêng, nói đến cá nhân, ám chỉ cá nhân, chỉ trích cá nhân, nhân cách hoá, là hiện thân của",
+      "detail": "- {private} , riêng, tư, cá nhân, riêng, mật, kín, xa vắng, khuất nẻo, hẻo lánh (chỗ, nơi), (từ cổ,nghĩa cổ) thích ẩn dật, thích sống cách biệt (người), lính trơn, binh nhì, lính t"
+    },
+    {
+      "title": "一巻",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとまき} • - {one roll}",
+      "detail": "- {いっかん}"
+    },
+    {
+      "title": "一帖",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょう} • - {quire (of paper)}",
+      "detail": ""
+    },
+    {
+      "title": "一席",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせき} • - {sitting} , sự ngồi; sự đặt ngồi, buổi họp, lần, lúc, lượt (ngồi), sự ngồi làm mẫu vẽ; buổi ngồi làm mẫu vẽ, ghế dành riêng (trong nhà thờ), ổ trứng, lứa trứng",
+      "detail": "- {feast} , bữa tiệc, yến tiệc, ngày lễ, ngày hội hè, (nghĩa bóng) sự hứng thú, dự tiệc, tiệc tùng; ăn cỗ, thoả thuê, thết tiệc, chiêu đâi, khoản đãi, (+ away) tiệc tùng hết (thời "
+    },
+    {
+      "title": "一帯",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったい} • - {region} , vùng, miền, tầng lớp (quyển khí...), lĩnh vực, khoảng, địa ngục, âm ti, trời, thiên đường",
+      "detail": "- {zone} , (địa lý,địa chất) đới, khu vực, miền; vùng, (từ cổ,nghĩa cổ),  (thơ ca) dây nịt, dây dưng, chia thành đới, chia thành khu vực, quy vùng"
+    },
+    {
+      "title": "一幅",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぷく} • - {scroll} , cuộn giấy, cuộn da lừa, cuộn sách, cuộc câu đối; (từ cổ,nghĩa cổ) bảng danh sách, (từ hiếm,nghĩa hiếm) đường xoáy ốc, hình trang trí dạng cuộn, (từ hiếm,ngh",
+      "detail": ""
+    },
+    {
+      "title": "一幕",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとまく} • - {one act}",
+      "detail": ""
+    },
+    {
+      "title": "一平",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一年",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちねん} • - {ひととし}",
+      "detail": "- {ひととせ}"
+    },
+    {
+      "title": "一幸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一度",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちど} • - {ひとたび}",
+      "detail": "- {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận, cạch đến g"
+    },
+    {
+      "title": "一座",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちざ} • - {the party}",
+      "detail": "- {those present}"
+    },
+    {
+      "title": "一廉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかど} • - {ひとかど}",
+      "detail": "- {superiority} , sự cao hơn (chức vị), sự ở trên, sự đứng trên, tính hơn hẳn, tính ưu việt, (xem) complex"
+    },
+    {
+      "title": "一式",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしき} • - {complete set}",
+      "detail": "- {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng người một, tấ"
+    },
+    {
+      "title": "一弘",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一張",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちょう} • - {one pair (set) of clothes}",
+      "detail": ""
+    },
+    {
+      "title": "一彦",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一彰",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一役",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちやく} • - {office} , sự giúp đỡ, nhiệm vụ, chức vụ, lễ nghi, (tôn giáo) hình thức thờ phụng; kính, lễ truy điệu, cơ quan, sở, văn phòng, phòng giấy, chi nhánh, cơ sở (hãng buôn)",
+      "detail": "- {important office}"
+    },
+    {
+      "title": "一往",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちおう} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": "- {tentatively} , ướm, thử, ngập ngừng; thăm dò, không dứt khoát, không quả quyết"
+    },
+    {
+      "title": "一律",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちりつ} • - {evenness} , sự ngang bằng, sự đều đặn, tính điềm đạm, tính bình thản, tính công bằng",
+      "detail": "- {uniformity} , tính giống nhau, tính đồng dạng, tính chất (trạng thái) không thay đổi, tính đều đều, tính đơn điệu"
+    },
+    {
+      "title": "一得",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとく} • - {one advantage}",
+      "detail": "- {merit} , giá trị, công, công lao, công trạng, ((thường) số nhiều) công tội; (pháp lý) kẽ phải trái, đáng, xứng đáng"
+    },
+    {
+      "title": "一徳",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとく} • - {virtue} , đức, đức hạnh, đức tính, tính tốt, trinh tiết, tiết nghĩa, công dụng; tác dụng, hiệu quả, hiệu lực, theo, vì; với tư cách, (xem) necessity",
+      "detail": ""
+    },
+    {
+      "title": "一徹",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってつ} • - {obstinate} , bướng bỉnh, cứng đầu cứng cổ, khó bảo; ngoan cố, (y học) dai dẳng, khó chữa",
+      "detail": "- {stubborn} , bướng bỉnh, ương bướng, ngoan cố, ngoan cường, không lay chuyển được; không gò theo được"
+    },
+    {
+      "title": "一心",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしん} • - {one mind}",
+      "detail": "- {wholeheartedness} , sự toàn tâm toàn ý"
+    },
+    {
+      "title": "一応",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちおう} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": "- {tentatively} , ướm, thử, ngập ngừng; thăm dò, không dứt khoát, không quả quyết"
+    },
+    {
+      "title": "一念",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちねん} • - {determined purpose}",
+      "detail": ""
+    },
+    {
+      "title": "一息",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひといき} • - {puffy} , thổi phù; phụt ra từng luồng, thở hổn hển, phùng ram phồng ra, húp lên, béo phị",
+      "detail": "- {breath} , hơi thở, hơi, cơn gió nhẹ; làn hương thoảng, tiếng thì thào, điều cần thiết, điều bắt buộc, (xem) porridge, nói khẽ, nói thì thầm, nói thì thào, làm ngạc nhiên, làm ki"
+    },
+    {
+      "title": "一恵",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一意",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちい} • - {unique} , chỉ có một, duy nhất, đơn nhất, vô song, (thông tục) kỳ cục, lạ đời, dị thường, vật duy nhất, vật chỉ có một không hai",
+      "detail": "- {earnestness} , tính đứng đắn, tính nghiêm chỉnh, tính sốt sắng, tính tha thiết"
+    },
+    {
+      "title": "一成",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一戦",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせん} • - {battle} , trận đánh; cuộc chiến đấu, chiến thuật, trận loạn đả, đánh hộ cho người nào hưởng; làm cỗ sẵn cho ai, trận thắng do tài chỉ huy, trận đánh do đánh giỏi và d",
+      "detail": "- {game} , trò chơi (như bóng đá, quần vợt, bài lá...), (thương nghiệp) dụng cụ để chơi (các trò chơi), (số nhiều) cuộc thi điền kinh, cuộc thi đấu, ván (bài, cờ...), trò cười; chu"
+    },
+    {
+      "title": "一戸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {one house}",
+      "detail": "- {household} , hộ, gia đình, toàn bộ người nhà; toàn bộ người hầu trong nhà, (số nhiều) bột loại hai, (thuộc) gia đình, (thuộc) hộ; nội trợ, quân ngự lâm"
+    },
+    {
+      "title": "一所",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょ} • - {ひとところ}",
+      "detail": "- {one place}"
+    },
+    {
+      "title": "一手",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いって} • - {move (in game)}",
+      "detail": "- {method} , phương pháp, cách thức, thứ tự; hệ thống,(đùa cợt) cứ bán cái điên của nó đi mà ăn"
+    },
+    {
+      "title": "一才",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさい} • - {one year old}",
+      "detail": ""
+    },
+    {
+      "title": "一打",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだ} • - {stroke} , cú, cú đánh, đòn, (y học) đột quỵ, sự cố gắng, nước bài, nước đi, \"cú\" , \"miếng\" , \"đòn\" ; sự thành công lớn, lối bơi, kiểu bơi, nét (bút), tiếng chuông đồng",
+      "detail": "- {blow} , cú đánh đòn, tai hoạ, điều gây xúc động mạnh, cú choáng người, chống lại, giúp đỡ, ủng hộ; đấu tranh cho (tự do...), sự nở hoa, ngọn gió, hơi thổi; sự thổi (kèn...); sự "
+    },
+    {
+      "title": "一把",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちわ} • - {bundle} , bó, bọc, gói, (+ up) bó lại, (+ up) bọc lại, gói lại, (+ into) nhét vào, ấn vội, ấn bừa, (+ off,  away) gửi đi vội, đưa đi vội; đuổi đi, tống cổ đi, đi vội",
+      "detail": "- {bunch} , búi, chùm, bó, cụm, buồng, (từ Mỹ,nghĩa Mỹ) đàn, bầy (thú), (từ lóng) bọn, lũ, thành chùm, thành bó, thành cụm, chụm lại với nhau, làm thành chùm, làm thành bó, bó lại,"
+    },
+    {
+      "title": "一抹",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちまつ} • - {touch of}",
+      "detail": "- {tinge of}"
+    },
+    {
+      "title": "一括",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかつ} • - {all together}",
+      "detail": "- {batch} , mẻ (bánh), đợt, chuyển; khoá (học), cùng một loạt, cùng một giuộc"
+    },
+    {
+      "title": "一指",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {finger} , ngón tay, ngón tay bao găng, vật hình ngón tay (trong máy...), burn to cross one's fingers, cross to have a finger in the pie, pie to lay a finger on, sờ nhẹ",
+      "detail": ""
+    },
+    {
+      "title": "一挙",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきょ} • - {one effort}",
+      "detail": "- {one action}"
+    },
+    {
+      "title": "一掃",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそう} • - {clesweep}",
+      "detail": ""
+    },
+    {
+      "title": "一掬",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきく} • - {small amount}",
+      "detail": ""
+    },
+    {
+      "title": "一揆",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっき} • - {riot} , sự náo động, sự náo loạn, sự tụ tập phá rối (trật tự công cộng...), cuộc nổi loạn, cuộc dấy loạn, sự phóng đãng, sự trác táng, sự ăn chơi hoang toàng, cuộc chè",
+      "detail": "- {insurrection} , sự nổi dậy, sự khởi nghĩa, cuộc nổi dậy, cuộc khởi nghĩa"
+    },
+    {
+      "title": "一握",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちあく} • - {handful} , (một) nhúm, (một) nắm; (một) ít (người...), (thông tục) người khó chịu, việc khó chịu",
+      "detail": ""
+    },
+    {
+      "title": "一撃",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちげき} • - {blow} , cú đánh đòn, tai hoạ, điều gây xúc động mạnh, cú choáng người, chống lại, giúp đỡ, ủng hộ; đấu tranh cho (tự do...), sự nở hoa, ngọn gió, hơi thổi; sự thổi (k",
+      "detail": "- {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắn trúng, "
+    },
+    {
+      "title": "一撮",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとつまみ} • - {pinch (of something)}",
+      "detail": "- {one piece}"
+    },
+    {
+      "title": "一擲",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってき} • - {casting off or away}",
+      "detail": ""
+    },
+    {
+      "title": "一攫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかく} • - {one grab}",
+      "detail": ""
+    },
+    {
+      "title": "一政",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一敗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱい} • - {one defeat}",
+      "detail": ""
+    },
+    {
+      "title": "一文",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちもん} • - {something insignificant}",
+      "detail": "- {one mon (10th sen)}"
+    },
+    {
+      "title": "一斉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせい} • - {simultaneous} , đồng thời, cùng một lúc",
+      "detail": "- {all at once}"
+    },
+    {
+      "title": "一斑",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱん} • - {spot (glimpse, outline)}",
+      "detail": ""
+    },
+    {
+      "title": "一斗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっと} • - {1 (‾18l)}",
+      "detail": ""
+    },
+    {
+      "title": "一斤",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきん} • - {1 kin (‾0.5kg)}",
+      "detail": "- {1 loaf of bread}"
+    },
+    {
+      "title": "一新",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしん} • - {complete change}",
+      "detail": "- {reform} , sự cải cách, sự cải lương, sự cải thiện, sự cải tạo, sự cải tổ, sự sửa đổi, cải cách, cải lương, cải thiện, cải tạo, cải tổ, sửa đổi, triệt bỏ (tệ nạn...); chữa (thói "
+    },
+    {
+      "title": "一方",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぽう} • - {on the other hand}",
+      "detail": "- {one side}"
+    },
+    {
+      "title": "一族",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぞく} • - {family} , gia đình, gia quyến, con cái trong gia đình, dòng dõi, gia thế, chủng tộc, (sinh vật học),  (ngôn ngữ học) họ, tự nhiên như người trong nhà, (từ Mỹ,nghĩa Mỹ",
+      "detail": "- {relatives}"
+    },
+    {
+      "title": "一旗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとはた} • - {flag} , (thực vật học) cây irit, phiến đá lát đường ((cũng) flag stone), (số nhiều) mặt đường lát bằng đá phiến, lát bằng đá phiến, lông cánh (chin) ((cũng) flag feat",
+      "detail": "- {undertaking} , sự quyết làm, sự định làm, sự cam đoan, sự đảm đương gánh vác, công việc kinh doanh; sự kinh doanh, nghề lo liệu đám ma"
+    },
+    {
+      "title": "一日",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじつ} • - {いちにち}",
+      "detail": "- {ついたち}"
+    },
+    {
+      "title": "一旦",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったん} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": "- {for moment}"
+    },
+    {
+      "title": "一旬",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじゅん} • - {ten days}",
+      "detail": ""
+    },
+    {
+      "title": "一明",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一昔",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとむかし} • - {ages}",
+      "detail": "- {long time}"
+    },
+    {
+      "title": "一星",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一昨",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさく} • - {one previous}",
+      "detail": ""
+    },
+    {
+      "title": "一昭",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一時",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひととき} • - {moment} , chốc, lúc, lát, tầm quan trọng, tính trọng yếu, (kỹ thuật),  (vật lý) Mômen",
+      "detail": "- {time} , thời gian, thì giờ, thời, thời buổi, mùa, dịp, cơ hội, thời cơ, thời kỳ, thời đại, đời, thời hạn, kỳ hạn, giờ, lúc, lần, lượt, phen, (âm nhạc) nhịp, hết sức khẩn trương;"
+    },
+    {
+      "title": "一晃",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一晩",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとばん} • - {one evening}",
+      "detail": "- {all night}"
+    },
+    {
+      "title": "一智",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一曲",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきょく} • - {tune (melody, piece of music)}",
+      "detail": ""
+    },
+    {
+      "title": "一更",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこう} • - {first watch}",
+      "detail": "- {8-10 p.m.}"
+    },
+    {
+      "title": "一書",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょ} • - {letter} , chữ cái, chữ, thư, thư tín, nghĩa chật hẹp, nghĩa mặt chữ, (số nhiều) văn học, văn chương, (từ Mỹ,nghĩa Mỹ) huy hiệu (tặng cho sinh viên có thành tích thể t",
+      "detail": "- {book} , sách, (số nhiều) sổ sách kế toán, (the book) kinh thánh, không được ai ưa, được ai yêu mến, hỏi tội và trừng phạt ai, (xem) know, nói có sách, mách có chứng, hợp với ý n"
+    },
+    {
+      "title": "一曹",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそう} • - {master sergeant (JSDF)}",
+      "detail": ""
+    },
+    {
+      "title": "一月",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちがつ} • - {January} , tháng giêng",
+      "detail": "- {ひとつき}"
+    },
+    {
+      "title": "一服",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぷく} • - {dose} , liều lượng, liều thuốc, cho uống thuốc theo liều lượng, trộn lẫn (rượu vang với rượu mạnh...)",
+      "detail": "- {puff} , hơi thở phù, luồng gió thổi phụt qua; luồng hơi phụt ra, luồng khói phụt ra..., tiếng thổi phù; tiếng hơi phụt ra, hơi thuốc lá ngắn (hút thuốc), chỗ phùng lên, chỗ bồng"
+    },
+    {
+      "title": "一朗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一望",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぼう} • - {one sweep (of the eye)}",
+      "detail": "- {unbroken view}"
+    },
+    {
+      "title": "一朝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちょう} • - {temporarily}",
+      "detail": "- {short period}"
+    },
+    {
+      "title": "一期",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちご} • - {いっき}",
+      "detail": "- {one's life time}"
+    },
+    {
+      "title": "一木",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぼく} • - {one tree}",
+      "detail": ""
+    },
+    {
+      "title": "一本",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぽん} • - {one long thing}",
+      "detail": "- {one version}"
+    },
+    {
+      "title": "一札",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさつ} • - {document} , văn kiện; tài liệu, tư liệu, chứng minh bằng tư liệu; dẫn chứng bằng tư liệu, đưa ra tài liệu, cung cấp tư liệu",
+      "detail": "- {bond} , dây đai, đay buộc; ((nghĩa bóng)) mối quan hệ, mối ràng buộc, giao kèo, khế ước, lời cam kết, (tài chính) phiếu nợ, bông, (số nhiều) gông cùm, xiềng xích, sự tù tội, sự "
+    },
+    {
+      "title": "一朶",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだ} • - {branch (of flowers)}",
+      "detail": "- {cluster} , đám, bó, cụm; đàn, bầy, mọc thành đám, mọc thành cụm (cây cối); ra thành cụm (hoa quả), tụ họp lại, tụm lại, thu gộp, góp lại, hợp lại, bó lại"
+    },
+    {
+      "title": "一束",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそく} • - {ひとたば}",
+      "detail": "- {bundle} , bó, bọc, gói, (+ up) bó lại, (+ up) bọc lại, gói lại, (+ into) nhét vào, ấn vội, ấn bừa, (+ off,  away) gửi đi vội, đưa đi vội; đuổi đi, tống cổ đi, đi vội"
+    },
+    {
+      "title": "一条",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょう} • - {streak} , đường sọc, vệt, vỉa, tính, nét, nết, chất, (từ Mỹ,nghĩa Mỹ),  (thông tục) hồi, thời kỳ, cơn, (thông tục) nhanh như chớp, biển Măng,sơ, làm cho có đường sọc",
+      "detail": "- {matter} , chất, vật chất, đề, chủ đề, nội dung, vật, vật phẩm, việc, chuyện, điều, sự kiện, vấn đề, việc quan trọng, chuyện quan trọng, số ước lượng, khoảng độ (thời gian, không"
+    },
+    {
+      "title": "一杯",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱい} • - {cup of}",
+      "detail": "- {drink} , đồ uống, thức uống, rượu mạnh ((cũng) strong drink), hớp, ngụm; cốc, ly (rượu, nước giải khát), thói rượu chè, thói nghiện rượu, (hàng không),  (từ lóng) biển, uống (rư"
+    },
+    {
+      "title": "一枚",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとひら} • - {petal} , (thực vật học) cánh hoa",
+      "detail": "- {flake} , giàn, giá phơi (để phơi cá...), bông (tuyết), đóm lửa, tàn lửa, lớp (thịt của cá), mảnh dẹt, váy (như cốm), (thông tục) cây cẩm chướng hoa vằn, rơi (như tuyết), (+ away"
+    },
+    {
+      "title": "一枝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一校",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこう} • - {whole school}",
+      "detail": "- {the first proof}"
+    },
+    {
+      "title": "一桁",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとけた} • - {one digit}",
+      "detail": "- {one column}"
+    },
+    {
+      "title": "一案",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちあん} • - {idea} , quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến, ý niệm, khái niệm, sự hiểu biết qua, sự hình dung, sự tưởng tượng; điều tưởng tượng, ý định, kế hoạch hành động,",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "一棟",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとむね} • - {one house}",
+      "detail": "- {the same house}"
+    },
+    {
+      "title": "一様",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちよう} • - {uniformity} , tính giống nhau, tính đồng dạng, tính chất (trạng thái) không thay đổi, tính đều đều, tính đơn điệu",
+      "detail": "- {evenness} , sự ngang bằng, sự đều đặn, tính điềm đạm, tính bình thản, tính công bằng"
+    },
+    {
+      "title": "一樹",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじゅ} • - {or one tree}",
+      "detail": ""
+    },
+    {
+      "title": "一次",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじ} • - {first} , thứ nhất, đầu tiên; quan trọng nhất; cơ bản, trực tiếp, từ ban đầu, từ cái nhìn ban đầu, thoạt nhìn ((cũng) at first view), thoạt nhìn, (xem) blush, mới đầu, ",
+      "detail": "- {primary} , nguyên thuỷ, đầu, đầu tiên, gốc, nguyên, căn bản, sơ đẳng, sơ cấp, chủ yếu, chính, bậc nhất, (địa lý,địa chất) (thuộc) đại cổ sinh, (điện học) bộ pin, hội nghị tuyển "
+    },
+    {
+      "title": "一正",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一歩",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぽ} • - {step} , bước, bước đi; bước khiêu vũ, bậc lên xuống, nấc thang; thang đứng ((cũng) step  ladder); bục, bệ (bàn thờ...), cấp bậc; sự thăng cấp, biện pháp, (hàng hải) bệ",
+      "detail": ""
+    },
+    {
+      "title": "一歳",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさい} • - {one year old}",
+      "detail": ""
+    },
+    {
+      "title": "一死",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {dying} , sự chết, chết; hấp hối, thốt ra lúc chết, sắp tàn",
+      "detail": "- {one out (baseball)}"
+    },
+    {
+      "title": "一段",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったん} • - {one-tenth hectare}",
+      "detail": "- {いちだん}"
+    },
+    {
+      "title": "一毛",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちもう} • - {one-tenth of rin}",
+      "detail": ""
+    },
+    {
+      "title": "一毫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちごう} • - {bit} , miếng (thức ăn...); mảnh mẫu, một chút, một tí, đoạn ngắn (của một vai kịch nói, trong sách...), (một) góc phong cảnh (thực hoặc vẽ), đồng tiền, đồ tạp nhạp, d",
+      "detail": "- {trifle} , vật nhỏ mọn; chuyện vặt, món tiền nhỏ, bánh xốp kem, (dùng làm phó từ) hơi, một tí, một chút, coi thường, coi nhẹ, coi là chuyện vặt; đùa cợt, đùa giỡn, lãng phí"
+    },
+    {
+      "title": "一気",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっき} • - {drink!(said repeatedly as party cheer)}",
+      "detail": ""
+    },
+    {
+      "title": "一水",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっすい} • - {current (of water)}",
+      "detail": "- {drop} , giọt (nước, máu, thuốc...), hớp nhỏ rượu mạnh, ly nhỏ rượu mạnh, chút xíu rượu mạnh, kẹo viên, viên (bạc hà...), hoa (đeo tai); dây rủ (có xâu hạt pha lê ở đèn treo), sự"
+    },
+    {
+      "title": "一汗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとあせ} • - {doing job}",
+      "detail": "- {riding and sweating up horse}"
+    },
+    {
+      "title": "一江",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一決",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけつ} • - {agreed}",
+      "detail": "- {settled} , chắc chắn, ổn định, chín chắn, điềm tĩnh, không sôi nổi, đã giải quyết rồi, đã thanh toán rồi, đã định cư; đã có gia đình, đã có nơi có chốn, đã ổn định cuộc sống, bị"
+    },
+    {
+      "title": "一泊",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱく} • - {stopping one night}",
+      "detail": ""
+    },
+    {
+      "title": "一泡",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとあわ} • - {blow} , cú đánh đòn, tai hoạ, điều gây xúc động mạnh, cú choáng người, chống lại, giúp đỡ, ủng hộ; đấu tranh cho (tự do...), sự nở hoa, ngọn gió, hơi thổi; sự thổi (k",
+      "detail": "- {shock} , sự đụng chạm, sự va chạm, sự đột xuất, sự đột biến, sự đột khởi, (nghĩa bóng) sự tấn công mãnh liệt và đột ngột, sự khích động, sự sửng sốt; cảm giác bất ngờ, sự tổn th"
+    },
+    {
+      "title": "一洋",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一洗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせん} • - {thoroughly wash away}",
+      "detail": ""
+    },
+    {
+      "title": "一派",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱ} • - {school} , đàn cá, bầy cá, hợp thành đàn, bơi thành bầy (cá...), trường học, học đường, trường sở, phòng học, trường (toàn thể học sinh một trường), (nghĩa bóng) trường",
+      "detail": "- {sect} , bè phái, môn phái, giáo phái"
+    },
+    {
+      "title": "一流",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちりゅう} • - {first class}",
+      "detail": "- {top grade}"
+    },
+    {
+      "title": "一浩",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一浪",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちろう} • - {failing college entrance exams and retaking them year later}",
+      "detail": ""
+    },
+    {
+      "title": "一清",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一渡",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとわたり} • - {briefly} , ngắn gọn, vắn tắt, tóm tắt",
+      "detail": "- {in general}"
+    },
+    {
+      "title": "一滴",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってき} • - {ひとしずく}",
+      "detail": "- {drop (of fluid)}"
+    },
+    {
+      "title": "一点",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってん} • - {speck} , (từ Mỹ,nghĩa Mỹ), (Nam phi) thịt mỡ, mỡ (chó biển, cá voi), dấu, vết, đốm, hạt (bụi...), chỗ (quả) bị thối, làm lốm đốm",
+      "detail": "- {dot} , của hồi môn, chấm nhỏ, điểm, (ngôn ngữ học) dấu chấm (trên chữ i,  j...); dấu chấm câu, (âm nhạc) chấm, đứa bé tí hon; vật nhỏ xíu, (từ lóng) ngu; tàng tàng, điên điên, đ"
+    },
+    {
+      "title": "一片",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとひら} • - {petal} , (thực vật học) cánh hoa",
+      "detail": "- {flake} , giàn, giá phơi (để phơi cá...), bông (tuyết), đóm lửa, tàn lửa, lớp (thịt của cá), mảnh dẹt, váy (như cốm), (thông tục) cây cẩm chướng hoa vằn, rơi (như tuyết), (+ away"
+    },
+    {
+      "title": "一版",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱん} • - {edition} , loại sách in ra loại sách xuất bản, số bản in ra (báo, sách...), lần in ra, lần xuất bản, (nghĩa bóng) người giống hệt người khác; bản sao",
+      "detail": ""
+    },
+    {
+      "title": "一物",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぶつ} • - {いちもつ}",
+      "detail": "- {thing} , cái, đồ, vật, thứ, thức, điều, sự, việc, món, đồ dùng, dụng cụ, đồ đạc, quần áo..., vấn đề, điều, công việc, sự việc, chuyện, người, sinh vật, (pháp lý) của cải, tài sả"
+    },
+    {
+      "title": "一犬",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけん} • - {one dog}",
+      "detail": ""
+    },
+    {
+      "title": "一献",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこん} • - {one cup (of sake)}",
+      "detail": ""
+    },
+    {
+      "title": "一獲",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかく} • - {one grab}",
+      "detail": ""
+    },
+    {
+      "title": "一玄",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一理",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちり} • - {principle} , gốc, nguồn gốc, yếu tố cơ bản, nguyên lý, nguyên tắc, nguyên tắc đạo đức, phép tắc, phương châm xử thế, nguyên tắc cấu tạo (máy), (hoá học) yếu tố cấu tạo",
+      "detail": "- {reason} , lý do, lẽ, lý trí, lý tính, lẽ phải, lý, sự vừa phải, sự suy luận, suy lý, lý luận, tranh luận, cãi lý, cãi lẽ, dùng lý lẽ để thuyết phục, (+ out) suy ra, luận ra, ngh"
+    },
+    {
+      "title": "一環",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかん} • - {link} , đuốc, cây đuốc, mắt xích, vòng xích, khâu xích, mắt dây đạc (, (số nhiều) khuy cửa tay, mắt lưới; mắt áo sợi dệt, mắt áo sợi đan, mối liên lạc; chỗ nối; vật đ",
+      "detail": ""
+    },
+    {
+      "title": "一生",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょう} • - {いっせい}",
+      "detail": "- {whole life}"
+    },
+    {
+      "title": "一男",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちなん} • - {boy} , con trai, thiếu niên; con trai (con đẻ ra), học trò trai, học sinh nam, người đầy tớ trai,(thân mật) bạn thân, người vẫn giữ được tính hồn nhiên của tuổi thiếu",
+      "detail": "- {eldest son}"
+    },
+    {
+      "title": "一画",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかく} • - {lot} , thăm, việc rút thăm; sự chọn bằng cách rút thăm, phần do rút thăm định; phần tham gia, số, phận, số phận, số mệnh, mảnh, lô (đất), mớ, lô; (số nhiều) rất nhiều",
+      "detail": ""
+    },
+    {
+      "title": "一番",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとつがい} • - {pair} , đôi, cặp, cặp vợ chồng; đôi đực cái, đôi trống mái (loài vật), chiếc; cái (đồ vật có hai bộ phận), (chính trị) cặp (nghị sĩ ở hai đảng đối lập thoả thuận cùn",
+      "detail": "- {couple} , đôi, cặp, đôi vợ chồng; cặp nam nữ (đã lấy nhau hoặc đã đính hôn); cặp nam nữ nhảy quốc tế, dây xích cặp (buộc liền một cặp chó săn), cặp chó săn, (cơ khí) ngẫu lực, ("
+    },
+    {
+      "title": "一畳",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょう} • - {one mat}",
+      "detail": ""
+    },
+    {
+      "title": "一疋",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴき} • - {one (small) animal}",
+      "detail": ""
+    },
+    {
+      "title": "一癖",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとくせ} • - {trait} , nét, điểm",
+      "detail": "- {peculiarity} , tính chất riêng, tính riêng biệt, tính đặc biệt, tính kỳ dị, tính khác thường, cái kỳ dị, cái khác thường; cái riêng biệt"
+    },
+    {
+      "title": "一発",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱつ} • - {one shot} , tạp chí một số (chỉ ra một số về một chuyên đề, về một danh nhân...), buổi biểu diễn duy nhất, lần ra mắt duy nhất (của một diễn viên ở sân khấu, trong ph",
+      "detail": "- {round} , tròn, tròn, chẵn, (từ Mỹ,nghĩa Mỹ) khứ hồi, theo vòng tròn, vòng quanh, thẳng thắn, chân thật, nói không úp mở, sang sảng, vang (giọng), lưu loát, trôi chảy (văn), nhan"
+    },
+    {
+      "title": "一皮",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとかわ} • - {unmasking}",
+      "detail": ""
+    },
+    {
+      "title": "一皿",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとさら} • - {plate} , bản, tấm phiếu, lá (kim loại), biển, bảng (bằng đồng...), bản khắc kẽm; tranh khắc kẽm, bản đồ khắc kẽm; khuôn in (bằng chì...), tấm kính ảnh, tấm kẽm chụp ả",
+      "detail": "- {dish (of food)}"
+    },
+    {
+      "title": "一目",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちもく} • - {ひとめ}",
+      "detail": "- {glance} , (khoáng chất) quặng bóng, cái nhìn thoáng qua, cái liếc qua, tia loáng qua, tia loé lên, sự sượt qua, sự trệch sang bên (viên đạn...), liếc nhìn, liếc nhanh, nhìn qua,"
+    },
+    {
+      "title": "一直",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちょく} • - {lining out first base}",
+      "detail": ""
+    },
+    {
+      "title": "一眞",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一眠",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちみん} • - {the first sleep (of silkworms)}",
+      "detail": ""
+    },
+    {
+      "title": "一眸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぼう} • - {one sweep (of the eye)}",
+      "detail": "- {unbroken view}"
+    },
+    {
+      "title": "一眼",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちがん} • - {one eye}",
+      "detail": ""
+    },
+    {
+      "title": "一着",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちゃく} • - {first arrival}",
+      "detail": "- {first in race}"
+    },
+    {
+      "title": "一睡",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとねむり} • - {いっすい}",
+      "detail": "- {sleep} , giấc ngủ; sự ngủ, sự nghỉ ngơi, sự tĩnh dưỡng, sự chết, ngủ, ngủ giấc ngàn thu, ngủ trọ, ngủ đỗ, (+ with) ngủ, ăn nằm (với ai), nằm yên, ngủ (một giấc ngủ), có đủ chỗ n"
+    },
+    {
+      "title": "一瞥",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちべつ} • - {glance} , (khoáng chất) quặng bóng, cái nhìn thoáng qua, cái liếc qua, tia loáng qua, tia loé lên, sự sượt qua, sự trệch sang bên (viên đạn...), liếc nhìn, liếc nhanh",
+      "detail": "- {look} , cái nhìn, cái ngó, cái dòm, vẻ, vẻ mặt, nét mặt, vẻ ngoài, không nên trông mặt mà bắt hình dong, nhìn, xem, ngó, để ý, chú ý, mở to mắt nhìn, giương mắt nhìn, ngó đến, đ"
+    },
+    {
+      "title": "一瞬",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅん} • - {moment} , chốc, lúc, lát, tầm quan trọng, tính trọng yếu, (kỹ thuật),  (vật lý) Mômen",
+      "detail": "- {instant} , lúc, chốc lát, (từ Mỹ,nghĩa Mỹ),  (thông tục) đồ ăn uống dùng ngay được, xảy ra ngay lập tức, sắp xảy ra, khẩn trương, cấp bách, gấp, ngay tức khắc, lập tức, ăn ngay "
+    },
+    {
+      "title": "一矢",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {arrow} , tên, mũi tên, vật hình tên, còn một mũi tên trong ống tên; (nghĩa bóng) còn phương tiện dự trữ",
+      "detail": "- {retort} , sự trả miếng, sự trả đũa; sự vặn lại; sự đập lại, sự bắt bẻ lại, sự câi lại, sự đối đáp lại, lời vặn lại, lời đập lại, lời câi lại, lời đối đáp lại, trả miếng, trả đũa"
+    },
+    {
+      "title": "一石",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせき} • - {one game (of go)}",
+      "detail": "- {いっこく}"
+    },
+    {
+      "title": "一礼",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちれい} • - {bow (salute, greeting)}",
+      "detail": ""
+    },
+    {
+      "title": "一票",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴょう} • - {vote} , sự bỏ phiếu, lá phiếu, số phiếu (của một đảng trong một cuộc bầu cử), biểu quyết; nghị quyết (qua bỏ phiếu), ngân sách (do quốc hội quyết định), bỏ phiếu, bầ",
+      "detail": "- {ballot} , lá phiếu, sự bỏ phiếu kín, tổng số phiếu (bỏ vào thùng), sự rút thăm, sự bắt thăm (nghị viện), bầu bằng phiếu kín, quyết định bằng cách bỏ phiếu, bỏ phiếu, rút thăm, b"
+    },
+    {
+      "title": "一秀",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一秒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちびょう} • - {one second}",
+      "detail": ""
+    },
+    {
+      "title": "一種",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅ} • - {ひとくさ}",
+      "detail": "- {species} , (sinh vật học) loài, loại, hạng, thứ, dạng, hình thái"
+    },
+    {
+      "title": "一穴",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとつあな} • - {いっけつ}",
+      "detail": "- {same hole}"
+    },
+    {
+      "title": "一端",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったん} • - {one end}",
+      "detail": "- {part} , phần, bộ phận, tập (sách), bộ phận cơ thể, phần việc, nhiệm vụ, vai, vai trò; lời nói của một vai kịch; bản chép lời của một vai kịch, (số nhiều) nơi, vùng, phía, bè, (â"
+    },
+    {
+      "title": "一笑",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょう} • - {laugh} , tiếng cười, cười, cười vui, cười cợt, cười, cười nhạo, cười coi thường, cười để xua đuổi, cười để gạt bỏ (cái gì), cười át đi, cười mà tránh đi (khó khăn...",
+      "detail": "- {smile} , nụ cười; vẻ mặt tươi cười, mỉm cười, cười tủm tỉm; cười, cười để xua tan, mỉm cười với; mỉm cười ra ý tán thành, mỉm cười đồng ý, mỉm cười động viên, lại tiếp tục đương"
+    },
+    {
+      "title": "一筆",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴつ} • - {ひとふで}",
+      "detail": "- {few lines}"
+    },
+    {
+      "title": "一等",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとう} • - {first class}",
+      "detail": "- {first rank}"
+    },
+    {
+      "title": "一筋",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとすき} • - {ひとすじ}",
+      "detail": "- {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, phòng tuyến"
+    },
+    {
+      "title": "一策",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっさく} • - {idea} , quan niệm, tư tưởng, ý tưởng, ý nghĩ, ý kiến, ý niệm, khái niệm, sự hiểu biết qua, sự hình dung, sự tưởng tượng; điều tưởng tượng, ý định, kế hoạch hành động,",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "一箇",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {one} , một, như thế không thay đổi, (xem) all, kết hôn, lấy nhau, một, một giờ, cú đấm, tính tống thể và tính thống nhất, đã làm lành (với ai), đồng ý (với ai), (xem) ",
+      "detail": "- {piece} , mảnh, mẩu, miếng, viên, cục, khúc..., bộ phận, mảnh rời, (thương nghiệp) đơn vị, cái, chiếc, tấm cuộn (vải); thùng (rượu...), bức (tranh); bài (thơ); bản (nhạc); vở (kị"
+    },
+    {
+      "title": "一管",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかん} • - {one flute}",
+      "detail": "- {one brush}"
+    },
+    {
+      "title": "一節",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせつ} • - {ひとふし}",
+      "detail": "- {verse (e.g. in the Bible)}"
+    },
+    {
+      "title": "一範",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一篇",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぺん} • - {piece (of poetry)}",
+      "detail": ""
+    },
+    {
+      "title": "一籌",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっちゅう} • - {point} , mũi nhọn (giùi...) mũi kim, đầu ngòi bút; nhánh gạc (hươu nai); cánh (sao), dụng cụ có mũi nhọn, kim khắc, kim trổ, (địa lý,địa chất) mũi đất, (quân sự) đội",
+      "detail": "- {degree} , mức độ, trình độ, địa vị, cấp bậc (trong xã hội), độ, (toán học) bậc, (ngôn ngữ học) cấp, (pháp lý) quan hệ họ hàng gần quá không cho phép lấy nhau, (từ Mỹ,nghĩa Mỹ) t"
+    },
+    {
+      "title": "一粒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとつぶ} • - {grain} , thóc lúa, hạt, hột, một chút, mảy may, thớ (gỗ), tính chất, bản chất; tính tình, khuynh hướng, Gren (đơn vị trọng lượng bằng 0, 0648 gam), phẩm yên chi (để n",
+      "detail": ""
+    },
+    {
+      "title": "一糸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっし} • - {string} , dây, băng, dải, thớ (thịt...); xơ (đậu...), dây đàn, chuỗi, xâu, đoàn, bảng ghi điểm (bia), đàn ngựa thi (cùng một chuồng), vỉa nhỏ (than), (từ Mỹ,nghĩa Mỹ) ",
+      "detail": ""
+    },
+    {
+      "title": "一系",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけい} • - {single-family lineage}",
+      "detail": ""
+    },
+    {
+      "title": "一紀",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一級",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきゅう} • - {one grade}",
+      "detail": "- {first class}"
+    },
+    {
+      "title": "一組",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちくみ} • - {ひとくみ}",
+      "detail": "- {one class}"
+    },
+    {
+      "title": "一統",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとう} • - {lineage} , nòi giống, dòng, dòng giống, dòng dõi",
+      "detail": "- {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, phòng tuyến"
+    },
+    {
+      "title": "一緒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしょ} • - {together} , cùng, cùng với, cùng nhau, cùng một lúc, đồng thời, liền, liên tục",
+      "detail": "- {meeting} , (chính trị) cuộc mít tinh, cuộc biểu tình, cuộc gặp gỡ, cuộc hội họp, hội nghị"
+    },
+    {
+      "title": "一線",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせん} • - {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, ",
+      "detail": ""
+    },
+    {
+      "title": "一編",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぺん} • - {piece (of poetry)}",
+      "detail": ""
+    },
+    {
+      "title": "一縷",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちる} • - {thread} , chỉ, sợi chỉ, sợi dây, (nghĩa bóng) dòng, mạch, đường ren, (địa lý,địa chất) mạch nhỏ (quặng), ướt sạch, ướt như chuột lột, tính mệnh như treo đầu sợi tóc, t",
+      "detail": "- {ray or sliver (of hope)}"
+    },
+    {
+      "title": "一纏",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとまとめ} • - {bundle} , bó, bọc, gói, (+ up) bó lại, (+ up) bọc lại, gói lại, (+ into) nhét vào, ấn vội, ấn bừa, (+ off,  away) gửi đi vội, đưa đi vội; đuổi đi, tống cổ đi, đi vội",
+      "detail": "- {pack} , bó, gói; ba lô (quần áo), đàn, bầy (chó săn, chó sói...), lũ, loạt, lô, bộ, cỗ (bài), (thương nghiệp) kiện (hàng); khối lượng hàng (cá, hoa quả...) đóng gói trong một vụ"
+    },
+    {
+      "title": "一美",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho cả hai giới • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一群",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぐん} • - {group} , nhóm, (hoá học) nhóm, gốc, hợp thành nhóm; tập hợp lại, phân loại, phân loại, phân hạng, phân phối theo nhóm, (nghệ thuật) tạo nên sự hoà hợp màu sắc",
+      "detail": "- {flock} , cụm, túm (bông, len), (số nhiều) len phế phẩm, bông phế phẩm (để nhồi nệm), bột len, bột vải (để rắc lên giấy dán tường), (số nhiều) (hoá học) kết tủa xốp, chất lẳng xố"
+    },
+    {
+      "title": "一義",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぎ} • - {reason} , lý do, lẽ, lý trí, lý tính, lẽ phải, lý, sự vừa phải, sự suy luận, suy lý, lý luận, tranh luận, cãi lý, cãi lẽ, dùng lý lẽ để thuyết phục, (+ out) suy ra, lu",
+      "detail": "- {principle} , gốc, nguồn gốc, yếu tố cơ bản, nguyên lý, nguyên tắc, nguyên tắc đạo đức, phép tắc, phương châm xử thế, nguyên tắc cấu tạo (máy), (hoá học) yếu tố cấu tạo đặc trưng"
+    },
+    {
+      "title": "一羽",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちわ} • - {one (bird)}",
+      "detail": ""
+    },
+    {
+      "title": "一翼",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちよく} • - {part} , phần, bộ phận, tập (sách), bộ phận cơ thể, phần việc, nhiệm vụ, vai, vai trò; lời nói của một vai kịch; bản chép lời của một vai kịch, (số nhiều) nơi, vùng, p",
+      "detail": ""
+    },
+    {
+      "title": "一考",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこう} • - {consideration} , sự cân nhắc, sự suy xét, sự nghiên cứu, sự suy nghĩ, sự để ý, sự quan tâm, sự lưu ý, sự tôn kính, sự kính trọng, sự đền bù, sự đền đáp; sự bồi thường",
+      "detail": "- {thought} , sự suy nghĩ, sự ngẫm nghĩ, sự nghĩ ngợi, sự trầm tư, ý nghĩ, tư tưởng, ý, ý, kiến, ý định, ý muốn, sự lo lắng, sự bận tâm, sự quan tâm, một tí, một chút, nhanh như ch"
+    },
+    {
+      "title": "一脈",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちみゃく} • - {vein} , (giải phẫu) tĩnh mạch, (thực vật học) gân lá; (động vật học) gân cánh (sâu bọ), vân (đá, gỗ), (ngành mỏ) mạch, nguồn cảm hứng, đặc tính; tâm trạng, xu hướng,",
+      "detail": "- {thread (of connection)}"
+    },
+    {
+      "title": "一膳",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぜん} • - {bowl (of rice)}",
+      "detail": "- {pair (of chopsticks)}"
+    },
+    {
+      "title": "一臂",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぴ} • - {(helping) hand}",
+      "detail": "- {one's bit}"
+    },
+    {
+      "title": "一致",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっち} • - {coincidence} , sự trùng khớp, sự trùng nhau, sự trùng khớp ngẫu nhiên (sự việc xảy ra)",
+      "detail": "- {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống, số...), "
+    },
+    {
+      "title": "一興",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきょう} • - {amusement} , sự vui chơi; trò vui, trò giải trí, trò tiêu khiển, sự làm cho thích thú, sự làm buồn cười; sự thích thú, sự buồn cười",
+      "detail": "- {fun} , sự vui đùa, sự vui thích; trò vui đùa, mạnh mẽ; rất nhanh, nhiều lần, (từ Mỹ,nghĩa Mỹ) chắc chắn là không; không một chút nào; đáng ngờ lắm, (xem) make, (xem) poke, nói đ"
+    },
+    {
+      "title": "一般",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱん} • - {general} , chung, chung chung, tổng, (quân sự) tổng hành dinh, (quân sự) bộ tổng tham mưu, thường, người bán bách hoá, bệnh viện đa khoa, bác sĩ đa khoa, người đọc đủ",
+      "detail": "- {liberal} , rộng rãi, hào phóng, không hẹp hòi, không thành kiến, nhiều, rộng râi, đầy đủ, tự do, đảng Tự do, người theo chủ nghĩa tự do, (Liberal) đảng viên đảng Tự do"
+    },
+    {
+      "title": "一艘",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっそう} • - {one ship or boat}",
+      "detail": ""
+    },
+    {
+      "title": "一色",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしき} • - {いっしょく}",
+      "detail": "- {ひといろ}"
+    },
+    {
+      "title": "一花",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとはな} • - {success} , sự thành công, sự thắng lợi, người thành công, người thành đạt (trong một việc gì); thí sinh trúng tuyển, (từ hiếm,nghĩa hiếm) kết quả",
+      "detail": "- {flower} , hoa, bông hoa, đoá hoa, cây hoa, (số nhiều) lời lẽ văn hoa, tinh hoa, tinh tuý, thời kỳ nở hoa, tuổi thanh xuân, (số nhiều) (hoá học) hoa, váng men; cái giấm, xin miễn"
+    },
+    {
+      "title": "一芸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちげい} • - {art} , tài khéo léo, kỹ xảo, nghệ thuật; mỹ thuật, mỹ nghệ; nghề đòi hỏi sự khéo léo, thuật, kế, mưu kế, đời người thì ngắn ngủi, nhưng công trình nghệ thuật thì tồn ",
+      "detail": "- {one talent}"
+    },
+    {
+      "title": "一茂",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一茎",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけい} • - {stem} , (thực vật học) thân (cây); cuống, cọng (lá, hoa), chân (cốc uống rượu), ống (tẩu thuốc), (ngôn ngữ học) thân từ, dòng họ, (hàng hải) tấm sống mũi; mũi (tàu, t",
+      "detail": ""
+    },
+    {
+      "title": "一荘",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いいちゃん} • - {game of mahjong}",
+      "detail": ""
+    },
+    {
+      "title": "一荷",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっか} • - {load} , vậy nặng, gánh nặng, vật gánh, vật chở, vật đội (trên lưng súc vật, trên xe, tàu...), trách nhiệm nặng nề; điều lo lắng, nỗi buồn phiền, (kỹ thuật) sự tải; tải",
+      "detail": ""
+    },
+    {
+      "title": "一菊",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきく} • - {one scoop (of water)}",
+      "detail": ""
+    },
+    {
+      "title": "一葉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちよう} • - {leaf} , lá cây; lá (vàng, bạc...), tờ (giấy), tấm đôi (tấm ván ở mặt bàn có thể bỏ đi hoặc lắp vào chỗ cho bàn to thêm), noi gương ai, bắt chước ai, cải tà quy chính;",
+      "detail": "- {page} , trang (sách...); (nghĩa bóng) trang sử, đánh số trang, tiểu đồng, em nhỏ phục vụ (ở khách sạn, rạp hát...), (từ Mỹ,nghĩa Mỹ) sai em nhỏ phục vụ gọi (ai), (từ Mỹ,nghĩa Mỹ"
+    },
+    {
+      "title": "一葦",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちい} • - {one reed}",
+      "detail": "- {boat} , tàu thuyền, đĩa hình thuyền (để đựng nước thịt...), cùng hội cùng thuyền, cùng chung cảnh ngộ, (nghĩa bóng) cùng hành động, hành động chung, (nghĩa bóng) hành động riêng"
+    },
+    {
+      "title": "一行",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぎょう} • - {いっこう}",
+      "detail": "- {line} , dây, dây thép, vạch đường, đường kẻ, đường, tuyến, hàng, dòng (chữ); câu (thơ), hàng, bậc, lối, dãy, (số nhiều) đường, nét, khuôn; vết nhăn, (quân sự) tuyến, phòng tuyến"
+    },
+    {
+      "title": "一見",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちげん} • - {unfamiliar} , không quen, không biết, lạ",
+      "detail": "- {never before met}"
+    },
+    {
+      "title": "一覧",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちらん} • - {at glance}",
+      "detail": "- {look} , cái nhìn, cái ngó, cái dòm, vẻ, vẻ mặt, nét mặt, vẻ ngoài, không nên trông mặt mà bắt hình dong, nhìn, xem, ngó, để ý, chú ý, mở to mắt nhìn, giương mắt nhìn, ngó đến, đ"
+    },
+    {
+      "title": "一角",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかく} • - {corner} , góc (tường, nhà, phố...), nơi kín đáo, xó xỉnh; chỗ ẩn náu, chỗ giấu giếm, nơi, phương, (thương nghiệp) sự đầu cơ, sự lũng đoạn thị trường, (thể dục,thể tha",
+      "detail": "- {section} , sự cắt; chỗ cắt, phần cắt ra, đoạn cắt ra, khu vực, tiết đoạn (một quyển sách), mặt cắt, tiết diện, phân chi (đơn vị phân loại dưới giống, trên loài), (quân sự) tiểu "
+    },
+    {
+      "title": "一言",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちげん} • - {いちごん}",
+      "detail": "- {ひとこと}"
+    },
+    {
+      "title": "一計",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけい} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách l",
+      "detail": ""
+    },
+    {
+      "title": "一記",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一語",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちご} • - {one word}",
+      "detail": ""
+    },
+    {
+      "title": "一誠",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一説",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせつ} • - {another report (opinion)}",
+      "detail": ""
+    },
+    {
+      "title": "一読",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちどく} • - {perusal} , sự đọc kỹ (sách...), (nghĩa bóng) sự nghiên cứu; sự nhìn kỹ, sự xem xét kỹ (nét mặt...)",
+      "detail": "- {one reading}"
+    },
+    {
+      "title": "一諾",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだく} • - {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành",
+      "detail": ""
+    },
+    {
+      "title": "一議",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぎ} • - {word (opinion, objection)}",
+      "detail": ""
+    },
+    {
+      "title": "一貫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかん} • - {consistency} , (như) consistence, tính kiên định, tính trước sau như một",
+      "detail": "- {coherence} , sự gắn với nhau, sự dính với nhau; sự kết lại với nhau, sự cố kết, (văn học) tính mạch lạc, tính chặt chẽ"
+    },
+    {
+      "title": "一貴",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一起",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一足",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとあし} • - {step} , bước, bước đi; bước khiêu vũ, bậc lên xuống, nấc thang; thang đứng ((cũng) step  ladder); bục, bệ (bàn thờ...), cấp bậc; sự thăng cấp, biện pháp, (hàng hải) b",
+      "detail": "- {いっそく}"
+    },
+    {
+      "title": "一路",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちろ} • - {one road}",
+      "detail": "- {one way}"
+    },
+    {
+      "title": "一蹴",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅう} • - {kick} , trôn chai (chỗ lõm ở đít chai), cái đá, cú đá (đá bóng); cái đá hậu (ngựa), sự giật (của súng, khi bắn), tay đá bóng, cầu thủ, (thông tục) hơi sức; sức bật, ",
+      "detail": "- {rejection} , sự không chấp nhận, sự bác bỏ, sự từ chối, sự loại bỏ, sự loại ra, (số nhiều) vật bỏ đi, vật bị loại"
+    },
+    {
+      "title": "一躍",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちやく} • - {(at) one bound}",
+      "detail": ""
+    },
+    {
+      "title": "一身",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしん} • - {oneself} , bản thân mình, tự mình, chính mình, tỉnh lại, hồi tỉnh, tỉnh trí lại",
+      "detail": "- {one's own interests}"
+    },
+    {
+      "title": "一軍",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぐん} • - {army} , quân đội, đoàn, đám đông, nhiều vô số",
+      "detail": "- {the whole army}"
+    },
+    {
+      "title": "一軒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけん} • - {house} , nhà ở, căn nhà, toà nhà, nhà, chuồng, quán trọ, quán rượu, tiệm (rượu...), (chính trị) viện (trong quốc hội), rạp hát, nhà hát, người xem, khán giả; buổi biể",
+      "detail": ""
+    },
+    {
+      "title": "一転",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってん} • - {turn} , sự quay; vòng quay, vòng cuộn, vòng xoắn (dây thép...), sự đổi hướng, sự rẽ; chỗ ngoặt, chỗ rẽ, chiều hướng, sự diễn biến, sự thay đổi, khuynh hướng, thiên hư",
+      "detail": "- {complete change}"
+    },
+    {
+      "title": "一輛",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちりょう} • - {one vehicle}",
+      "detail": "- {one ryou (old coin)}"
+    },
+    {
+      "title": "一輝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一輪",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちりん} • - {one flower}",
+      "detail": "- {wheel} , bánh (xe) ((nghĩa đen) & (nghĩa bóng)), (số nhiều) hệ thống bánh xe (của máy...), xe hình (để buộc tội nhân vào mà đánh), (kỹ thuật) bàn quay (của người làm đồ gốm), bá"
+    },
+    {
+      "title": "一辺",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぺん} • - {side (of triangle)}",
+      "detail": ""
+    },
+    {
+      "title": "一途",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっと} • - {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm",
+      "detail": "- {the course}"
+    },
+    {
+      "title": "一通",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっつう} • - {one copy (of document)}",
+      "detail": ""
+    },
+    {
+      "title": "一連",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちれん} • - {series} , loạt, dãy, chuỗi, đợt, (địa lý,địa chất) thống, hệ (địa tầng), (hoá học) nhóm cùng gốc, (toán học) cấp số; chuỗi, (động vật học) nhóm",
+      "detail": "- {chain} , dây, xích, dãy, chuỗi, loạt, thước dây (để đo chiều dài); dây (chiều dài của thước dây, bằng 20m115), dây chuyền (làm việc...), (số nhiều) xiềng xích, xích lại, trói bu"
+    },
+    {
+      "title": "一週",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅう} • - {week} , tuần lễ, tuần, những ngày làm việc trong tuần, by tuần, bốn mưi chín ngày, (thông tục) thời gian dài, tuần này tiếp đến tuần khác",
+      "detail": ""
+    },
+    {
+      "title": "一遇",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぐう} • - {one meeting}",
+      "detail": ""
+    },
+    {
+      "title": "一遍",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぺん} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": ""
+    },
+    {
+      "title": "一過",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっか} • - {passing away}",
+      "detail": ""
+    },
+    {
+      "title": "一道",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちどう} • - {one road}",
+      "detail": "- {ray (of hope)}"
+    },
+    {
+      "title": "一邦",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一郎",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一部",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぶ} • - {part} , phần, bộ phận, tập (sách), bộ phận cơ thể, phần việc, nhiệm vụ, vai, vai trò; lời nói của một vai kịch; bản chép lời của một vai kịch, (số nhiều) nơi, vùng, ph",
+      "detail": "- {portionsection}"
+    },
+    {
+      "title": "一郭",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかく} • - {one block}",
+      "detail": "- {enclosure} , sự rào lại (đất đai...), hàng rào vây quanh, đất có rào vây quanh, tài liệu gửi kèm (theo thư)"
+    },
+    {
+      "title": "一里",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちり} • - {2.44 miles}",
+      "detail": ""
+    },
+    {
+      "title": "一重",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとえ} • - {one layer}",
+      "detail": "- {single} , đơn, đơn độc, một mình, chỉ một, đơn độc, cô đơn, không vợ, không chồng, ở vậy, một, dù là một, chân thật, thành thật; kiên định, người không vợ, người không chồng, ng"
+    },
+    {
+      "title": "一錠",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじょう} • - {tray} , khay, mâm, ngăn hòm",
+      "detail": "- {salver} , khay, mâm"
+    },
+    {
+      "title": "一門",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちもん} • - {the family}",
+      "detail": "- {dependents}"
+    },
+    {
+      "title": "一閃",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせん} • - {flash} , ánh sáng loé lên; tia, (hoá học) sự bốc cháy, giây lát, sự phô trương, (điện ảnh) cảnh hồi tưởng ((cũng) flash back), (quân sự) phù hiệu (chỉ đơn vị, sư đoàn",
+      "detail": ""
+    },
+    {
+      "title": "一間",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっけん} • - {one ken}",
+      "detail": "- {six feet}"
+    },
+    {
+      "title": "一関",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Ichinoseki (một thành phố của Iwate, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一陣",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじん} • - {gust of wind}",
+      "detail": "- {vanguard} , (quân sự) tiền đội, quân tiên phong, những người tiên phong (của một phong trào), (định ngữ) tiên phong"
+    },
+    {
+      "title": "一隅",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちぐう} • - {ひとすみ}",
+      "detail": "- {corner} , góc (tường, nhà, phố...), nơi kín đáo, xó xỉnh; chỗ ẩn náu, chỗ giấu giếm, nơi, phương, (thương nghiệp) sự đầu cơ, sự lũng đoạn thị trường, (thể dục,thể thao) quả phạt"
+    },
+    {
+      "title": "一隆",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一隊",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いったい} • - {party} , đảng, đảng Cộng sản, sự đứng về phe (trong vấn đề chính trị); sự trung thành với phe đảng, (định ngữ) (thuộc) đảng, có tính chất đảng phái, tiệc, buổi liên h",
+      "detail": "- {gang} , đoàn, tốp, toán, kíp, bọn, lũ, bộ (đồ nghề...), họp thành bọn; kéo bè kéo bọn ((cũng) to gang up), sắp xếp (đồ nghề...) thành bộ, (Ê,cốt) đi"
+    },
+    {
+      "title": "一階",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっかい} • - {one floor}",
+      "detail": "- {first floor} , tầng hai, gác hai, (từ Mỹ,nghĩa Mỹ) tầng dưới, tầng một"
+    },
+    {
+      "title": "一際",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひときわ} • - {conspicuously} , dễ thấy, rõ ràng, đập ngay vào mắt, lồ lộ",
+      "detail": "- {noticeably} , đáng lưu ý, đáng quan tâm"
+    },
+    {
+      "title": "一隻",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっせき} • - {one boat}",
+      "detail": "- {one ship}"
+    },
+    {
+      "title": "一雄",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一雅",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一難",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちなん} • - {one difficulty}",
+      "detail": "- {one danger}"
+    },
+    {
+      "title": "一雨",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとあめ} • - {shower} , người chỉ, người cho xem, người dẫn; người trưng bày, trận mưa rào; trận mưa đá, trận mưa (đạn, đá...), sự dồn dập, sự tới tấp, (vật lý) mưa, đổ, trút; bắn ",
+      "detail": "- {rainfall} , trận mưa rào, lượng mưa"
+    },
+    {
+      "title": "一雫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いってき} • - {ひとしずく}",
+      "detail": "- {drop (of fluid)}"
+    },
+    {
+      "title": "一面",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちめん} • - {one side}",
+      "detail": "- {one phase}"
+    },
+    {
+      "title": "一頃",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひところ} • - {once} , một lần, một khi, trước kia, xưa kia, đã có một thời, (xem) all, ngay một lúc, cùng một lúc, lập tức, ít nhất là một lần, (xem) again, (tục ngữ) phải một bận,",
+      "detail": "- {some time ago}"
+    },
+    {
+      "title": "一項",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこう} • - {item} , khoản (ghi số...), món (ghi trong đơn hàng...); tiết mục, tin tức; (từ lóng) món tin (có thể đăng báo...)",
+      "detail": ""
+    },
+    {
+      "title": "一頭",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっとう} • - {head (of cattle)}",
+      "detail": ""
+    },
+    {
+      "title": "一類",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちるい} • - {same kind}",
+      "detail": "- {accomplices}"
+    },
+    {
+      "title": "一顧",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {(take no) notice of}",
+      "detail": ""
+    },
+    {
+      "title": "一風",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぷう} • - {eccentric} , người lập dị, người kỳ cục, (kỹ thuật) bánh lệch tâm, đĩa lệch tâm",
+      "detail": ""
+    },
+    {
+      "title": "一飛",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちひ} • - {first fly}",
+      "detail": ""
+    },
+    {
+      "title": "一食",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちじき} • - {いっしょく}",
+      "detail": "- {one meal (day)}"
+    },
+    {
+      "title": "一飯",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱん} • - {bowl of rice}",
+      "detail": "- {meal} , bột ((thường) xay chưa mịn), lượng sữa vắt (vắt một lần ở bò sữa), bữa ăn, ăn, ăn cơm"
+    },
+    {
+      "title": "一首",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっしゅ} • - {poem} , bài thơ, (nghĩa bóng) vật đẹp như bài thơ, cái nên thơ",
+      "detail": ""
+    },
+    {
+      "title": "一馬",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一駄",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いちだ} • - {horse load}",
+      "detail": ""
+    },
+    {
+      "title": "一駒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとこま} • - {scene} , nơi xảy ra, lớp (của bản kịch), (sân khấu) cảnh phông, cảnh tượng, quang cảnh, (thông tục) trận cãi nhau, trận mắng nhau, (từ cổ,nghĩa cổ) sân khấu, qua đời",
+      "detail": ""
+    },
+    {
+      "title": "一騎",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっき} • - {one horseman}",
+      "detail": ""
+    },
+    {
+      "title": "一驚",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっきょう} • - {surprise} , sự ngạc nhiên, sự bất ngờ, sự bất thình lình, điều làm ngạc nhiên, thú không ngờ, (định ngữ) bất ngờ, (định ngữ) ngạc nhiên, làm ngạc nhiên, làm kinh ngạ",
+      "detail": "- {amazement} , sự kinh ngạc, sự sửng sốt, sự hết sức ngạc nhiên"
+    },
+    {
+      "title": "一高",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "一髪",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっぱつ} • - {hair} , tóc, lông (người, thú, cây...); bộ lông (thú), (thông tục) xuềnh xoàng, tự nhiên, không nghi thức gò bó, ngược lông (vuốt), (nghĩa bóng) trái với y muốn, trái",
+      "detail": "- {hair's breadth}"
+    },
+    {
+      "title": "一鼓",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {いっこ} • - {the first beat of the war drum}",
+      "detail": ""
+    },
+    {
+      "title": "一齣",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ひとこま} • - {frame} , cấu trúc, cơ cấu; hệ thống, thứ tự, trạng thái, khung (ảnh, cửa, xe...), sườn (tàu, nhà...), thân hình, tầm vóc, ảnh (trong một loại ảnh truyền hình), lồng k",
+      "detail": "- {shot} , sự trả tiền; phiếu tính tiền (ở quán rượu...), phần đóng góp, đạn, viên đạn, ((thường) số nhiều không đổi) đạn ghém, phát đạn, phát bắn, sự làm thử, sự đánh ăn may, sự đ"
+    },
+    {
+      "title": "丁丁",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうちょう} • - {とうとう}",
+      "detail": "- {clashing of swords}"
+    },
+    {
+      "title": "丁亥",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ていがい} • - {24th of the sexagenary cycle}",
+      "detail": ""
+    },
+    {
+      "title": "丁半",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうはん} • - {odd and even numbers}",
+      "detail": "- {dice game}"
+    },
+    {
+      "title": "丁子",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうじ} • - {clove} , (thực vật học) cây đinh hương, đinh hương, (thực vật học) ánh, hành con (hành tỏi)",
+      "detail": ""
+    },
+    {
+      "title": "丁字",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうじ} • - {clove} , (thực vật học) cây đinh hương, đinh hương, (thực vật học) ánh, hành con (hành tỏi)",
+      "detail": "- {ていじ}"
+    },
+    {
+      "title": "丁寧",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ていねい} • - {polite} , lễ phép, có lễ độ; lịch sự, lịch thiệp, tao nhã (văn...)",
+      "detail": "- {courteous} , lịch sự, nhã nhặn"
+    },
+    {
+      "title": "丁年",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ていねん} • - {majority} , phần lớn, phần đông, đa số, (từ Mỹ,nghĩa Mỹ) đảng (nhóm) được đa số phiếu, tuổi thành niên, tuổi trưởng thành, (quân sự) chức thiếu tá, hàm thiếu tá, về v",
+      "detail": "- {adulthood} , tuổi khôn lớn, tuổi trưởng thành"
+    },
+    {
+      "title": "丁度",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうど} • - {just} , công bằng, xứng đáng, đích đáng, thích đáng, chính đáng, chính nghĩa, hợp lẽ phải, đúng, đúng đắn, có căn cứ, đúng, chính, vừa đúng, vừa đủ, vừa kịp, vừa mới,",
+      "detail": "- {right} , điều tốt, điều phải, điều đứng đắn; điều thiện, quyền, quyền lợi, (số nhiều) thứ tự, ((thường) số nhiều) thực trạng, bên phải, phía tay phải, (chính trị) (the right) ph"
+    },
+    {
+      "title": "丁数",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうすう} • - {number of pages}",
+      "detail": "- {even numbers}"
+    },
+    {
+      "title": "丁目",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ちょうめ} • - {district of town}",
+      "detail": "- {city block (of irregular size)}"
+    },
+    {
+      "title": "丁稚",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {でっち} • - {apprentice} , người học việc, người học nghề, người mới vào nghề, người mới tập sự, (hàng hải) thuỷ thủ mới vào nghề; hoa tiêu mới tập sự, cho học việc, cho học nghề",
+      "detail": "- {shop boy}"
+    },
+    {
+      "title": "丁酉",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ていゆう} • - {34th of the sexagenary cycle}",
+      "detail": ""
+    },
+    {
+      "title": "丁重",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ていちょう} • - {polite} , lễ phép, có lễ độ; lịch sự, lịch thiệp, tao nhã (văn...)",
+      "detail": "- {courteous} , lịch sự, nhã nhặn"
+    },
+    {
+      "title": "七三",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちさん} • - {7 or 3 ratio}",
+      "detail": "- {hair parted on one side}"
+    },
+    {
+      "title": "七光",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ななひかり} • - {profiting from the influence of another}",
+      "detail": ""
+    },
+    {
+      "title": "七十",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちじゅう} • - {ななじゅう}",
+      "detail": "- {seventy} , bay mươi, số bảy mươi, (số nhiều) (the seventies) những năm bảy mươi (từ 70 đến 70 của (thế kỷ)); những năm tuổi thọ trên 70 (từ 70 đến 79)"
+    },
+    {
+      "title": "七厘",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちりん} • - {earthen charcoal brazier (for cooking)}",
+      "detail": ""
+    },
+    {
+      "title": "七味",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちみ} • - {seven spice mixture}",
+      "detail": "- {shichimi}"
+    },
+    {
+      "title": "七夕",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちせき} • - {たなばた}",
+      "detail": "- {July 7 Festival of the Weaver}"
+    },
+    {
+      "title": "七夜",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちや} • - {celebration of child's seventh day}",
+      "detail": ""
+    },
+    {
+      "title": "七宝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しっぽう} • - {the 7 treasures (gold, silver, pearls, agate, crystal, coral, lapis lazuli)}",
+      "detail": "- {cloisonne}"
+    },
+    {
+      "title": "七尾",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Nanao (một thành phố của Ishikawa, Nhật Bản) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "七戸",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] một thị trấn của Kamikita, Aomori, Nhật Bản • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "七日",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {なぬか} • - {なのか}",
+      "detail": "- {seven days}"
+    },
+    {
+      "title": "七星",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちせい} • - {Big Dipper} , đường sắt hẹp và quanh co (ở các hội chợ)",
+      "detail": "- {UrsMajor}"
+    },
+    {
+      "title": "七曜",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちよう} • - {the seven luminaries (sun, moon, and five planets)}",
+      "detail": "- {the seven days of the week}"
+    },
+    {
+      "title": "七月",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちがつ} • - {July} , tháng bảy",
+      "detail": ""
+    },
+    {
+      "title": "七生",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちしょう} • - {seven lives}",
+      "detail": ""
+    },
+    {
+      "title": "七竈",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ななかまど} • - {mountain ash (plant)}",
+      "detail": ""
+    },
+    {
+      "title": "七罪",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nữ • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "七色",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちしょく} • - {なないろ}",
+      "detail": "- {the seven prismatic colors}"
+    },
+    {
+      "title": "七草",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ななくさ} • - {the seven spring flowers}",
+      "detail": "- {the seven fall flowers}"
+    },
+    {
+      "title": "七賢",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちけん} • - {the seven wise men}",
+      "detail": ""
+    },
+    {
+      "title": "七輪",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちりん} • - {earthen charcoal brazier (for cooking)}",
+      "detail": ""
+    },
+    {
+      "title": "七道",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちどう} • - {the seven districts of ancient Japan}",
+      "detail": ""
+    },
+    {
+      "title": "七重",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ななえ} • - {sevenfold} , gấp bảy lần",
+      "detail": "- {seven-ply}"
+    },
+    {
+      "title": "七難",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {しちなん} • - {(Buddhism) the Seven Misfortunes}",
+      "detail": "- {great number of faults or defects}"
+    },
+    {
+      "title": "万一",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんいち} • - {by some chance}",
+      "detail": "- {by some possibility}"
+    },
+    {
+      "title": "万万",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんまん} • - {ばんばん}",
+      "detail": "- {very much}"
+    },
+    {
+      "title": "万丈",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじょう} • - {hurrah!}",
+      "detail": "- {long life}"
+    },
+    {
+      "title": "万世",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんせい} • - {all ages}",
+      "detail": "- {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch"
+    },
+    {
+      "title": "万乗",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじょう} • - {sovereignty} , quyền tối cao, chủ quyền",
+      "detail": ""
+    },
+    {
+      "title": "万事",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじ} • - {all} , tất cả, hết thảy, toàn bộ, suốt trọn, mọi, tất cả, tất thảy, hết thảy, toàn thể, toàn bộ, (xem) above, (xem) after, gần như, hầu như, suýt, toàn thể và từng ngư",
+      "detail": "- {everything} , mọi vật, tất cả, mọi cái, tất cả mọi thứ, cái quan trọng bậc nhất, điều quan trọng bậc nhất"
+    },
+    {
+      "title": "万人",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじん} • - {ばんにん}",
+      "detail": "- {まんにん}"
+    },
+    {
+      "title": "万仞",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじん} • - {10000 fathoms}",
+      "detail": "- {great depth}"
+    },
+    {
+      "title": "万代",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんだい} • - {まんだい}",
+      "detail": "- {よろずよ}"
+    },
+    {
+      "title": "万作",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんさく} • - {witch hazel}",
+      "detail": "- {Hamamelis mollis}"
+    },
+    {
+      "title": "万侶",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "[name] Một tên dành cho nam • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "万全",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんぜん} • - {まんぜん}",
+      "detail": "- {perfection} , sự hoàn thành, sự hoàn hảo, sự hoàn toàn; tột đỉnh; sự tuyệt mỹ, sự tuyệt hảo, sự rèn luyện cho thành thạo, sự trau dồi cho thành thạo, người hoàn toàn, người hoàn"
+    },
+    {
+      "title": "万円",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんえん} • - {10000 yen}",
+      "detail": ""
+    },
+    {
+      "title": "万別",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんべつ} • - {various differentiations}",
+      "detail": ""
+    },
+    {
+      "title": "万力",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんりき} • - {vise} , (từ Mỹ,nghĩa Mỹ) (như) vice",
+      "detail": "- {jack} , quả mít, (thực vật học) cây mít, gỗ mít, (hàng hải) lá cờ ((thường) chỉ quốc tịch), quốc kỳ Anh, áo chẽn không tay (của lính), bình bằng da (để đựng nước, rượu...) ((cũn"
+    },
+    {
+      "title": "万劫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんごう} • - {まんごう}",
+      "detail": "- {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch"
+    },
+    {
+      "title": "万化",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんか} • - {many changes}",
+      "detail": ""
+    },
+    {
+      "title": "万千",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんせん} • - {tremendous number}",
+      "detail": ""
+    },
+    {
+      "title": "万卒",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんそつ} • - {host of soldiers}",
+      "detail": ""
+    },
+    {
+      "title": "万博",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんぱく} • - {world fair}",
+      "detail": ""
+    },
+    {
+      "title": "万口",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんこう} • - {(mouths of) many people}",
+      "detail": ""
+    },
+    {
+      "title": "万古",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんこ} • - {perpetuity} , tính chất vĩnh viễn, vật sở hữu vĩnh viễn; địa vị vĩnh viễn, lợi tức hưởng suốt đời",
+      "detail": "- {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch"
+    },
+    {
+      "title": "万善",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんぜん} • - {まんぜん}",
+      "detail": "- {perfection} , sự hoàn thành, sự hoàn hảo, sự hoàn toàn; tột đỉnh; sự tuyệt mỹ, sự tuyệt hảo, sự rèn luyện cho thành thạo, sự trau dồi cho thành thạo, người hoàn toàn, người hoàn"
+    },
+    {
+      "title": "万国",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんこく} • - {all countries}",
+      "detail": "- {the whole world}"
+    },
+    {
+      "title": "万場",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんじょう} • - {all (present)}",
+      "detail": ""
+    },
+    {
+      "title": "万境",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんきょう} • - {all places}",
+      "detail": "- {all circumstances}"
+    },
+    {
+      "title": "万天",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんてん} • - {the whole world}",
+      "detail": ""
+    },
+    {
+      "title": "万夫",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんぷ} • - {many people}",
+      "detail": ""
+    },
+    {
+      "title": "万宝",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんぽう} • - {many treasures}",
+      "detail": ""
+    },
+    {
+      "title": "万寿",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじゅ} • - {longevity} , sự sống lâu",
+      "detail": ""
+    },
+    {
+      "title": "万尋",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんじん} • - {10000 fathoms}",
+      "detail": "- {great depth}"
+    },
+    {
+      "title": "万屋",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {よろずや} • - {general merchant}",
+      "detail": "- {Jack-of-all-trades}"
+    },
+    {
+      "title": "万巻",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんがん} • - {many scrolls}",
+      "detail": "- {many books}"
+    },
+    {
+      "title": "万年",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんねん} • - {ten thousand years}",
+      "detail": "- {eternity} , tính vĩnh viễn, tính bất diệt, ngàn xưa, thời gian vô tận (trong tương lai), tiếng tăm muôn đời, đời sau, (số nhiều) những sự thật bất di bất dịch"
+    },
+    {
+      "title": "万引",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {まんびき} • - {shoplifting} , sự ăn cắp ở các cửa hàng (bằng cách giả làm khách mua hàng)",
+      "detail": "- {shoplifter} , kẻ cắp giả làm khách mua hàng"
+    },
+    {
+      "title": "万感",
+      "reading": "Từ ghép Hán tự (Jukugo)",
+      "subtitle": "- {ばんかん} • - {flood of emotions}",
+      "detail": "- {many thoughts}"
     }
   ]
 }

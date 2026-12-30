@@ -3,7 +3,7 @@
   "category": "Chuyên ngành",
   "title": "Tiếng Nhật Nhà hàng – Khách sạn",
   "subtitle": "Kính ngữ phục vụ (Omotenashi), lễ tân, đặt bàn, thanh toán",
-  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc Nhà hàng – Khách sạn từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "いらっしゃいませ",
@@ -136,6 +136,1674 @@
       "reading": "アレルギーたいおう",
       "subtitle": "Hỗ trợ dị ứng thực phẩm",
       "detail": "アレルギーのある食材はございますか。"
+    },
+    {
+      "title": "きゃくすじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客筋} • - {clientele} , một nhóm khách hàng, an Asian clientele, một nhóm khách hàng châu á, những khách quen, thân chủ của một nhà hát hoặc nhà hàng",
+      "detail": ""
+    },
+    {
+      "title": "きゃくだね",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客種} • - {clientele} , một nhóm khách hàng, an Asian clientele, một nhóm khách hàng châu á, những khách quen, thân chủ của một nhà hát hoặc nhà hàng",
+      "detail": ""
+    },
+    {
+      "title": "ひやかし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {冷やかし} • - {jeering} , sự chế giễu, sự nhạo báng",
+      "detail": "- {raillery} , sự chế giễu, sự giễu cợt, lời chế giễu, lời giễu cợt"
+    },
+    {
+      "title": "ナビゲーター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {navigator} , nhà hàng gải, người đi biển; thuỷ thủ lão luyện, (hàng hải); (hàng không) hoa tiêu, (từ hiếm,nghĩa hiếm) thợ làm đất, thợ đấu ((cũng) navvy)",
+      "detail": ""
+    },
+    {
+      "title": "冷やかし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ひやかし} • - {jeering} , sự chế giễu, sự nhạo báng",
+      "detail": "- {raillery} , sự chế giễu, sự giễu cợt, lời chế giễu, lời giễu cợt"
+    },
+    {
+      "title": "客種",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {きゃくだね} • - {clientele} , một nhóm khách hàng, an Asian clientele, một nhóm khách hàng châu á, những khách quen, thân chủ của một nhà hát hoặc nhà hàng",
+      "detail": ""
+    },
+    {
+      "title": "客筋",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {きゃくすじ} • - {clientele} , một nhóm khách hàng, an Asian clientele, một nhóm khách hàng châu á, những khách quen, thân chủ của một nhà hát hoặc nhà hàng",
+      "detail": ""
+    },
+    {
+      "title": "あいふだ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合い札} • - {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự",
+      "detail": "- {合札}"
+    },
+    {
+      "title": "いえぬし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {家主} • - {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch",
+      "detail": ""
+    },
+    {
+      "title": "いちよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一様} • - {uniformity} , tính giống nhau, tính đồng dạng, tính chất (trạng thái) không thay đổi, tính đều đều, tính đơn điệu",
+      "detail": "- {evenness} , sự ngang bằng, sự đều đặn, tính điềm đạm, tính bình thản, tính công bằng"
+    },
+    {
+      "title": "おうて",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {王手} • - {checkmate} , (đánh cờ) sự chiếu tướng; nước cờ chiếu hết, sự thua, sự thất bại, (đánh cờ) chiếu tướng vì bắt ai phải thua, đánh bại ai, đánh gục ai; phá vỡ kế hoạch của",
+      "detail": "- {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự mất hơi, "
+    },
+    {
+      "title": "おおや",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {大屋} • - {大家}",
+      "detail": "- {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch"
+    },
+    {
+      "title": "おおやさん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {大家さん} • - {大屋さん}",
+      "detail": "- {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch"
+    },
+    {
+      "title": "おかみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {女将} • - {mistress} , bà chủ nhà, bà chủ (người đàn bà có quyền kiểm soát hoặc định đoạt), người đàn bà am hiểu (một vấn đề), bà giáo, cô giáo, tình nhân, mèo, (thường),  (viết t",
+      "detail": "- {landlady} , bà chủ nhà (nhà cho thuê), bà chủ nhà trọ, bà chủ khách sạn, mụ địa ch"
+    },
+    {
+      "title": "おきゃくさん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {お客さん} • - {御客さん}",
+      "detail": "- {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh"
+    },
+    {
+      "title": "おさえ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {押さえ} • - {押え}",
+      "detail": "- {抑え}"
+    },
+    {
+      "title": "おさえる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {押える} • - {押さえる}",
+      "detail": "- {stop} , sự ngừng lại, sư dừng, sự đỗ lại, sự ở lại, sự lưu lại, chỗ đỗ (xe khách...), dấu chấm câu, (âm nhạc) sự ngừng để đổi giọng; sự bấm (kèn...); phím (đàn), điệu nói, que c"
+    },
+    {
+      "title": "おしとどめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {押し止める} • - {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, ",
+      "detail": "- {stop} , sự ngừng lại, sư dừng, sự đỗ lại, sự ở lại, sự lưu lại, chỗ đỗ (xe khách...), dấu chấm câu, (âm nhạc) sự ngừng để đổi giọng; sự bấm (kèn...); phím (đàn), điệu nói, que c"
+    },
+    {
+      "title": "おもてざしき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {表座敷} • - {front room}",
+      "detail": "- {parlor} , phòng khách (ở nhà riêng), phòng khách riêng (ở khách sạn, quán trọ), (từ Mỹ,nghĩa Mỹ) phòng, hiệu"
+    },
+    {
+      "title": "おんなあるじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {女主} • - {female owner}",
+      "detail": "- {proprietress} , bà chủ, người đàn bà có quyền sở hữu"
+    },
+    {
+      "title": "お客さん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おきゃくさん} • - {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh",
+      "detail": "- {visitor} , khách, người đến thăm, người thanh tra, người kiểm tra (trường học...)"
+    },
+    {
+      "title": "かいけい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {会計} • - {account} , sự tính toán, sự kế toán; sổ sách, kế toán, bản kê khai; bản thanh toán tiền, bản ghi những món tiền phải trả, sự thanh toán, sự trả dần, sự trả làm nhiều kỳ",
+      "detail": "- {finance} , tài chính, sở quản lý tài chính, (số nhiều) tài chính, tiền của, cấp tiền cho, bỏ vốn cho, tìm vốn cho, làm công tác tài chính, hoạt động trong ngành tài chính"
+    },
+    {
+      "title": "かくしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {各社} • - {all companies}",
+      "detail": "- {each company}"
+    },
+    {
+      "title": "かこみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {囲み} • - {enclosure} , sự rào lại (đất đai...), hàng rào vây quanh, đất có rào vây quanh, tài liệu gửi kèm (theo thư)",
+      "detail": "- {box} , hộp, thùng, tráp, bao, chỗ ngồi (của người đánh xe ngựa), lô (rạp hát); phòng nhỏ (khách sạn); ô (chuồng ngựa), chòi, điếm (canh), ghế (ở toà án, cho quan toà, nhân chứng"
+    },
+    {
+      "title": "かしぬし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貸し主} • - {lender} , người cho vay, người cho mượn",
+      "detail": "- {creditor} , người chủ nợ, người cho vay, (kế toán) bên có"
+    },
+    {
+      "title": "かぼく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {佳木} • - {beautiful trees}",
+      "detail": "- {花木}"
+    },
+    {
+      "title": "かん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {缶} • - {can} , bình, bi đông, ca (đựng nước), vỏ đồ hộp, hộp đồ hộp, (từ Mỹ,nghĩa Mỹ) ghế đẩu, ghế ngồi ở nhà tiêu, (từ Mỹ,nghĩa Mỹ),  (từ lóng) nhà tù, nhà giam, đã làm xong và",
+      "detail": "- {tin} , thiếc, sắt tây; giấy thiếc, hộp thiếc, hộp sắt tây, (từ lóng) tiền, tráng thiếc, đóng hộp"
+    },
+    {
+      "title": "かんじょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勘定} • - {calculation} , sự tính, sự tính toán, kết quả tính toán, sự cân nhắc, sự đắn đo; sự tính toán hơn thiệt, sự trù liệu, sự trù tính, sự tính",
+      "detail": "- {counting}"
+    },
+    {
+      "title": "かんじょうしょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勘定書} • - {bill} , cái kéo liềm (để tỉa cành cây trên cao), (sử học) cái kích (một thứ vũ khí), mỏ (chim), (hàng hải) đầu mũi neo, mũi biển hẹp, chụm mỏ vào nhau (chim bồ câu), (",
+      "detail": "- {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự mất hơi, "
+    },
+    {
+      "title": "かんりしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {管理者} • - {manager} , người quản lý, quản đốc, giám đốc; người trông nom; người nội trợ",
+      "detail": "- {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch"
+    },
+    {
+      "title": "きてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規定} • - {regulation} , sự điều chỉnh, sự sửa lại cho đúng, sự sắp đặt, sự quy định, sự chỉnh lý, sự chỉnh đốn (công việc...), điều quy định, quy tắc, điều lệ, (định ngữ) theo qu",
+      "detail": "- {provisions}"
+    },
+    {
+      "title": "きゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客} • - {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh",
+      "detail": "- {customer} , khách hàng, (thông tục) gã, anh chàng"
+    },
+    {
+      "title": "きゃくしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客舎} • - {hotel} , khách sạn",
+      "detail": "- {inn} , quán trọ, khách sạn nhỏ (ở nông thôn, thị trấn), (Inn) nhà nội trú (của học sinh đại học), (từ Mỹ,nghĩa Mỹ) cho ở trọ, (từ Mỹ,nghĩa Mỹ) ở trọ"
+    },
+    {
+      "title": "きゃくしょうばい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客商売} • - {hotel} , khách sạn",
+      "detail": "- {service (restaurant, entertainment) business}"
+    },
+    {
+      "title": "きゃくじん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客人} • - {caller} , người đến thăm, người gọi, tươi (cá), mát, mát mẻ (không khí)",
+      "detail": "- {visitor} , khách, người đến thăm, người thanh tra, người kiểm tra (trường học...)"
+    },
+    {
+      "title": "きゃくぶん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客分} • - {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh",
+      "detail": ""
+    },
+    {
+      "title": "きゃくま",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {客間} • - {parlor} , phòng khách (ở nhà riêng), phòng khách riêng (ở khách sạn, quán trọ), (từ Mỹ,nghĩa Mỹ) phòng, hiệu",
+      "detail": "- {guest room}"
+    },
+    {
+      "title": "きゅうけいしつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {休憩室} • - {restroom}",
+      "detail": "- {lounge} , sự đi thơ thẩn, sự lang thang không mục đích, ghế dài, đi văng, ghế tựa, buồng đợi, phòng khách, phòng ngồi chơi (ở khách sạn), đi thơ thẩn, đi dạo, lang thang không m"
+    },
+    {
+      "title": "きゅうけいじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {休憩所} • - {restroom}",
+      "detail": "- {lounge} , sự đi thơ thẩn, sự lang thang không mục đích, ghế dài, đi văng, ghế tựa, buồng đợi, phòng khách, phòng ngồi chơi (ở khách sạn), đi thơ thẩn, đi dạo, lang thang không m"
+    },
+    {
+      "title": "きゅうじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {給仕} • - {office boy (girl)}",
+      "detail": "- {page} , trang (sách...); (nghĩa bóng) trang sử, đánh số trang, tiểu đồng, em nhỏ phục vụ (ở khách sạn, rạp hát...), (từ Mỹ,nghĩa Mỹ) sai em nhỏ phục vụ gọi (ai), (từ Mỹ,nghĩa Mỹ"
+    },
+    {
+      "title": "きゅうそくじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {休息所} • - {restroom}",
+      "detail": "- {lobby} , hành lang, hành lang ở nghị viện, (từ Mỹ,nghĩa Mỹ) nhóm người hoạt động ở hành lang (nghị viện), (từ Mỹ,nghĩa Mỹ) vận động ở hành lang (đưa ra hoặc thông qua một đạo lu"
+    },
+    {
+      "title": "くいとめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {食い止める} • - {食止める}",
+      "detail": "- {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự mất hơi, "
+    },
+    {
+      "title": "けいさん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計算} • - {calculation} , sự tính, sự tính toán, kết quả tính toán, sự cân nhắc, sự đắn đo; sự tính toán hơn thiệt, sự trù liệu, sự trù tính, sự tính",
+      "detail": "- {reckoning} , sự tính, sự đếm, sự tính toán, giấy tính tiền (khách sạn, nhà trọ...), sự thanh toán ((nghĩa đen) & (nghĩa bóng)), sự tính đến, sự kể đến, sự xét đến, sự đếm xỉa đế"
+    },
+    {
+      "title": "げきりょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逆旅} • - {inn} , quán trọ, khách sạn nhỏ (ở nông thôn, thị trấn), (Inn) nhà nội trú (của học sinh đại học), (từ Mỹ,nghĩa Mỹ) cho ở trọ, (từ Mỹ,nghĩa Mỹ) ở trọ",
+      "detail": ""
+    },
+    {
+      "title": "げろう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下郎} • - {servant} , người hầu, người đầy tớ, người ở, bầy tôi trung thành, vật để dùng chứ không phải để thờ; cái coi là phương tiện chứ đừng coi là mục đích",
+      "detail": "- {valet} , đầy tớ, người hầu phòng (phục vụ một người đàn ông), người hấp tẩy quần áo (ở khách sạn), hầu, hầu hạ"
+    },
+    {
+      "title": "けんせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {権勢} • - {power} , khả năng, tài năng, năng lực, sức, lực, sức mạnh, quyền, chính quyền, quyền hạn, quyền lực, quyền thế, thế lực, uy quyền, người quyền thế, người cầm quyền; cơ ",
+      "detail": "- {influence} , ảnh hưởng, tác dụng, uy thế, thế lực, người có ảnh hưởng; điều có ảnh hưởng; điều có tác dụng, người có thế lực"
+    },
+    {
+      "title": "こう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {校} • - {-school}",
+      "detail": "- {proof} , chứng, chứng cớ, bằng chứng, sự chứng minh, sự thử, sự thử thách, sự thử súng, sự thử chất nổ; nơi thử súng, nơi thử chất nổ, ống thử, bản in thử, tiêu chuẩn, nồng độ c"
+    },
+    {
+      "title": "こぎって",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {小切手} • - {cheque} , séc, to cheque out lĩnh séc",
+      "detail": "- {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự mất hơi, "
+    },
+    {
+      "title": "ごばんじま",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {碁盤縞} • - {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự",
+      "detail": "- {check pattern}"
+    },
+    {
+      "title": "ごようのかた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {御用の方} • - {ご用の方}",
+      "detail": "- {customer} , khách hàng, (thông tục) gã, anh chàng"
+    },
+    {
+      "title": "ご用の方",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ごようのかた} • - {customer} , khách hàng, (thông tục) gã, anh chàng",
+      "detail": "- {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh"
+    },
+    {
+      "title": "さじき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {桟敷} • - {reviewing stand}",
+      "detail": "- {box} , hộp, thùng, tráp, bao, chỗ ngồi (của người đánh xe ngựa), lô (rạp hát); phòng nhỏ (khách sạn); ô (chuồng ngựa), chòi, điếm (canh), ghế (ở toà án, cho quan toà, nhân chứng"
+    },
+    {
+      "title": "さはいにん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {差配人} • - {real estate agent}",
+      "detail": "- {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch"
+    },
+    {
+      "title": "じしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {寺社} • - {temples and shrines}",
+      "detail": "- {侍者}"
+    },
+    {
+      "title": "しだしや",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仕出し屋} • - {caterer} , người cung cấp lương thực, thực phẩm, chủ khách sạn, quản lý khách sạn",
+      "detail": ""
+    },
+    {
+      "title": "じぬし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {地主} • - {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch",
+      "detail": ""
+    },
+    {
+      "title": "しゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {写} • - {photograph} , ảnh, bức ảnh, chụp ảnh (ai, cái gì), chụp ảnh",
+      "detail": "- {copy} , bản sao, bản chép lại, sự sao lại, sự chép lại, sự bắt chước, sự phỏng theo, sự mô phỏng, bản, cuộn (sách); số (báo), (ngành in) bản thảo, bản in, đề tài để viết (báo), "
+    },
+    {
+      "title": "じゅうしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {従者} • - {follower} , người theo, người theo dõi; người theo (đảng, phái...), người bắt chước, người theo gót, người tình của cô hầu gái, môn đệ, môn đồ, người hầu, (kỹ thuật) bộ",
+      "detail": "- {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu"
+    },
+    {
+      "title": "しゅくしゅ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {宿主} • - {(parasitic) host}",
+      "detail": "- {landlord} , chủ nhà (nhà cho thuê), chủ quán trọ, chủ khách sạn, địa ch"
+    },
+    {
+      "title": "しゅじん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {主人} • - {主}",
+      "detail": "- {master} , chủ, chủ nhân, (hàng hải) thuyền trưởng (thuyền buôn), thầy, thầy giáo, (the master) Chúa Giê,xu, cậu (tiếng xưng hô lễ phép với một người con trai), cậu Sac,lơ,Xmít, "
+    },
+    {
+      "title": "しゅじんやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {主人役} • - {host} , chủ nhà, chủ tiệc, chủ khách sạn, chủ quán trọ, (sinh vật học) cây chủ, vật chủ, quên không tính đến khó khăn; quên không tính đến sự phản đối, đặt kế hoạch mà",
+      "detail": "- {toastmaster}"
+    },
+    {
+      "title": "じょきゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {女給} • - {waitress} , chị hầu bàn",
+      "detail": "- {hostess} , bà chủ nhà, bà chủ tiệc, bà chủ khách sạn, bà chủ quán trọ, cô phục vụ trên máy bay ((cũng) air hostess)"
+    },
+    {
+      "title": "じょしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {女将} • - {mistress} , bà chủ nhà, bà chủ (người đàn bà có quyền kiểm soát hoặc định đoạt), người đàn bà am hiểu (một vấn đề), bà giáo, cô giáo, tình nhân, mèo, (thường),  (viết t",
+      "detail": "- {landlady} , bà chủ nhà (nhà cho thuê), bà chủ nhà trọ, bà chủ khách sạn, mụ địa ch"
+    },
+    {
+      "title": "しょせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {初生} • - {firstborn}",
+      "detail": "- {first-produced}"
+    },
+    {
+      "title": "せいし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {制止} • - {control} , quyền hành, quyền lực, quyền chỉ huy, sự điều khiển, sự lái, sự cầm lái, sự kiềm chế, sự nén lại, sự kiểm tra, sự kiểm soát, sự thử lại; tiêu chuẩn so sánh (",
+      "detail": "- {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết, sự mất hơi, "
+    },
+    {
+      "title": "せき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {咳} • - {cough} , chứng ho; sự ho; tiếng ho, (xem) churchyard, đằng hắng, ho, ho ầm lên để át lời (ai), vừa nói, vừa ho; ho mà khạc ra, (từ lóng) phun ra, nhả ra",
+      "detail": "- {席}"
+    },
+    {
+      "title": "せきとめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {堰き止める} • - {塞き止める}",
+      "detail": "- {dam up}"
+    },
+    {
+      "title": "せっきゃくふ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {接客婦} • - {hostess} , bà chủ nhà, bà chủ tiệc, bà chủ khách sạn, bà chủ quán trọ, cô phục vụ trên máy bay ((cũng) air hostess)",
+      "detail": "- {waitress} , chị hầu bàn"
+    },
+    {
+      "title": "そがい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {阻害} • - {obstruction} , sự làm tắc nghẽn, sự tắc nghẽn, sự bế tắc, sự cản trở, sự gây trở ngại, trở lực, điều trở ngại, sự phá rối (ở nghị trường bằng cách nói cho hết giờ), (y ",
+      "detail": "- {inhibition} , sự ngăn chặn, sự hạn chế, sự kiềm chế, (hoá học) (tâm lý học); (sinh vật học) sự ức chế"
+    },
+    {
+      "title": "そし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {祖師} • - {founder of sect}",
+      "detail": "- {措止}"
+    },
+    {
+      "title": "そばづかえ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {側仕え} • - {personal attendant}",
+      "detail": "- {valet} , đầy tớ, người hầu phòng (phục vụ một người đàn ông), người hấp tẩy quần áo (ở khách sạn), hầu, hầu hạ"
+    },
+    {
+      "title": "たいざいきゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {滞在客} • - {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh",
+      "detail": "- {visitor} , khách, người đến thăm, người thanh tra, người kiểm tra (trường học...)"
+    },
+    {
+      "title": "だんわしつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {談話室} • - {lounge} , sự đi thơ thẩn, sự lang thang không mục đích, ghế dài, đi văng, ghế tựa, buồng đợi, phòng khách, phòng ngồi chơi (ở khách sạn), đi thơ thẩn, đi dạo, lang tha",
+      "detail": ""
+    },
+    {
+      "title": "つまみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {摘まみ} • - {pinch (of salt, etc)}",
+      "detail": "- {knob} , quả đám (ở cửa, tủ...), bướu u, chỗ phồng, hòn, cục, viên (than, đường...), (từ Mỹ,nghĩa Mỹ) gò, đồi nhỏ, (kỹ thuật) đầu (biên); nút bấm, núm, (từ lóng) cái đầu,(mỉa mai"
+    },
+    {
+      "title": "つら",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {面} • - {face} , mặt, vẻ mặt, thể diện, sĩ diện, bộ mặt, bề ngoài, mã ngoài, bề mặt, mặt trước, mặt phía trước, đối diện, ra mặt chống đối, công khai chống đối, đi ngược gió, mặt",
+      "detail": "- {mug} , ca; chén vại; ca (đầy), chén (đầy), (từ lóng) mồm, miệng; mặt, (từ Mỹ,nghĩa Mỹ) ảnh căn cước, (thông tục) thằng ngốc, thằng khờ; anh chàng cả tin, học sinh chăm học, học "
+    },
+    {
+      "title": "ていしゅ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {艇首} • - {bow (of boat)}",
+      "detail": "- {亭主}"
+    },
+    {
+      "title": "てらしあわせる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {照らし合わせる} • - {check} , (từ Mỹ,nghĩa Mỹ) (như) cheque, sự cản trở, sự ngăn cản; sự kìm hãm; sự hạn chế; sự chặn lại; người chống cự, người ngăn cản, vật cản, (săn bắn) sự mất vết",
+      "detail": "- {compare} , (+ with) so, đối chiếu, (+ to) so sánh, (ngôn ngữ học) tạo cấp so sánh (của tính từ, phó từ), có thể so sánh được, trao đổi nhận xét, trao đổi ý kiến, (từ cổ,nghĩa cổ"
+    },
+    {
+      "title": "とりとめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {取り留める} • - {stop} , sự ngừng lại, sư dừng, sự đỗ lại, sự ở lại, sự lưu lại, chỗ đỗ (xe khách...), dấu chấm câu, (âm nhạc) sự ngừng để đổi giọng; sự bấm (kèn...); phím (đàn), điệ",
+      "detail": "- {put stop to}"
+    },
+    {
+      "title": "ないぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {内議} • - {secret conference}",
+      "detail": "- {private consultation}"
+    },
+    {
+      "title": "のみや",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {呑み屋} • - {bookmaker} , người đánh cá ngựa thuê chuyên nghiệp (chuyên nhận tiền của người khác để đánh thuê)",
+      "detail": "- {飲み屋}"
+    },
+    {
+      "title": "はこ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {匣} • - {箱}",
+      "detail": "- {box} , hộp, thùng, tráp, bao, chỗ ngồi (của người đánh xe ngựa), lô (rạp hát); phòng nhỏ (khách sạn); ô (chuồng ngựa), chòi, điếm (canh), ghế (ở toà án, cho quan toà, nhân chứng"
+    },
+    {
+      "title": "はばむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {阻む} • - {keep someone from doing}",
+      "detail": "- {stop} , sự ngừng lại, sư dừng, sự đỗ lại, sự ở lại, sự lưu lại, chỗ đỗ (xe khách...), dấu chấm câu, (âm nhạc) sự ngừng để đổi giọng; sự bấm (kèn...); phím (đàn), điệu nói, que c"
+    },
+    {
+      "title": "ひきとめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {引き止める} • - {引止める}",
+      "detail": "- {引き留める}"
+    },
+    {
+      "title": "ひろま",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {広間} • - {hall} , phòng lớn, đại sảnh (trong các lâu đài), lâu đài (của địa chủ), phòng họp lớn, hội trường (để hội họp, hoà nhạc...), toà (thị chính, toà án...), trụ sở lớn (các",
+      "detail": "- {saloon} , phòng khách lớn, hội trường (ở khách sạn...), phòng công công, ca,bin lớn, phòng hạng nhất (tàu thuỷ); phòng hành khách (trong máy bay lớn), toa phòng khách (xe lửa) ("
+    },
+    {
+      "title": "ふせつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {浮説} • - {groundless rumor}",
+      "detail": "- {附設}"
+    },
+    {
+      "title": "ぺいじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {頁} • - {page} , trang (sách...); (nghĩa bóng) trang sử, đánh số trang, tiểu đồng, em nhỏ phục vụ (ở khách sạn, rạp hát...), (từ Mỹ,nghĩa Mỹ) sai em nhỏ phục vụ gọi (ai), (từ Mỹ,",
+      "detail": ""
+    },
+    {
+      "title": "ほうきゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {訪客} • - {visitor} , khách, người đến thăm, người thanh tra, người kiểm tra (trường học...)",
+      "detail": "- {guest} , khách, khách trọ (ở khách sạn), vật ký sinh; trùng ký sinh; cây ký sinh"
+    },
+    {
+      "title": "あげつらう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {論う} • - {discuss} , thảo luận, bàn cãi, tranh luận (một vấn đề gì); nói đến (ai), ăn uống ngon lành thích thú (món ăn, rượu)",
+      "detail": "- {find fault with}"
+    },
+    {
+      "title": "あじわう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {味わう} • - {taste} , vị, vị giác, sự nếm; sự nếm mùi, sự thưởng thức, sự trải qua, sự hưởng, một chút (đồ ăn), sở thích, thị hiếu, khiếu thẩm mỹ, nếm, nếm mùi, thưởng thức, hưởng,",
+      "detail": "- {savor} , (từ Mỹ,nghĩa Mỹ) (như) savour"
+    },
+    {
+      "title": "あとさき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {後先} • - {front and rear}",
+      "detail": "- {before and after}"
+    },
+    {
+      "title": "あゆむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {歩む} • - {walk} , sự đi bộ; sự bước, sự dạo chơi, cách đi, cách bước, dáng đi, quãng đường (đi bộ), đường, đường đi dạo chơi, đường đi, vòng đi thường lệ, (thể dục,thể thao) cuộc",
+      "detail": "- {go on foot}"
+    },
+    {
+      "title": "あるく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {歩く} • - {walk} , sự đi bộ; sự bước, sự dạo chơi, cách đi, cách bước, dáng đi, quãng đường (đi bộ), đường, đường đi dạo chơi, đường đi, vòng đi thường lệ, (thể dục,thể thao) cuộc",
+      "detail": ""
+    },
+    {
+      "title": "いいつける",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {言い付ける} • - {言いつける}",
+      "detail": "- {tell} , nói, nói với, nói lên, nói ra, nói cho biết, bảo, chỉ cho, cho biết, biểu thị, biểu lộ, tỏ, kể, thuật lại, xác định, phân biệt, khẳng định, cả quyết, biết, tiết lộ, phát"
+    },
+    {
+      "title": "いいわたし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {言い渡し} • - {sentence} , (ngôn ngữ học) câu, sự tuyên án; án; (từ hiếm,nghĩa hiếm) lời phán quyết, ý kiến (tán thành, chống đối), (từ cổ,nghĩa cổ) châm ngôn, kết án, tuyên án",
+      "detail": "- {judgment} , sự xét xử, quyết định của toà; phán quyết, án, sự trừng phạt, sự trừng trị; điều bất hạnh (coi như sự trừng phạt của trời), sự phê bình, sự chỉ trích, ý kiến, cách n"
+    },
+    {
+      "title": "いいわたす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {言い渡す} • - {announce} , báo, loan báo, thông tri, công bố, tuyên bố, đọc bản giới thiêu tin tức, đọc chương trình (ở đài phát thanh), (từ Mỹ,nghĩa Mỹ) tuyên bố ra ứng cử",
+      "detail": "- {tell} , nói, nói với, nói lên, nói ra, nói cho biết, bảo, chỉ cho, cho biết, biểu thị, biểu lộ, tỏ, kể, thuật lại, xác định, phân biệt, khẳng định, cả quyết, biết, tiết lộ, phát"
+    },
+    {
+      "title": "いためる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {炒める} • - {stir-fry} , món xào (món ăn phương đông)",
+      "detail": "- {痛める}"
+    },
+    {
+      "title": "いっちょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一丁} • - {one block (city)}",
+      "detail": "- {piece} , mảnh, mẩu, miếng, viên, cục, khúc..., bộ phận, mảnh rời, (thương nghiệp) đơn vị, cái, chiếc, tấm cuộn (vải); thùng (rượu...), bức (tranh); bài (thơ); bản (nhạc); vở (kị"
+    },
+    {
+      "title": "いっぴん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逸品} • - {article of rare beauty}",
+      "detail": "- {gem} , viên ngọc, đá chạm, ngọc chạm, (nghĩa bóng) vật quý nhất, (từ Mỹ,nghĩa Mỹ) bánh bơ nhạt, dát ngọc"
+    },
+    {
+      "title": "うけつけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受け付け} • - {受付}",
+      "detail": "- {receipt} , công thức (làm bánh, nấu món ăn...), đơn thuốc, sự nhận được (thơ...), ((thường) số nhiều) (thương nghiệp); (tài chính) sự thu; số thu, giấy biên nhận, biên lai (nhận"
+    },
+    {
+      "title": "うけとり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受取} • - {受け取り}",
+      "detail": "- {受け取}"
+    },
+    {
+      "title": "うつす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {映す} • - {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thả",
+      "detail": "- {reflect} , phản chiếu, phản xạ, dội lại, phản ánh, mang lại (hành động, kết quả...), (từ hiếm,nghĩa hiếm) gập lại, suy nghĩ, ngẫm nghĩ, làm hại lây, làm xấu lây, làm mang tiếng,"
+    },
+    {
+      "title": "うまがる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旨がる} • - {relish} , đồ gia vị (nước xốt, nước chấm...), mùi vị, hương vị (của thức ăn), vẻ lôi cuốn, vẻ hấp dẫn; điều gây hứng thú, ý vị, sự hứng thú, sự thú vị, sự thích thú, (",
+      "detail": "- {show liking for}"
+    },
+    {
+      "title": "えんどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {沿道} • - {route} , tuyến đường, đường đi, ((cũng) raut) (quân sự) lệnh hành quân, gửi (hàng hoá) theo một tuyến đường nhất định",
+      "detail": "- {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải quyết; đư"
+    },
+    {
+      "title": "おこえがかり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {御声掛かり} • - {お声掛かり}",
+      "detail": "- {recommendation} , sự giới thiệu, sự tiến cử, làm cho người ta mến, đức tính làm cho có cảm tưởng tốt, sự khuyên nhủ, sự dặn bảo, sự gửi gắm, sự phó thác"
+    },
+    {
+      "title": "おとおし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {御通し} • - {お通し}",
+      "detail": "- {appetizer} , rượu khai vị, (từ Mỹ,nghĩa Mỹ) món ăn khai vị, cái kích thích cho sự thèm ăn, cái làm cho ăn ngon miệng"
+    },
+    {
+      "title": "お声掛かり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おこえがかり} • - {recommendation} , sự giới thiệu, sự tiến cử, làm cho người ta mến, đức tính làm cho có cảm tưởng tốt, sự khuyên nhủ, sự dặn bảo, sự gửi gắm, sự phó thác",
+      "detail": "- {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tục rồi, sự"
+    },
+    {
+      "title": "お通し",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おとおし} • - {appetizer} , rượu khai vị, (từ Mỹ,nghĩa Mỹ) món ăn khai vị, cái kích thích cho sự thèm ăn, cái làm cho ăn ngon miệng",
+      "detail": ""
+    },
+    {
+      "title": "かいしょく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {海蝕} • - {marine erosion}",
+      "detail": "- {海食}"
+    },
+    {
+      "title": "かいだん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {会談} • - {conversation} , sự nói chuyện; cuộc nói chuyện, cuộc chuyện trò, cuộc đàm luận, (pháp lý) sự giao cấu; sự giao hợp",
+      "detail": "- {conference} , sự bàn bạc, sự hội ý, hội nghị"
+    },
+    {
+      "title": "かてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {過程} • - {process} , quá trình, sự tiến triển, sự tiến hành, phương pháp, cách thức (sản xuất, chế biến), (pháp lý) việc tố tụng; trát đòi, lệnh gọi của toà án, (sinh vật học) u ",
+      "detail": "- {仮定}"
+    },
+    {
+      "title": "かめい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {家名} • - {科名}",
+      "detail": "- {family name} , họ"
+    },
+    {
+      "title": "かもく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {火木} • - {Tuesdays and Thursdays}",
+      "detail": "- {寡黙}"
+    },
+    {
+      "title": "かんせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {完成} • - {complete} , đầy đủ, trọn vẹn, hoàn toàn, hoàn thành, xong, (từ cổ,nghĩa cổ) hoàn toàn, toàn diện (người), hoàn thành, làm xong, làm đầy đủ, bổ sung, làm cho trọn vẹn; l",
+      "detail": "- {completion} , sự hoàn thành, sự làm xong, sự làm cho hoàn toàn, sự làm cho đầy đủ"
+    },
+    {
+      "title": "がんみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {玩味} • - {relish} , đồ gia vị (nước xốt, nước chấm...), mùi vị, hương vị (của thức ăn), vẻ lôi cuốn, vẻ hấp dẫn; điều gây hứng thú, ý vị, sự hứng thú, sự thú vị, sự thích thú, (t",
+      "detail": "- {appreciation} , sự đánh giá, sự đánh giá đúng, sự đánh giá cao, sự hiểu rõ giá trị, (từ Mỹ,nghĩa Mỹ) sự thấy rõ, sự nhân thức, sâu sắc, sự biết thưởng thức, sự biết đánh giá, sự"
+    },
+    {
+      "title": "きょうぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {狭義} • - {narrow-sense}",
+      "detail": "- {協議}"
+    },
+    {
+      "title": "きりつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {紀律} • - {rules}",
+      "detail": "- {regulations}"
+    },
+    {
+      "title": "ぎろん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {議論} • - {argument} , lý lẽ, sự tranh cãi, sự tranh luận, tóm tắt (một vấn đề trình bày trong một cuốn sách), (toán học) Argumen",
+      "detail": "- {discussion} , sự thảo luận, sự bàn cãi, sự tranh luận; cuộc thảo luận, cuộc bàn cãi, cuộc tranh luận, sự ăn uống ngon lành thích thú (món ăn, rượu)"
+    },
+    {
+      "title": "くいもの",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {食い物} • - {food} , đồ ăn, thức ăn, món ăn, (định ngữ) dinh dưỡng, làm cho suy nghĩ, chết đuối, làm mồi cho cá, chết, đi ngủ với giun, (xem) powder",
+      "detail": "- {prey} , mồi, (nghĩa bóng) mồi, nạn nhân (của ai, của bệnh hoạn, của sự sợ hãi...), (+ upon) rình mồi, tìm mồi, bắt mồi (mãnh thú), cướp bóc (ai), làm hao mòn (bệnh tật); giày vò"
+    },
+    {
+      "title": "くんしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勲章} • - {decoration} , sự trang hoàng, đồ trang hoàng, đồ trang trí, huân chương; huy chương",
+      "detail": "- {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tục rồi, sự"
+    },
+    {
+      "title": "けいろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {毛色} • - {hair color}",
+      "detail": "- {disposition} , sự sắp xếp, sự sắp đặt, cách sắp xếp, cách bố trí, ((thường) số nhiều) (quân sự) kế hoạch; sự chuẩn bị, cách bố trí lực lượng (tấn công hoặc phòng ngự), sự dùng, "
+    },
+    {
+      "title": "けずる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {削る} • - {shave (wood or leather)}",
+      "detail": "- {sharpen} , mài, vót cho nhọn, mài sắc, làm tăng thêm, làm trầm trọng thêm, làm sâu sắc thêm, (âm nhạc) đánh dấu thăng"
+    },
+    {
+      "title": "げち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下知} • - {command} , lệnh, mệnh lệnh, quyền chỉ huy, quyền điều khiển, sự làm chủ, sự kiềm chế, sự nén, sự tinh thông, sự thành thạo, đội quân (dưới quyền chỉ huy của một sĩ quan",
+      "detail": "- {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tục rồi, sự"
+    },
+    {
+      "title": "げぢ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下知} • - {command} , lệnh, mệnh lệnh, quyền chỉ huy, quyền điều khiển, sự làm chủ, sự kiềm chế, sự nén, sự tinh thông, sự thành thạo, đội quân (dưới quyền chỉ huy của một sĩ quan",
+      "detail": "- {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tục rồi, sự"
+    },
+    {
+      "title": "げんろん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {原論} • - {theory} , thuyết, học thuyết, thuyết riêng, lý thuyết, lý luận, nguyên lý",
+      "detail": "- {principles}"
+    },
+    {
+      "title": "こうざ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {口座} • - {account (e.g. bank)}",
+      "detail": "- {尻座}"
+    },
+    {
+      "title": "こうち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巧知} • - {skill} , sự khéo léo, sự khéo tay, sự tinh xảo; kỹ năng, kỹ xảo, (từ cổ,nghĩa cổ) đáng kể, thành vấn đề",
+      "detail": "- {cleverness} , sự lanh lợi, sự thông minh, sự tài giỏi, sự thần tình, sự tài tình"
+    },
+    {
+      "title": "ごうれい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {号令} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tụ",
+      "detail": "- {command} , lệnh, mệnh lệnh, quyền chỉ huy, quyền điều khiển, sự làm chủ, sự kiềm chế, sự nén, sự tinh thông, sự thành thạo, đội quân (dưới quyền chỉ huy của một sĩ quan), bộ tư "
+    },
+    {
+      "title": "こうろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {航路} • - {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải ",
+      "detail": "- {(sea) route}"
+    },
+    {
+      "title": "こくもつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {穀物} • - {grain} , thóc lúa, hạt, hột, một chút, mảy may, thớ (gỗ), tính chất, bản chất; tính tình, khuynh hướng, Gren (đơn vị trọng lượng bằng 0, 0648 gam), phẩm yên chi (để nhu",
+      "detail": "- {cereal} , (thuộc) ngũ cốc, ((thường) số nhiều) ngũ cốc, món ăn (bằng) ngũ cốc"
+    },
+    {
+      "title": "ごちゅうもん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ご注文} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ t",
+      "detail": "- {request} , lời thỉnh cầu, lời yêu cầu, lời đề nghị, (thương nghiệp) nhu cầu, sự hỏi mua, thỉnh cầu, yêu cầu, đề nghị"
+    },
+    {
+      "title": "こった",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {凝った} • - {elaborate} , phức tạp, tỉ mỉ, kỹ lưỡng, công phu; trau chuốt, tinh vi, thảo tỉ mỉ, thảo kỹ lưỡng, sửa soạn công phu; làm công phu, trau chuốt (văn); dựng lên, (sinh vậ",
+      "detail": "- {exquisite} , thanh, thanh tú, thấm thía (sự đua); tuyệt (sự thích thú, món ăn...), sắc, tế nhị, nhạy, tinh, thính, công tử bột, người quá cảnh vẻ, người khảnh ăn, khảnh mặc"
+    },
+    {
+      "title": "ごった",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {confusion} , sự lộn xôn, sự hỗn độn, sự rối loạn, sự hỗn loạn, sự mơ hồ, sự mập mờ, sự rối rắm (ý nghĩa), sự lẫn lộn, sự nhầm lẫn, sự bối rối, sự ngượng ngập, sự xấu hổ, nhuộng ",
+      "detail": "- {mix} , trộn, trộn lẫn, pha lẫn, hoà lẫn, pha, hợp vào, lẫn vào, hoà lẫn vào, ((thường) + with) dính dáng, giao thiệp, hợp tác, (từ lóng) thụi nhau tới tấp (quyền Anh), bị lai gi"
+    },
+    {
+      "title": "ご注文",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ごちゅうもん} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng th",
+      "detail": "- {request} , lời thỉnh cầu, lời yêu cầu, lời đề nghị, (thương nghiệp) nhu cầu, sự hỏi mua, thỉnh cầu, yêu cầu, đề nghị"
+    },
+    {
+      "title": "さしおさえる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {差し押える} • - {差し押さえる}",
+      "detail": "- {seize} , chiếm đoạt, cướp lấy, nắm lấy, tóm bắt (ai), nắm vững, hiểu thấu, cho chiếm hữu ((cũng) seise), (pháp lý) tịch thu, tịch biên, (hàng hải) buộc dây, (kỹ thuật) bị kẹt, k"
+    },
+    {
+      "title": "ざだん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {座談} • - {conversation} , sự nói chuyện; cuộc nói chuyện, cuộc chuyện trò, cuộc đàm luận, (pháp lý) sự giao cấu; sự giao hợp",
+      "detail": "- {discussion} , sự thảo luận, sự bàn cãi, sự tranh luận; cuộc thảo luận, cuộc bàn cãi, cuộc tranh luận, sự ăn uống ngon lành thích thú (món ăn, rượu)"
+    },
+    {
+      "title": "さんぽ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {散歩} • - {walk} , sự đi bộ; sự bước, sự dạo chơi, cách đi, cách bước, dáng đi, quãng đường (đi bộ), đường, đường đi dạo chơi, đường đi, vòng đi thường lệ, (thể dục,thể thao) cuộc",
+      "detail": "- {stroll} , sự đi dạo, sự đi tản bộ, đi dạo, đi tản bộ, đi biểu diễn ở các nơi, đi hát rong (gánh hát), đi dạo, đi biểu diễn ở, đi hát trong khắp"
+    },
+    {
+      "title": "さんぽみち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {散歩道} • - {promenade} , cuộc đi dạo; cuộc đi chơi, nơi dạo chơi, đi dạo chơi, đi dạo quanh (nơi nào); dẫn (người) đi dạo quanh",
+      "detail": "- {walk} , sự đi bộ; sự bước, sự dạo chơi, cách đi, cách bước, dáng đi, quãng đường (đi bộ), đường, đường đi dạo chơi, đường đi, vòng đi thường lệ, (thể dục,thể thao) cuộc đi bộ th"
+    },
+    {
+      "title": "しかた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仕方} • - {仕形}",
+      "detail": "- {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm vi, thẩm "
+    },
+    {
+      "title": "しきゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {四球} • - {four balls}",
+      "detail": "- {base on balls (baseball)}"
+    },
+    {
+      "title": "じじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {自助} • - {self-help} , sự tự lực",
+      "detail": "- {自叙}"
+    },
+    {
+      "title": "しだい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {誌代} • - {magazine's price}",
+      "detail": "- {私大}"
+    },
+    {
+      "title": "じゅりょうしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受領証} • - {receipt} , công thức (làm bánh, nấu món ăn...), đơn thuốc, sự nhận được (thơ...), ((thường) số nhiều) (thương nghiệp); (tài chính) sự thu; số thu, giấy biên nhận, biên",
+      "detail": ""
+    },
+    {
+      "title": "じゅん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {俊} • - {excellence} , sự trội hơn, sự xuất sắc, sự ưu tú; tính ưu tú, điểm trội, sở trường",
+      "detail": "- {genius} , (không có snh) thiên tài, thiên tư, người thiên tài, người anh tài, bậc kỳ tài, (thường) dùng số ít thần bản mệnh (tôn giáo La,mã), tinh thần, đặc tính (chủng tộc, ngô"
+    },
+    {
+      "title": "じゅんい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {順位} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tụ",
+      "detail": "- {rank} , hàng, dãy, hàng ngũ, đội ngũ, hạng, loại, địa vị xã hội; địa vị cao sang; tầng lớp, cấp, bậc, sắp xếp (bộ đội) thành hàng ngũ, xếp (ai) vào loại, xếp (ai) vào hàng, (từ "
+    },
+    {
+      "title": "じゅんぐり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {順繰り} • - {in turn}",
+      "detail": "- {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tục rồi, sự"
+    },
+    {
+      "title": "じゅんじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {順序} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tụ",
+      "detail": "- {sequence} , sự nối tiếp, sự liên tiếp, sự liên tục, cảnh (trong phim), (âm nhạc) phỏng chuỗi; khúc xêcăng, (ngôn ngữ học) sự phối hợp, (tôn giáo) bài ca xêcăng, (đánh bài) chuỗi"
+    },
+    {
+      "title": "じゅんび",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {洵美} • - {exquisite} , thanh, thanh tú, thấm thía (sự đua); tuyệt (sự thích thú, món ăn...), sắc, tế nhị, nhạy, tinh, thính, công tử bột, người quá cảnh vẻ, người khảnh ăn, khảnh",
+      "detail": "- {truly beautiful}"
+    },
+    {
+      "title": "しょうみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {賞味} • - {relish} , đồ gia vị (nước xốt, nước chấm...), mùi vị, hương vị (của thức ăn), vẻ lôi cuốn, vẻ hấp dẫn; điều gây hứng thú, ý vị, sự hứng thú, sự thú vị, sự thích thú, (t",
+      "detail": "- {gusto} , sự thưởng thức, sự hưởng, sự khoái trá, sự thích thú"
+    },
+    {
+      "title": "しょうよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {倡佯} • - {wandering} , sự đi lang thang, (nghĩa bóng) sự lạc hướng, sự chệch hướng, sự nghĩ lan man; sự lơ đễnh, (số nhiều) cuộc du lịch dài ngày, (số nhiều) lời nói mê, lang tha",
+      "detail": "- {小用}"
+    },
+    {
+      "title": "しょうりょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {渉猟} • - {ranging over or scouting out territory}",
+      "detail": "- {searching far and wide (for)}"
+    },
+    {
+      "title": "しょく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {職} • - {employment} , sự dùng, sự thuê làm (công...), sự làm công, việc làm",
+      "detail": "- {食}"
+    },
+    {
+      "title": "しょくもつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {食物} • - {food} , đồ ăn, thức ăn, món ăn, (định ngữ) dinh dưỡng, làm cho suy nghĩ, chết đuối, làm mồi cho cá, chết, đi ngủ với giun, (xem) powder",
+      "detail": "- {foodstuff} , thực phẩm"
+    },
+    {
+      "title": "しょくりょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {食糧} • - {provisions}",
+      "detail": "- {rations}"
+    },
+    {
+      "title": "じょじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {序次} • - {order} , thứ, bậc, ngôi, hàng, cấp, loại, giai cấp, (toán học) bậc, thứ tự, trật tự, nội quy, thủ tục (ở nghị viện, ở hội trường...), sai nội qui rồi, không đúng thủ tụ",
+      "detail": "- {sequence} , sự nối tiếp, sự liên tiếp, sự liên tục, cảnh (trong phim), (âm nhạc) phỏng chuỗi; khúc xêcăng, (ngôn ngữ học) sự phối hợp, (tôn giáo) bài ca xêcăng, (đánh bài) chuỗi"
+    },
+    {
+      "title": "しんろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {進路} • - {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải ",
+      "detail": "- {route} , tuyến đường, đường đi, ((cũng) raut) (quân sự) lệnh hành quân, gửi (hàng hoá) theo một tuyến đường nhất định"
+    },
+    {
+      "title": "せいこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {西郊} • - {western suburb}",
+      "detail": "- {成功}"
+    },
+    {
+      "title": "せいほう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {正方} • - {square} , vuông, to ngang, đẫy, ních bụng, có thứ tự, ngăn nắp, kiên quyết, dứt khoát, không úp mở, thẳng thắn, thật thà, sòng phẳng, ngang hàng, bằng hàng, (toán học) ",
+      "detail": "- {西方}"
+    },
+    {
+      "title": "せいみょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {精妙} • - {exquisite} , thanh, thanh tú, thấm thía (sự đua); tuyệt (sự thích thú, món ăn...), sắc, tế nhị, nhạy, tinh, thính, công tử bột, người quá cảnh vẻ, người khảnh ăn, khảnh",
+      "detail": ""
+    },
+    {
+      "title": "せいりょうざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {清涼剤} • - {refrigerant} , làm lạnh, chất làm lạnh",
+      "detail": "- {tonic} , (thuộc) âm; (âm nhạc) (thuộc) âm chủ, bổ, làm tăng sức khoẻ; làm cho cường, (âm nhạc) âm chủ, thuốc bổ"
+    },
+    {
+      "title": "せんぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {詮議} • - {discussion} , sự thảo luận, sự bàn cãi, sự tranh luận; cuộc thảo luận, cuộc bàn cãi, cuộc tranh luận, sự ăn uống ngon lành thích thú (món ăn, rượu)",
+      "detail": "- {examination} , sự khám xét kỹ, sự xem xét kỹ, sự thẩm tra, sự khảo sát, sự nghiên cứu, sự thi cử; kỳ thi, (pháp lý) sự thẩm tra"
+    },
+    {
+      "title": "そうだん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {相談} • - {consultation} , sự hỏi ý kiến, sự tra cứu, sự tham khảo, sự bàn bạc, sự thảo luận, sự trao đổi ý kiến, sự hội đàm, sự hội ý, (pháp lý) sự hội ý giữa các luật sư, (y học",
+      "detail": "- {discussion} , sự thảo luận, sự bàn cãi, sự tranh luận; cuộc thảo luận, cuộc bàn cãi, cuộc tranh luận, sự ăn uống ngon lành thích thú (món ăn, rượu)"
+    },
+    {
+      "title": "そうろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {走路} • - {race track}",
+      "detail": "- {course} , tiến trình, dòng; quá trình diễn biến, sân chạy đua, vòng chạy đua; trường đua ngựa ((cũng) race course), hướng, chiều hướng; đường đi, cách cư sử, cách giải quyết; đư"
+    },
+    {
+      "title": "そえる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {添える} • - {副える}",
+      "detail": "- {add to}"
+    },
+    {
+      "title": "たいせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {黛青} • - {blackish blue}",
+      "detail": "- {対生}"
+    },
+    {
+      "title": "だいなし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {台無し} • - {mess} , tình trạng hỗn độn, tình trạng lộn xộn, tình trạng bừa bộn; tình trạng bẩn thỉu, nhóm người ăn chung (trong quân đội); bữa ăn (của các sĩ quan ăn tập thể trong",
+      "detail": "- {spoiled}"
+    },
+    {
+      "title": "たべもの",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {食べ物} • - {food} , đồ ăn, thức ăn, món ăn, (định ngữ) dinh dưỡng, làm cho suy nghĩ, chết đuối, làm mồi cho cá, chết, đi ngủ với giun, (xem) powder",
+      "detail": ""
+    },
+    {
+      "title": "だんろん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {談論} • - {discussion} , sự thảo luận, sự bàn cãi, sự tranh luận; cuộc thảo luận, cuộc bàn cãi, cuộc tranh luận, sự ăn uống ngon lành thích thú (món ăn, rượu)",
+      "detail": ""
+    },
+    {
+      "title": "あしまかせ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {足任せ} • - {walking wherever one's legs lead one}",
+      "detail": "- {wandering} , sự đi lang thang, (nghĩa bóng) sự lạc hướng, sự chệch hướng, sự nghĩ lan man; sự lơ đễnh, (số nhiều) cuộc du lịch dài ngày, (số nhiều) lời nói mê, lang thang, quanh"
+    },
+    {
+      "title": "あたり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {当たり} • - {当り}",
+      "detail": "- {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắn trúng, "
+    },
+    {
+      "title": "あんぎゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {行脚} • - {pilgrimage} , cuộc hành hương, (nghĩa bóng) kiếp sống (tựa như một cuộc du hành), đi hành hương",
+      "detail": "- {walking tour}"
+    },
+    {
+      "title": "いきあたる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {行き当たる} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng,",
+      "detail": "- {run into} , chạy vào trong, mắc vào, rơi vào, va phải, đụng phải, hoà hợp với nhau; đổi thành, biến thành, ngẫu nhiên gặp, đạt tới"
+    },
+    {
+      "title": "いちげき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一撃} • - {blow} , cú đánh đòn, tai hoạ, điều gây xúc động mạnh, cú choáng người, chống lại, giúp đỡ, ủng hộ; đấu tranh cho (tự do...), sự nở hoa, ngọn gió, hơi thổi; sự thổi (kèn",
+      "detail": "- {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắn trúng, "
+    },
+    {
+      "title": "うちあげ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち上げ} • - {launch} , xuồng lớn (lớn nhất trên một tàu chiến), xuồng du lịch, sự hạ thuỷ (tàu), hạ thuỷ (tàu), ném, phóng, quăng, liệng (tên lửa; lời đe doạ...); mở (cuộc tấn côn",
+      "detail": ""
+    },
+    {
+      "title": "うちあげる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち上げる} • - {launch} , xuồng lớn (lớn nhất trên một tàu chiến), xuồng du lịch, sự hạ thuỷ (tàu), hạ thuỷ (tàu), ném, phóng, quăng, liệng (tên lửa; lời đe doạ...); mở (cuộc tấn cô",
+      "detail": "- {shoot up}"
+    },
+    {
+      "title": "うちやぶる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち破る} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, ",
+      "detail": "- {撃ち破る}"
+    },
+    {
+      "title": "うつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打つ} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắ",
+      "detail": "- {strike} , đánh, đập, đánh, điểm, đúc, giật (cá, khi câu), dò đúng, đào đúng (mạch dầu, mạch mỏ...), đánh, tấn công, đập vào, làm cho phải chú ý, gây ấn tượng, thình lình làm cho"
+    },
+    {
+      "title": "うんちん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {運賃} • - {freight rates}",
+      "detail": "- {shipping expenses}"
+    },
+    {
+      "title": "えんえん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {炎炎} • - {blazing} , nóng rực; cháy sáng, rực sáng, sáng chói, rõ ràng, rành rành, hiển nhiên, (săn bắn) ngửi thấy rõ (hơi con thú)",
+      "detail": "- {奄奄}"
+    },
+    {
+      "title": "おうだ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {殴打} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắ",
+      "detail": "- {strike} , đánh, đập, đánh, điểm, đúc, giật (cá, khi câu), dò đúng, đào đúng (mạch dầu, mạch mỏ...), đánh, tấn công, đập vào, làm cho phải chú ý, gây ấn tượng, thình lình làm cho"
+    },
+    {
+      "title": "おろす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {卸す} • - {sell wholesale}",
+      "detail": "- {grated (vegetables)}"
+    },
+    {
+      "title": "かいてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {海底} • - {bottom of the ocean}",
+      "detail": "- {改定}"
+    },
+    {
+      "title": "かんこうきゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {観光客} • - {tourist} , nhà du lịch, khách du lịch",
+      "detail": ""
+    },
+    {
+      "title": "きじょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {機上} • - {aboard airplane}",
+      "detail": "- {机上}"
+    },
+    {
+      "title": "きゅうこうだい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {九工大} • - {Kyushu Institute of Technology}",
+      "detail": "- {KIT} , (viết tắt) của kitten, mèo con, thùng gỗ; chậu gỗ, (từ hiếm,nghĩa hiếm) đàn viôlông nhỏ, đồ đạc quần áo (của bộ đội...); hành lý (đi du lịch); đồ lề (đi săn bắn, đi câu.."
+    },
+    {
+      "title": "きりょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {羈旅} • - {travel} , sự đi du lịch; cuộc du hành, sự chạy đi chạy lại; đường chạy (của máy,  pittông...), đi du lịch; du hành, (thương nghiệp) đi mời hàng, đi chào hàng, đi, chạy,",
+      "detail": "- {traveler} , người đi, người đi du lịch, người đi du hành, lữ khách, người hay đi, người đi chào hàng, người Digan, người lang thang, <kỹ> cầu lăn"
+    },
+    {
+      "title": "くんてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {訓迪} • - {teach} , dạy, dạy học; dạy bảo, dạy dỗ",
+      "detail": "- {guide} , người chỉ dẫn; người chỉ đường, người hướng dẫn (cho khách du lịch), bài học, điều chỉ dẫn, điều tốt, điều hay (cần noi theo), sách chỉ dẫn, sách chỉ nam, cọc hướng dẫn"
+    },
+    {
+      "title": "けいてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勁敵} • - {formidable foe}",
+      "detail": "- {警笛}"
+    },
+    {
+      "title": "けんいん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {検印} • - {seal of approval}",
+      "detail": "- {牽引}"
+    },
+    {
+      "title": "こうかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {公会} • - {public meeting}",
+      "detail": "- {黄海}"
+    },
+    {
+      "title": "こうじん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {紅塵} • - {cloud of dust}",
+      "detail": "- {mundane world}"
+    },
+    {
+      "title": "こうらくきゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {行楽客} • - {tourist} , nhà du lịch, khách du lịch",
+      "detail": "- {vacationer} , xem vacation"
+    },
+    {
+      "title": "こうりょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {考慮} • - {consideration} , sự cân nhắc, sự suy xét, sự nghiên cứu, sự suy nghĩ, sự để ý, sự quan tâm, sự lưu ý, sự tôn kính, sự kính trọng, sự đền bù, sự đền đáp; sự bồi thường; ",
+      "detail": "- {taking inaccount}"
+    },
+    {
+      "title": "さく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {作} • - {work} , sự làm việc; việc, công việc, công tác, việc làm; nghề nghiệp, đồ làm ra, sản phẩm, tác phẩm, công trình xây dựng, công việc xây dựng, dụng cụ, đồ dùng, vật liệu",
+      "detail": "- {harvest} , việc gặt (lúa...), việc thu hoạch (hoa quả...); mùa gặt, vụ thu hoạch, thu hoạch, vụ gặt, (nghĩa bóng) kết quả, thu hoạch (của một việc gì), gặt hái, thu hoạch ((nghĩ"
+    },
+    {
+      "title": "しゃばちん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {車馬賃} • - {carfare} , tiền vé",
+      "detail": "- {fare} , tiền xe, tiền đò, tiền phà; tiền vé (tàu, máy bay...), khách đi xe thuê, thức ăn, đồ ăn, chế độ ăn, đi đường, đi du lịch, xảy ra, ở vào tình trạng (nào đó); làm ăn, được"
+    },
+    {
+      "title": "しゅうゆう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {周遊} • - {excursion ticket}",
+      "detail": "- {tour} , cuộc đi, cuộc đi du lịch, cuộc đi chơi, cuộc đi dạo, cuộc kinh lý, đi, đi du lịch"
+    },
+    {
+      "title": "じゅんかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巡回} • - {going around}",
+      "detail": "- {patrol} , đội tuần tra; việc tuần tra, (quân sự) cuộc bay tác chiến thường xuyên, đi tuần tra"
+    },
+    {
+      "title": "じゅんはずれ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旬外れ} • - {off-season} , mùa vãn khách; ít người mua hoặc ít khách (kinh doanh, du lịch)",
+      "detail": ""
+    },
+    {
+      "title": "じゅんゆう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巡遊} • - {tour} , cuộc đi, cuộc đi du lịch, cuộc đi chơi, cuộc đi dạo, cuộc kinh lý, đi, đi du lịch",
+      "detail": ""
+    },
+    {
+      "title": "じゅんらん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巡覧} • - {tour} , cuộc đi, cuộc đi du lịch, cuộc đi chơi, cuộc đi dạo, cuộc kinh lý, đi, đi du lịch",
+      "detail": ""
+    },
+    {
+      "title": "じゅんれき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巡歴} • - {itinerancy}",
+      "detail": "- {tour} , cuộc đi, cuộc đi du lịch, cuộc đi chơi, cuộc đi dạo, cuộc kinh lý, đi, đi du lịch"
+    },
+    {
+      "title": "せかいいっしゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {世界一周} • - {round-the-world trip}",
+      "detail": "- {circumnavigation} , sự đi vòng quanh bằng đường biển"
+    },
+    {
+      "title": "せんだち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {先達} • - {guide} , người chỉ dẫn; người chỉ đường, người hướng dẫn (cho khách du lịch), bài học, điều chỉ dẫn, điều tốt, điều hay (cần noi theo), sách chỉ dẫn, sách chỉ nam, cọc ",
+      "detail": "- {leader} , lânh tụ, người lânh đạo, người chỉ huy, người hướng dẫn, người chỉ đạo, luật sư chính (trong một vụ kiện), bài báo chính, bài xã luận lớn, con ngựa đầu đàn, con ngựa d"
+    },
+    {
+      "title": "せんだつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {先達} • - {guide} , người chỉ dẫn; người chỉ đường, người hướng dẫn (cho khách du lịch), bài học, điều chỉ dẫn, điều tốt, điều hay (cần noi theo), sách chỉ dẫn, sách chỉ nam, cọc ",
+      "detail": "- {leader} , lânh tụ, người lânh đạo, người chỉ huy, người hướng dẫn, người chỉ đạo, luật sư chính (trong một vụ kiện), bài báo chính, bài xã luận lớn, con ngựa đầu đàn, con ngựa d"
+    },
+    {
+      "title": "そうこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {奏効} • - {efficacy} , tính có hiệu quả; hiệu lực",
+      "detail": "- {送稿}"
+    },
+    {
+      "title": "たび",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {足袋} • - {tabi}",
+      "detail": "- {Japanese socks (with split toe)}"
+    },
+    {
+      "title": "たびする",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旅する} • - {travel} , sự đi du lịch; cuộc du hành, sự chạy đi chạy lại; đường chạy (của máy,  pittông...), đi du lịch; du hành, (thương nghiệp) đi mời hàng, đi chào hàng, đi, chạy",
+      "detail": "- {take trip}"
+    },
+    {
+      "title": "たびにん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旅人} • - {traveller} , người đi du lịch, người du hành, người đi chào hàng ((cũng) commercial traveller), (kỹ thuật) cầu lăn, đánh lừa ai, nói dối ai, chuyện khoác lác, chuyện ph",
+      "detail": ""
+    },
+    {
+      "title": "たびびと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旅人} • - {traveller} , người đi du lịch, người du hành, người đi chào hàng ((cũng) commercial traveller), (kỹ thuật) cầu lăn, đánh lừa ai, nói dối ai, chuyện khoác lác, chuyện ph",
+      "detail": ""
+    },
+    {
+      "title": "たびまわり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {旅回り} • - {touring} , sự đi, sự đi du lịch, đi, đi du lịch, đi dạo chơi, đi biểu diễn phục vụ",
+      "detail": ""
+    },
+    {
+      "title": "だんちゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {弾着} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắ",
+      "detail": "- {impact} , sự va chạm, sự chạm mạnh; sức va chạm, tác động, ảnh hưởng, (+ in,  into) đóng chặt vào, lèn chặt vào, nêm chặt vào, va mạnh vào, chạm mạnh vào, va mạnh, chạm mạnh, tá"
+    },
+    {
+      "title": "ちゃくしゅ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {着手} • - {embarkation} , sự cho lên tàu",
+      "detail": "- {launch} , xuồng lớn (lớn nhất trên một tàu chiến), xuồng du lịch, sự hạ thuỷ (tàu), hạ thuỷ (tàu), ném, phóng, quăng, liệng (tên lửa; lời đe doạ...); mở (cuộc tấn công); phát độ"
+    },
+    {
+      "title": "ちゅうとんじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {駐屯所} • - {military station}",
+      "detail": "- {post} , cột trụ, vỉa cát kết dày, (ngành mỏ) cột than chống (để lại không khai thác để chống mỏ), (xem) deaf, (xem) pillar, ((thường) + up) dán (yết thị, thông báo...); thông bá"
+    },
+    {
+      "title": "てつどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {鉄道} • - {railroad} , (từ Mỹ,nghĩa Mỹ) đường sắt, đường xe lửa, gửi (hàng hoá) bằng xe lửa; chuyên chở (hàng hoá) bằng xe lửa, xây dựng đường sắt, thúc đẩy; làm cho tiến hành khẩ",
+      "detail": ""
+    },
+    {
+      "title": "てつろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {鉄路} • - {railroad} , (từ Mỹ,nghĩa Mỹ) đường sắt, đường xe lửa, gửi (hàng hoá) bằng xe lửa; chuyên chở (hàng hoá) bằng xe lửa, xây dựng đường sắt, thúc đẩy; làm cho tiến hành khẩ",
+      "detail": "- {railway} , đường sắt, đường xe lửa, đường ray, (định ngữ) (thuộc) đường sắt"
+    },
+    {
+      "title": "てびき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {手引} • - {手引き}",
+      "detail": "- {guidance} , sự chỉ đạo, sự hướng dẫn; sự dìu dắt"
+    },
+    {
+      "title": "てびきしょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {手引き書} • - {手引書}",
+      "detail": "- {handbook} , sổ tay hướng dẫn; sách chỉ nam, sách tóm tắt (số liệu, tài liệu khoa học...), (từ Mỹ,nghĩa Mỹ) sổ tay của tay đánh cá ngựa chuyên nghiệp"
+    },
+    {
+      "title": "どうてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {同定} • - {identification} , sự đồng nhất hoá, sự làm thành đồng nhất, sự nhận ra, sự nhận biết sự nhận diện; sự nhận dạng; nét để nhận ra, nét để nhận biết, nét để nhận diện, nét",
+      "detail": "- {童貞}"
+    },
+    {
+      "title": "どうにゅうぶ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {導入部} • - {entry} , sự đi vào, (sân khấu) sự ra (của một diễn viên), lối đi vào, cổng đi vào, (pháp lý) sự tiếp nhận, sự ghi vào (sổ sách); mục (ghi vào sổ), mục từ (trong từ điể",
+      "detail": "- {guide} , người chỉ dẫn; người chỉ đường, người hướng dẫn (cho khách du lịch), bài học, điều chỉ dẫn, điều tốt, điều hay (cần noi theo), sách chỉ dẫn, sách chỉ nam, cọc hướng dẫn"
+    },
+    {
+      "title": "どうひょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {道標} • - {guidepost}",
+      "detail": "- {signpost} , biển chỉ đường"
+    },
+    {
+      "title": "とこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {徒行} • - {walking} , sự đi, sự đi bộ, sự đi dạo, đi bộ, đi dạo, đại diện công đoàn (đi xuống các cơ sở, đi gặp bọn chủ...), diễn viên nam (nữ) đóng vai cho có mặt (không cần tài ",
+      "detail": "- {going on foot}"
+    },
+    {
+      "title": "とりとめのない",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {取り止めの無い} • - {取り止めのない}",
+      "detail": "- {取り留めの無い}"
+    },
+    {
+      "title": "とんしょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {屯所} • - {post} , cột trụ, vỉa cát kết dày, (ngành mỏ) cột than chống (để lại không khai thác để chống mỏ), (xem) deaf, (xem) pillar, ((thường) + up) dán (yết thị, thông báo...);",
+      "detail": "- {quarters}"
+    },
+    {
+      "title": "ないかてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {内火艇} • - {launch} , xuồng lớn (lớn nhất trên một tàu chiến), xuồng du lịch, sự hạ thuỷ (tàu), hạ thuỷ (tàu), ném, phóng, quăng, liệng (tên lửa; lời đe doạ...); mở (cuộc tấn công",
+      "detail": ""
+    },
+    {
+      "title": "なぐる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {殴る} • - {strike} , đánh, đập, đánh, điểm, đúc, giật (cá, khi câu), dò đúng, đào đúng (mạch dầu, mạch mỏ...), đánh, tấn công, đập vào, làm cho phải chú ý, gây ấn tượng, thình lìn",
+      "detail": "- {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, bắn trúng, "
+    },
+    {
+      "title": "にっていひょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {日程表} • - {schedule} , (từ Mỹ,nghĩa Mỹ) bản danh mục, bảng liệt kê; bản phụ lục, (từ Mỹ,nghĩa Mỹ) bảng giờ giấc, biểu thời gian, thời hạn, (từ Mỹ,nghĩa Mỹ) kèm danh mục (vào một ",
+      "detail": "- {itinerary} , hành trình, con đường đi, nhật ký đi đường, sách hướng dẫn du lịch, (thuộc) hành trình, (thuộc) đường đi"
+    },
+    {
+      "title": "はしら",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {柱} • - {pillar} , cột, trụ, (nghĩa bóng) cột trụ, rường cột, cột (nước, khói...), (ngành mỏ) cột than (chừa lại để chống mái hầm), bị đẩy từ khó khăn này đến khó khăn khác; bị đ",
+      "detail": "- {post} , cột trụ, vỉa cát kết dày, (ngành mỏ) cột than chống (để lại không khai thác để chống mỏ), (xem) deaf, (xem) pillar, ((thường) + up) dán (yết thị, thông báo...); thông bá"
+    },
+    {
+      "title": "ばっしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {跋渉} • - {wandering} , sự đi lang thang, (nghĩa bóng) sự lạc hướng, sự chệch hướng, sự nghĩ lan man; sự lơ đễnh, (số nhiều) cuộc du lịch dài ngày, (số nhiều) lời nói mê, lang tha",
+      "detail": ""
+    },
+    {
+      "title": "はり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {梁} • - {beam} , (kiến trúc) xà, rầm, đòn, cán (cân); bắp (cây); trục cuốn chỉ (máy dệt); gạc chính (sừng hươu), (kỹ thuật) đòn cân bằng; con lắc, (hàng hải) sườn ngang của sàn t",
+      "detail": "- {玻璃}"
+    },
+    {
+      "title": "ひきまわす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {引き回す} • - {draw curtain}",
+      "detail": "- {guide} , người chỉ dẫn; người chỉ đường, người hướng dẫn (cho khách du lịch), bài học, điều chỉ dẫn, điều tốt, điều hay (cần noi theo), sách chỉ dẫn, sách chỉ nam, cọc hướng dẫn"
+    },
+    {
+      "title": "ひっぱる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {引っぱる} • - {引っ張る}",
+      "detail": "- {pull} , sự lôi, sự kéo, sự giật; cái kéo, cái giật, sự kéo, sức đẩy, sự hút, nút kéo, nút giật (ngăn kéo, chuông...), sự chèo thuyền, sự gắng chèo (thuyền); cú bơi chèo, hớp, hơ"
+    },
+    {
+      "title": "ひょうはく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {表白} • - {expression} , sự vắt, sự ép, sự bóp, sự biểu lộ (tình cảm...), sự diễn cảm; sự biểu hiện (nghệ thuật...); sự diễn đạt (ý nghĩ...), nét, vẻ (mặt...); giọng (nói...), thà",
+      "detail": "- {confession} , sự thú tội, sự thú nhận, (tôn giáo) sự xưng tội, tôi đã xưng, sự tuyên bố (nguyên tắc của mình về một vấn đề gì); sự phát biểu (về tín ngưỡng), tín điều"
+    },
+    {
+      "title": "ひょうろう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {兵糧} • - {兵粮}",
+      "detail": "- {(army) provisions}"
+    },
+    {
+      "title": "びん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "@貧 • - sự nghèo nàn; cảnh nghèo nàn, cảnh bần cùng, (nghĩa bóng) sự nghèo nàn, sự thiếu thốn; sự thấp kém, sự tồi tàn",
+      "detail": "- {便}"
+    },
+    {
+      "title": "ぶつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仏} • - {buddha} , Đức phật",
+      "detail": "- {Buddhism} , đạo Phật"
+    },
+    {
+      "title": "ふなじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {船路} • - {seroute}",
+      "detail": "- {voyage} , cuộc du lịch xa bằng đường biển, đi du lịch xa bằng đường biển"
+    },
+    {
+      "title": "ふなちん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {船賃} • - {passage} , sự đi qua, sự trôi qua, lối đi, hành lang, quyền đi qua (một nơi nào...), (nghĩa bóng) sự chuyển qua, chuyến đi (tàu biển, máy bay), đoạn (bài văn, sách...),",
+      "detail": "- {fare} , tiền xe, tiền đò, tiền phà; tiền vé (tàu, máy bay...), khách đi xe thuê, thức ăn, đồ ăn, chế độ ăn, đi đường, đi du lịch, xảy ra, ở vào tình trạng (nào đó); làm ăn, được"
+    },
+    {
+      "title": "ふゆう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {蜉蝣} • - {May fly}",
+      "detail": "- {something ephemeral}"
+    },
+    {
+      "title": "へいめん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {平面} • - {level surface}",
+      "detail": "- {plane} , (thực vật học) cây tiêu huyền ((cũng) plane,tree,  platan), cái bào, bào (gỗ, kim loại...), (từ cổ,nghĩa cổ) làm bằng phẳng, san bằng, bào nhẵn, mặt, mặt bằng, mặt phẳn"
+    },
+    {
+      "title": "ほうこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {砲口} • - {muzzle (of gun)}",
+      "detail": "- {彷徨}"
+    },
+    {
+      "title": "ほうろう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {琺瑯} • - {enamel} , men (đồ sứ, răng); lớp men, bức vẽ trên men, (thơ ca) lớp men ngoài, màu bề ngoài, tráng men, phủ men, vẽ lên men, tô nhiều màu",
+      "detail": "- {放浪}"
+    },
+    {
+      "title": "ほうろうへき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {放浪癖} • - {vagrant habits}",
+      "detail": "- {vagabondism} , thói lang thang lêu lổng, thói du đãng; lối sống cầu bơ cầu bất"
+    },
+    {
+      "title": "まんゆう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {漫遊} • - {pleasure trip}",
+      "detail": "- {tour} , cuộc đi, cuộc đi du lịch, cuộc đi chơi, cuộc đi dạo, cuộc kinh lý, đi, đi du lịch"
+    },
+    {
+      "title": "まんゆうきゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {漫遊客} • - {sightseer} , người đi tham quan",
+      "detail": "- {tourist} , nhà du lịch, khách du lịch"
+    },
+    {
+      "title": "みちあんない",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {道案内} • - {guidepost}",
+      "detail": "- {guidance} , sự chỉ đạo, sự hướng dẫn; sự dìu dắt"
+    },
+    {
+      "title": "あつかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {扱い} • - {treatment} , sự đối xử, sự đối đãi, sự cư xử (với người nào), (y học) sự điều trị; phép trị bệnh, (hoá học) sự xử lý, sự luận bàn, sự nghiên cứu; sự giải quyết (một vấn",
+      "detail": "- {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ dẫn bảo q"
+    },
+    {
+      "title": "いく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {come} , đến, tới, đi đến, đi tới, đi lại, sắp đến, sắp tới, xảy ra, xảy đến, thấy, ở, thấy ở, nên, thành ra, hoá ra, trở nên, trở thành, hình thành; đặc lại, đông lại (nước xốt,",
+      "detail": "- {幾}"
+    },
+    {
+      "title": "いたる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {到る} • - {attain} , đến tới, đạt tới",
+      "detail": "- {至る}"
+    },
+    {
+      "title": "いたわり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {労り} • - {trouble} , điều lo lắng, điều phiền muộn, sự làm phiền, sự quấy rầy; điều phiền hà, sự chịu khó, sự cố gắng; sự khó nhọc, tình trạng bất an, tình trạng rắc rối, tình tr",
+      "detail": "- {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ dẫn bảo q"
+    },
+    {
+      "title": "いらっしゃる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {be} , thì, là, có, tồn tại, ở, sống, trở nên, trở thành, xảy ra, diễn ra, giá, be to phải, định, sẽ, (+ động tính từ hiện tại) đang, (+ động tính từ quá khứ) bị, được, đã đi, đã",
+      "detail": "- {go} , sự đi, sức sống; nhiệt tình, sự hăng hái, sự thử (làm gì), lần, hơi, cú, khẩu phần, suất (đồ ăn); cốc, chén, hớp (rượu), (thông tục) việc khó xử, việc rắc rối, (thông tục)"
+    },
+    {
+      "title": "うで",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {腕} • - {arm} , cánh tay, tay áo, nhánh (sông...), cành, nhánh to (cây), tay (ghế); cán (cân); cánh tay đòn; cần (trục), chân trước (của thú vật), sức mạnh, quyền lực, (xem) chan",
+      "detail": "- {skill} , sự khéo léo, sự khéo tay, sự tinh xảo; kỹ năng, kỹ xảo, (từ cổ,nghĩa cổ) đáng kể, thành vấn đề"
+    },
+    {
+      "title": "えき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {奕} • - {large} , rộng, lớn, to, rộng rãi, (từ cổ,nghĩa cổ) rộng lượng, hào phóng, to như vật thật, (+ at) tự do, không bị giam cầm, đầy đủ chi tiết, dài dòng, nói chung, rộng rã",
+      "detail": "- {駅}"
+    },
+    {
+      "title": "えきとう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {駅頭} • - {station} , trạm, điểm, đồn, đài (phát thanh...), trạm, ty (phục vụ như cầu địa phương), nhà ga, đồn binh (Ân độ), điểm gốc (đo đạc); khoảng cách tiêu chuẩn (30, 50 m ha",
+      "detail": ""
+    },
+    {
+      "title": "えきむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {役務} • - {labor} , lao động, công việc, công việc nặng nhọc, tầng lớp lao động, nhân công, đau đẻ, những cố gắng vô ích, những nỗ lực uổng công, gắng công, nỗ lực, dốc sức, di ch",
+      "detail": "- {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ dẫn bảo q"
+    },
+    {
+      "title": "おつき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {お付き} • - {御付き}",
+      "detail": "- {retainer} , sự giữ lại làm của riêng; sự được giữ lại làm của riêng, tiền trả trước cho luật sư, người hầu cận, người tuỳ tùng, vật giữ; người cầm giữ, tình trạng được giữ lại ("
+    },
+    {
+      "title": "おとも",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {お供} • - {御供}",
+      "detail": "- {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu"
+    },
+    {
+      "title": "お付き",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おつき} • - {retainer} , sự giữ lại làm của riêng; sự được giữ lại làm của riêng, tiền trả trước cho luật sư, người hầu cận, người tuỳ tùng, vật giữ; người cầm giữ, tình trạng được",
+      "detail": "- {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu"
+    },
+    {
+      "title": "お供",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おとも} • - {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu",
+      "detail": "- {companion} , bạn, bầu bạn, người bạn gái (được thuê để cùng chung sống làm bầu bạn với một người phụ nữ khác) ((cũng) companion lady companion), sổ tay, sách hướng dẫn, vật cùng"
+    },
+    {
+      "title": "がくちょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {学長} • - {university president}",
+      "detail": "- {楽調}"
+    },
+    {
+      "title": "かしずく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {傅く} • - {wait upon}",
+      "detail": "- {serve} , (thể dục,thể thao) cú giao bóng; lượt giao bóng (quần vợt...), phục vụ, phụng sự, đáp ứng, có lợi cho, thoả mãn, hợp với, dọn ăn, dọn bàn, cung cấp, tiếp tế; phân phát,"
+    },
+    {
+      "title": "かじゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {果汁} • - {fruit juice}",
+      "detail": "- {加重}"
+    },
+    {
+      "title": "かねる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {兼ねる} • - {hold (position)}",
+      "detail": "- {serve} , (thể dục,thể thao) cú giao bóng; lượt giao bóng (quần vợt...), phục vụ, phụng sự, đáp ứng, có lợi cho, thoả mãn, hợp với, dọn ăn, dọn bàn, cung cấp, tiếp tế; phân phát,"
+    },
+    {
+      "title": "かんいしょくどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {簡易食堂} • - {cafeteria} , (từ Mỹ,nghĩa Mỹ) quán ăn tự phục vụ",
+      "detail": "- {snack bar}"
+    },
+    {
+      "title": "ぎしき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {儀式} • - {ceremony} , nghi thức, nghi lễ, sự khách sáo, sự kiểu cách, (xem) stand, tự nhiên không khách sáo",
+      "detail": "- {rite} , lễ, lễ nghi, nghi thức"
+    },
+    {
+      "title": "きたる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {来たる} • - {来る}",
+      "detail": "- {come} , đến, tới, đi đến, đi tới, đi lại, sắp đến, sắp tới, xảy ra, xảy đến, thấy, ở, thấy ở, nên, thành ra, hoá ra, trở nên, trở thành, hình thành; đặc lại, đông lại (nước xốt,"
+    },
+    {
+      "title": "ぎてん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {儀典} • - {ceremony} , nghi thức, nghi lễ, sự khách sáo, sự kiểu cách, (xem) stand, tự nhiên không khách sáo",
+      "detail": "- {rite} , lễ, lễ nghi, nghi thức"
+    },
+    {
+      "title": "きよ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {毀誉} • - {praise} , sự khen ngợi, sự ca ngợi, sự tán tụng, sự tán dương, sự ca tụng, lời khen ngợi, lời ca ngợi, lời ca tụng, lời tán tụng, lời tán dương, khen ngợi, ca ngợi, ca ",
+      "detail": "- {寄与}"
+    },
+    {
+      "title": "きん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {巾} • - {napkin} , khăn ăn, tả lót (của trẻ con), xếp vào một nơi không dùng đến",
+      "detail": "- {cloth} , vải, khăn; khăn lau; khăn trải (bàn), áo thầy tu, (the cloth) giới thầy tu, (tục ngữ) liệu vải mà cắt áo; liệu cơm gắp mắm, cùng một giuộc với nhau, (từ Mỹ,nghĩa Mỹ) kh"
+    },
+    {
+      "title": "きんじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {近事} • - {recent events}",
+      "detail": "- {近似}"
+    },
+    {
+      "title": "きんじゅ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {近習} • - {attendant} , tham dự, có mặt, đi theo, kèm theo, (attendant on,  upon) chăm sóc, phục vụ, phục dịch; theo hầu, người phục vụ; người theo hầu",
+      "detail": ""
+    },
+    {
+      "title": "きんしん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {近親} • - {near relative}",
+      "detail": "- {謹慎}"
+    },
+    {
+      "title": "きんだ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勤惰} • - {diligence and indolence}",
+      "detail": "- {attendance} , sự dự, sự có mặt, số người dự, số người có mặt, sự chăm sóc, sự phục vụ, sự phục dịch; sự theo hầu, (xem) dance"
+    },
+    {
+      "title": "きんたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勤怠} • - {diligence and indolence}",
+      "detail": "- {diligence} , sự siêng năng, sự chuyên cần, sự cần cù, xe ngựa chở khách"
+    },
+    {
+      "title": "きんむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勤務} • - {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ ",
+      "detail": "- {duty} , sự tôn kính, lòng kính trọng (người trên), bổn phận, nhiệm vụ, trách nhiệm, phận sự, chức vụ, công việc, phần việc làm; phiên làm, phiên trực nhật, thuế (hải quan...), ("
+    },
+    {
+      "title": "くつじゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {屈従} • - {servile submission}",
+      "detail": "- {subservience} , sự giúp ích, sự phục vụ, sự khúm núm, sự quỵ luỵ"
+    },
+    {
+      "title": "くる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {来る} • - {come} , đến, tới, đi đến, đi tới, đi lại, sắp đến, sắp tới, xảy ra, xảy đến, thấy, ở, thấy ở, nên, thành ra, hoá ra, trở nên, trở thành, hình thành; đặc lại, đông lại (",
+      "detail": "- {come hand}"
+    },
+    {
+      "title": "けいしゅ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {警手} • - {guard} , (thể dục,thể thao) sự thủ thế, sự giữ miếng (đấu gươm, quyền Anh...), sự đề phòng, cái chắn, (quân sự) sự thay phiên gác; lính gác; đội canh gác, người bảo vệ;",
+      "detail": "- {signalman} , số nhiều signalmen, người điều khiển tín hiệu trên một đường xe lửa; người đánh tín hiệu"
+    },
+    {
+      "title": "けつぜい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {血税} • - {heavy taxation}",
+      "detail": "- {conscription} , chế độ cưỡng bách tòng quân; sự cưỡng bách tòng quân, đảm phụ chiến tranh (sự đánh tăng thuế hay tịch thu tài sản của những người không thuộc diện đi lính để phụ"
+    },
+    {
+      "title": "ごうもくてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合目的} • - {purposive} , để phục vụ cho một mục đích; để phục vụ cho một ý định, có mục đích",
+      "detail": "- {appropriate} , (+ to,  for) thích hợp, thích đáng, chiếm hữu, chiếm đoạt (làm của riêng), dành riêng (để dùng vào việc gì)"
     }
   ]
 }

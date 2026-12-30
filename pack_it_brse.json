@@ -3,7 +3,7 @@
   "category": "Chuyên ngành",
   "title": "Tiếng Nhật IT & BrSE",
   "subtitle": "Thuật ngữ lập trình, dự án phần mềm, họp khách hàng Nhật",
-  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc chuyên ngành IT từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "仕様書",
@@ -184,6 +184,1626 @@
       "reading": "ひきつぎ",
       "subtitle": "Bàn giao công việc (Handover)",
       "detail": "後任のエンジニアへ引き継ぎます。"
+    },
+    {
+      "title": "ぎゃくかいてん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逆回転} • - {spinning the opposite way}",
+      "detail": "- {backspin (tennis, baseball)}"
+    },
+    {
+      "title": "きんせんとうろくき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金銭登録器} • - {cash register} , máy tính tiền",
+      "detail": ""
+    },
+    {
+      "title": "けいさんき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計算器} • - {計算機}",
+      "detail": "- {computer} , máy điện toán"
+    },
+    {
+      "title": "だいのう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {大農} • - {large-scale (mechanized) farming}",
+      "detail": "- {wealthy farmer}"
+    },
+    {
+      "title": "ちょうばいたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {超媒体} • - {hypermedia} , Một loại chương trình giảng dạy với sự trợ giúp của máy tính, như HyperCard chẳng hạn, được dùng để bổ sung thêm đồ họa, âm thanh, video, tiếng nói mô ph",
+      "detail": ""
+    },
+    {
+      "title": "でんしずのう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {電子頭脳} • - {electronic brain} , bộ óc điện tử; máy tính điện tử",
+      "detail": ""
+    },
+    {
+      "title": "でんたく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {電卓} • - {calculator} , người tính, máy tính",
+      "detail": ""
+    },
+    {
+      "title": "てんとう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {点灯} • - {lighting} , sự thắp đèn, sự chăng đèn, thuật bố trí ánh sáng, ánh sáng bố trí ở sân khấu; ánh sảng toả trên tranh",
+      "detail": "- {天道}"
+    },
+    {
+      "title": "でんのう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {電脳} • - {electronic brain} , bộ óc điện tử; máy tính điện tử",
+      "detail": ""
+    },
+    {
+      "title": "にゅうりょく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {入力} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấp tài liệ",
+      "detail": ""
+    },
+    {
+      "title": "にゅうりょくせん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {入力線} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấp tài li",
+      "detail": ""
+    },
+    {
+      "title": "にゅうりょくそうち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {入力装置} • - {input unit}",
+      "detail": "- {input device} , thiết bị chuyển dữ liệu từ bộ nhớ sang máy tính"
+    },
+    {
+      "title": "のう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {能} • - {talent} , tài, tài ba, tài năng, tài cán, người có tài, nhân tài, khiếu, năng khiếu, (the talent) (thể dục,thể thao),  (từ lóng) những người đánh cuộc (đánh cá) không ch",
+      "detail": "- {gift} , sự ban cho, sự cho, sự tặng, quà tặng, quà biếu, tài, thiên tài, năng khiếu, tặng, biếu, cho, ban cho, phú cho"
+    },
+    {
+      "title": "のうずい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {脳髄} • - {brain} , óc, não, đầu óc, trí óc, (số nhiều) trí tuệ; trí lực; sự thông minh, (từ lóng) máy tính điện tử, dở điên, dở gàn, luôn luôn nghĩ ngợi về một điều gì; bị một đi",
+      "detail": ""
+    },
+    {
+      "title": "ばんぐみへんせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {番組編成} • - {programming} , chương trình hoá, kế hoạch hoá, quy hoạch, automatic p. chương trình hoá tự động, computer p. lập chương trình cho máy tính, dynamic(al) p. quy hoạch đ",
+      "detail": ""
+    },
+    {
+      "title": "りょうしコンピュータ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] 量子コンピュータ: (máy tính) Máy tính lượng tử. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "アスキー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ASCII} , (vt của America Standard Code for Information Interchange)Tên một bộ ký tự dùng cho máy tính bao gồm 96 chữ thường và hoa cộng với 32 ký tự điều khiển không in ra",
+      "detail": ""
+    },
+    {
+      "title": "インプット",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấp tài liệu (cho má",
+      "detail": ""
+    },
+    {
+      "title": "オタク",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {geek} , người đam mê các hoạt động trí não (đối đáp chữ nghĩa, lập trình máy tính, sử dụng Internet chẳng hạn), chuyên viên máy tính; chuyên viên tin học, người biểu diễn những ",
+      "detail": "- {enthusiast} , người hăng hái, người có nhiệt tình; người say mê"
+    },
+    {
+      "title": "オフライン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {off-line} , (từ Mỹ,nghĩa Mỹ) hoạt động độc lập (đối với máy tính điện tử chính)",
+      "detail": ""
+    },
+    {
+      "title": "オンオフ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {on-off} , (máy tính) đóng mở",
+      "detail": ""
+    },
+    {
+      "title": "カウンタ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {counter} , quầy hàng, quầy thu tiền, ghi sê (ngân hàng), bàn tính, máy tính, người đếm, thẻ (để đánh bạc thay tiền), ức ngực, (hàng hải) thành đuôi tàu, miếng đệm lót giày, đối ",
+      "detail": ""
+    },
+    {
+      "title": "カウンター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {counter} , quầy hàng, quầy thu tiền, ghi sê (ngân hàng), bàn tính, máy tính, người đếm, thẻ (để đánh bạc thay tiền), ức ngực, (hàng hải) thành đuôi tàu, miếng đệm lót giày, đối ",
+      "detail": ""
+    },
+    {
+      "title": "カルキュレーター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {calculator} , người tính, máy tính",
+      "detail": ""
+    },
+    {
+      "title": "キロバイト",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {kilobyte} , Một đơn vị đo lường cơ bản đối với bộ nhớ máy tính, bằng 1024 byte • - {KB} , <tin> (vt của kilobyte) kilôbyte , (vt của King's Bench) cuộc bỏ phiếu ở Tối cao pháp v",
+      "detail": ""
+    },
+    {
+      "title": "コム",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {COM} , Trong DOS, đây là tên thiết bị được gán cho các cổng truyền thông nối tiếp có trong máy tính của bạn Máy bạn có thể có đến bốn cổng COM, theo DOS là COM 1, COM 2, COM 3, ",
+      "detail": ""
+    },
+    {
+      "title": "コンピュータウイルス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] Dạng thay thế của コンピューターウイルス (konpyūtā uirusu, “virus máy tính”) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "サイバネ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {cybernation} , sự kiểm tra tự động hoạt động bằng máy tính",
+      "detail": ""
+    },
+    {
+      "title": "サイバネーション",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {cybernation} , sự kiểm tra tự động hoạt động bằng máy tính",
+      "detail": ""
+    },
+    {
+      "title": "ソフト",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {soft} , mềm, dẻo, dễ uốn, dễ cắt, nhẵn, mịn, mượt, dịu, ôn hoà, không loè loẹt, dịu, nhẹ, nhẹ nhàng, nhân nhượng, có tính chất hoà hoãn, yếu đuối, uỷ mị, nhẽo, ẻo lả, yên, êm đề",
+      "detail": "- {software} , phần mềm (của máy tính)"
+    },
+    {
+      "title": "ソフトウェア",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {software} , phần mềm (của máy tính)",
+      "detail": ""
+    },
+    {
+      "title": "ソフトウエア",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {software} , phần mềm (của máy tính)",
+      "detail": ""
+    },
+    {
+      "title": "テクニクス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {technics} , kỹ thuật, computational t.s phương pháp tính, mearsuring t. (máy tính) kỹ thuật đo, moving,observer t. phương pháp quan sát di động, programming t. phương pháp chươn",
+      "detail": ""
+    },
+    {
+      "title": "デスクトップパソコン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (máy tính) máy tính để bàn. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ノギス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {(pair of) vernier calipers} • - {vernier micrometer}",
+      "detail": "- {nonius} , (máy tính) thang chạy"
+    },
+    {
+      "title": "ノートパソコン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (máy tính) máy tính xách tay (notebook computer) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ハッカー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {hacker} , người lấy dữ liệu máy tính mà không được phép",
+      "detail": ""
+    },
+    {
+      "title": "パームトップ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] Nói tắt của パームトップコンピューター (pāmutoppu konpyūtā, “máy tính palmtop”) • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "プリントアウト",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {printout} , dữ liệu in ra từ máy tính, máy fax",
+      "detail": ""
+    },
+    {
+      "title": "ブレーン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {brain} , óc, não, đầu óc, trí óc, (số nhiều) trí tuệ; trí lực; sự thông minh, (từ lóng) máy tính điện tử, dở điên, dở gàn, luôn luôn nghĩ ngợi về một điều gì; bị một điều gì ám ",
+      "detail": ""
+    },
+    {
+      "title": "プログラマ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {programmer} , người lập trình (trên máy tính)",
+      "detail": ""
+    },
+    {
+      "title": "プログラマー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {programmer} , người lập trình (trên máy tính)",
+      "detail": ""
+    },
+    {
+      "title": "プログラミング",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {programming} , chương trình hoá, kế hoạch hoá, quy hoạch, automatic p. chương trình hoá tự động, computer p. lập chương trình cho máy tính, dynamic(al) p. quy hoạch động, linear",
+      "detail": ""
+    },
+    {
+      "title": "プロセッサ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {processor} , máy chế biến, máy xử lý, bộ xử lý trong máy tính",
+      "detail": ""
+    },
+    {
+      "title": "プロセッサー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {processor} , máy chế biến, máy xử lý, bộ xử lý trong máy tính",
+      "detail": ""
+    },
+    {
+      "title": "ポジショニング",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {positioning} , (máy tính) đặt vào vị trí",
+      "detail": ""
+    },
+    {
+      "title": "マイクロコンピュータ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {microcomputer} , máy tính nhỏ (dùng trong nhà hay ở các công sở) có trung tâm xử lý là mạch vi xử lý; máy vi tính",
+      "detail": ""
+    },
+    {
+      "title": "マクロ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {macro} , lớn, khổng lồ (về kích thước, khả năng...), <tin> một lệnh đơn độc, dùng trong chương trình máy tính, thay thế cho một chuỗi các lệnh hoặc phím gõ",
+      "detail": ""
+    },
+    {
+      "title": "ミディ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {midi} , Một giao thức truyền thông tiêu chuẩn để trao đổi thông tin giữa máy tính và các bộ tổng hợp tín hiệu âm nhạc • - {middy} , chuẩn uý hải quân, (từ Mỹ,nghĩa Mỹ) học sinh ",
+      "detail": ""
+    },
+    {
+      "title": "ミニコンピューター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {minicomputer} , máy tính mini",
+      "detail": ""
+    },
+    {
+      "title": "メインフレーム",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {mainframe} , máy tính lớn",
+      "detail": ""
+    },
+    {
+      "title": "メガヘルツ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {megahertz} , Một đơn vị đo lường bằng 1 triệu dao động điện (chu kỳ) trong mỗi giây; được sử dụng rộng rãi để đánh giá tốc độ đồng hồ của các máy tính Một triệu chu kỳ mỗi giây ",
+      "detail": ""
+    },
+    {
+      "title": "モジュール",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {module} , đơn vị đo, <lý> môđun, suất, <kỹ> bộ phận tháo rời được (máy tính điện tử...), đơn nguyên",
+      "detail": ""
+    },
+    {
+      "title": "モデュール",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {module} , đơn vị đo, <lý> môđun, suất, <kỹ> bộ phận tháo rời được (máy tính điện tử...), đơn nguyên",
+      "detail": ""
+    },
+    {
+      "title": "ユニックス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Unix} , Một hệ điều hành được dùng trong nhiều loại máy tính khác nhau, từ các máy tính lớn cho đến các máy tính lớn cho đến các máy tính cá nhân, nó có khả năng đa nhiệm phù hợ",
+      "detail": ""
+    },
+    {
+      "title": "ユーザーフレンドリー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {user-friendly} , dễ sử dụng cho những người không chuyên môn; không khó, không gây e ngại (nhất là về máy tính, phần mềm của nó )",
+      "detail": ""
+    },
+    {
+      "title": "ラップトップ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {laptop} , máy tính laptop, máy tính xách tay",
+      "detail": ""
+    },
+    {
+      "title": "ラップトップパソコン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (máy tính) máy tính xách tay. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "ロム",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ROM} , (máy tính) bộ nhớ chỉ đọc (read only memory) • - {read-only memory}",
+      "detail": ""
+    },
+    {
+      "title": "入力",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にゅうりょく} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấp tài",
+      "detail": ""
+    },
+    {
+      "title": "入力情報",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にゅうりょくじょうほう} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấ",
+      "detail": ""
+    },
+    {
+      "title": "入力線",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にゅうりょくせん} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấp t",
+      "detail": ""
+    },
+    {
+      "title": "入力装置",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にゅうりょくそうち} • - {input unit}",
+      "detail": "- {input device} , thiết bị chuyển dữ liệu từ bộ nhớ sang máy tính"
+    },
+    {
+      "title": "入力電流",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にゅうりょくでんりゅう} • - {input} , cái cho vào, lực truyền vào (máy...); dòng điện truyền vào (máy...), (kỹ thuật) tài liệu viết bằng ký hiệu (cung cấp vào máy tính điện tử); sự cung cấ",
+      "detail": "- {incoming current}"
+    },
+    {
+      "title": "大脳",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {だいのう} • - {brain} , óc, não, đầu óc, trí óc, (số nhiều) trí tuệ; trí lực; sự thông minh, (từ lóng) máy tính điện tử, dở điên, dở gàn, luôn luôn nghĩ ngợi về một điều gì; bị một ",
+      "detail": "- {cerebrum} , (giải phẫu) não, óc"
+    },
+    {
+      "title": "店頭",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {てんとう} • - {shop front}",
+      "detail": "- {counter} , quầy hàng, quầy thu tiền, ghi sê (ngân hàng), bàn tính, máy tính, người đếm, thẻ (để đánh bạc thay tiền), ức ngực, (hàng hải) thành đuôi tàu, miếng đệm lót giày, đối "
+    },
+    {
+      "title": "番組編成",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ばんぐみへんせい} • - {programming} , chương trình hoá, kế hoạch hoá, quy hoạch, automatic p. chương trình hoá tự động, computer p. lập chương trình cho máy tính, dynamic(al) p. quy hoạ",
+      "detail": ""
+    },
+    {
+      "title": "脳髄",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {のうずい} • - {brain} , óc, não, đầu óc, trí óc, (số nhiều) trí tuệ; trí lực; sự thông minh, (từ lóng) máy tính điện tử, dở điên, dở gàn, luôn luôn nghĩ ngợi về một điều gì; bị một ",
+      "detail": ""
+    },
+    {
+      "title": "計算器",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {けいさんき} • - {computer} , máy điện toán",
+      "detail": "- {calculator} , người tính, máy tính"
+    },
+    {
+      "title": "計算機",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {けいさんき} • - {computer} , máy điện toán",
+      "detail": "- {calculator} , người tính, máy tính"
+    },
+    {
+      "title": "超媒体",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ちょうばいたい} • - {hypermedia} , Một loại chương trình giảng dạy với sự trợ giúp của máy tính, như HyperCard chẳng hạn, được dùng để bổ sung thêm đồ họa, âm thanh, video, tiếng nói m",
+      "detail": ""
+    },
+    {
+      "title": "逆回転",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ぎゃくかいてん} • - {spinning the opposite way}",
+      "detail": "- {backspin (tennis, baseball)}"
+    },
+    {
+      "title": "量子コンピューター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (máy tính) máy tính lượng tử. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "金銭登録器",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {きんせんとうろくき} • - {cash register} , máy tính tiền",
+      "detail": ""
+    },
+    {
+      "title": "電卓",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {でんたく} • - {calculator} , người tính, máy tính",
+      "detail": ""
+    },
+    {
+      "title": "電子頭脳",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {でんしずのう} • - {electronic brain} , bộ óc điện tử; máy tính điện tử",
+      "detail": ""
+    },
+    {
+      "title": "電脳",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {でんのう} • - {electronic brain} , bộ óc điện tử; máy tính điện tử",
+      "detail": ""
+    },
+    {
+      "title": "シェアウェア",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {shareware} , phần mềm cổ đông, phần mềm tự nguyện",
+      "detail": ""
+    },
+    {
+      "title": "ソフトウェア工学",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] Công nghệ phần mềm • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "トランスピュータ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Transputer} , phần mềm trung gian",
+      "detail": ""
+    },
+    {
+      "title": "くちさき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {口先} • - {lips} , (vt của LISt Processing) tên ngôn ngữ lập trình",
+      "detail": "- {mouth} , mauð/, mồm, miệng, mõm, miệng ăn, cửa (hang, sông, lò...), sự nhăn mặt, sự nhăn nhó, (xem) down, sủa; cắn (chó), (xem) laugh, (xem) water, để cho ai nói cái gì, mớm lời"
+    },
+    {
+      "title": "くちびる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {唇} • - {lips} , (vt của LISt Processing) tên ngôn ngữ lập trình",
+      "detail": ""
+    },
+    {
+      "title": "こうしん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {口唇} • - {lips} , (vt của LISt Processing) tên ngôn ngữ lập trình",
+      "detail": "- {labia} , môi, (thực vật học) môi dưới (hoa), (động vật học) môi dưới (sâu bọ)"
+    },
+    {
+      "title": "アプル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {APL} , Ngôn ngữ Lập trình A",
+      "detail": ""
+    },
+    {
+      "title": "アルゴル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Algol} , (vt của ALGOrithmic Language) tên một ngôn ngữ lập trình",
+      "detail": ""
+    },
+    {
+      "title": "コボル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {COBOL} , <tin> ngôn ngữ lập trình dành cho thương mại (Common business oriented language) • - {Common Business Oriented Language}",
+      "detail": ""
+    },
+    {
+      "title": "パスカル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Pascal} , Paxcan (đơn vị áp suất), ngôn ngữ lập trình Pascal",
+      "detail": ""
+    },
+    {
+      "title": "プログラミング言語",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] Ngôn ngữ lập trình. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "プロログ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {prolog} , (viết tắt cho PROgramming in LOGic) Tên một ngôn ngữ lập trình cấp cao",
+      "detail": ""
+    },
+    {
+      "title": "プロローグ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {prologue} , đoạn mở đầu (giới thiệu một vở kịch...)), (nghĩa bóng) việc làm mở đầu, sự kiện mở đầu, giới thiệu bằng đoạn mở đầu; viết đoạn mở đầu • - {PROLOG} , (viết tắt cho PR",
+      "detail": "- {Programming in Logic}"
+    },
+    {
+      "title": "口先",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {くちさき} • - {lips} , (vt của LISt Processing) tên ngôn ngữ lập trình",
+      "detail": "- {mouth} , mauð/, mồm, miệng, mõm, miệng ăn, cửa (hang, sông, lò...), sự nhăn mặt, sự nhăn nhó, (xem) down, sủa; cắn (chó), (xem) laugh, (xem) water, để cho ai nói cái gì, mớm lời"
+    },
+    {
+      "title": "口唇",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {こうしん} • - {lips} , (vt của LISt Processing) tên ngôn ngữ lập trình",
+      "detail": "- {labia} , môi, (thực vật học) môi dưới (hoa), (động vật học) môi dưới (sâu bọ)"
+    },
+    {
+      "title": "SNS",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[Danh từ] エスエヌエス (esu enu esu) • Mạng xã hội",
+      "detail": "Ví dụ: SNSで日本の最新情報をチェックします。 — Tôi xem thông tin mới nhất về Nhật trên mạng xã hội."
+    },
+    {
+      "title": "あおあざ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {青痣} • - {青あざ}",
+      "detail": "- {bruise} , vết thâm tím (trên người), vết thâm (trên hoa quả), làm thâm tím (mình mẩy); làm cho thâm lại (hoa quả), làm méo mó (đồ đồng...); làm sứt sẹo (gỗ), tán, giã (vật gì), "
+    },
+    {
+      "title": "あかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {赤い} • - {red} , đỏ, hung hung đỏ, đỏ hoe, đẫm máu, ác liệt, cách mạng, cộng sản; cực tả, bừng bừng nổi giận, nổi xung, màu đỏ, (the reds) (từ Mỹ,nghĩa Mỹ), (số nhiều) những ngườ",
+      "detail": ""
+    },
+    {
+      "title": "あかいろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {赤色} • - {red} , đỏ, hung hung đỏ, đỏ hoe, đẫm máu, ác liệt, cách mạng, cộng sản; cực tả, bừng bừng nổi giận, nổi xung, màu đỏ, (the reds) (từ Mỹ,nghĩa Mỹ), (số nhiều) những ngườ",
+      "detail": ""
+    },
+    {
+      "title": "あかはた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {赤旗} • - {Red Flag} , cờ đỏ dùng làm biểu trưng cho sự nguy hiểm (trên đường bộ ), cờ đỏ (biểu trưng của cách mạng, chủ nghĩa cộng sản)",
+      "detail": ""
+    },
+    {
+      "title": "あき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {空き} • - {明き}",
+      "detail": "- {room} , buồng, phòng, cả phòng (những người ngồi trong phòng), (số nhiều) căn nhà ở (có nhiều phòng), chỗ, cơ hội, khả năng; duyên cớ, lý do, thay thế vào, ở vào địa vị..., hẹp "
+    },
+    {
+      "title": "あけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {朱} • - {緋}",
+      "detail": "- {scarlet} , đỏ tươi, màu đỏ tươi, quần áo màu đỏ tươi"
+    },
+    {
+      "title": "あざ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {痣} • - {黶}",
+      "detail": "- {birthmark}"
+    },
+    {
+      "title": "あしのゆび",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {足の指} • - {toe} , ngón chân, mũi (giày, dép, ủng), chân (tường), phía trước móng sắt ngựa; ổ đứng, ổ chặn, (xem) tread, chết, bỏ đời, đặt ngón chân vào, đóng mũi (giày); vá (mạng",
+      "detail": ""
+    },
+    {
+      "title": "あっさいき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {圧砕機} • - {grinder} , cối xay (cà phê...) máy nghiền, máy xát, máy xay, thợ mài, thợ xay, thợ xát, (từ lóng) người kèm học thi, học sinh học gạo, răng hàm; (số nhiều) (đau) răng,",
+      "detail": "- {crusher} , máy nghiền, máy tán, máy đập (đá), người nghiền, người tán, người đập, cú đấm búa tạ đòn trí mạng; câu trả lời đanh thép; sự kiện hùng hồn"
+    },
+    {
+      "title": "あぶない",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {危ない} • - {dangerous} , nguy hiểm; hiểm nghèo, nguy ngập, nguy cấp (bệnh), nham hiểm, lợi hại, dữ tợn",
+      "detail": "- {critical} , phê bình, phê phán, hay chỉ trích, hay chê bai; có ý kiến chống lại; khó tính, khó chiều, nguy cấp, nguy ngập, nguy kịch, (vật lý); (toán học) tới hạn, (y học) thời "
+    },
+    {
+      "title": "あぶなっかしい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {危なっかしい} • - {dangerous} , nguy hiểm; hiểm nghèo, nguy ngập, nguy cấp (bệnh), nham hiểm, lợi hại, dữ tợn",
+      "detail": "- {critical} , phê bình, phê phán, hay chỉ trích, hay chê bai; có ý kiến chống lại; khó tính, khó chiều, nguy cấp, nguy ngập, nguy kịch, (vật lý); (toán học) tới hạn, (y học) thời "
+    },
+    {
+      "title": "あみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {罔} • - {net} , lưới, mạng (tóc, nhện...), cạm, bẫy, vải màn; vải lưới, mạng lưới, bắt bằng lưới, đánh lưới, thả lưới, giăng lưới, bủa lưới ((nghĩa đen) & (nghĩa bóng)), đánh bẫy",
+      "detail": "- {醤蝦}"
+    },
+    {
+      "title": "あみもの",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {編み物} • - {編物}",
+      "detail": "- {knitting} , việc đan len, hàng len, đồ đan; hàng dệt kim"
+    },
+    {
+      "title": "あむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {編む} • - {knit} , đan (len, sợi...), ((thường) together) nối chặt, gắn chặt, thắt chặt, kết chặt, ((thường) together) liên kết chặt chẽ, ràng buộc chặt chẽ (trên cơ sở quyền lợi ",
+      "detail": "- {plait} , đường xếp nếp gấp (ở quần áo) ((cũng) pleat), bím tóc, đuôi sam; dây tết, dây bện; con cúi (bằng rơm...) ((cũng) plat), xếp nếp (quần áo) ((cũng) pleat), tết, bện ((cũn"
+    },
+    {
+      "title": "あやうい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {危うい} • - {dangerous} , nguy hiểm; hiểm nghèo, nguy ngập, nguy cấp (bệnh), nham hiểm, lợi hại, dữ tợn",
+      "detail": "- {critical} , phê bình, phê phán, hay chỉ trích, hay chê bai; có ý kiến chống lại; khó tính, khó chiều, nguy cấp, nguy ngập, nguy kịch, (vật lý); (toán học) tới hạn, (y học) thời "
+    },
+    {
+      "title": "あらあらしい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {荒々しい} • - {荒荒しい}",
+      "detail": "- {desolate} , bị tàn phá, tan hoang, đổ nát, hoang vắng, không người ở, tiêu điều, bị ruồng bỏ, bị bỏ rơi; lẻ loi, bơ vơ, cô độc, đau buồn, buồn phiền, sầu não, tàn phá, phá huỷ, "
+    },
+    {
+      "title": "あらい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {粗い} • - {coarse} , kém, tồi tàn (đồ ăn...), to cánh, to sợi, không mịn, thô, thô lỗ, lỗ mãng, thô tục, tục tĩu",
+      "detail": "- {rough} , ráp, nhám, xù xì, gồ ghề, bờm xờm, lởm chởm, dữ dội, mạnh, hung dữ, bảo tố, động (biển); xấu (thời tiết), thô, chưa gọt giũa, chưa trau chuốt, thô lỗ, sống sượng, lỗ mã"
+    },
+    {
+      "title": "いただく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {戴く} • - {頂く}",
+      "detail": "- {receive} , nhận, lĩnh, thu, tiếp, tiếp đón, tiếp đãi, kết nạp (ai vào một tổ chức), tiếp thu, tiếp nhận (một đề nghị...), (pháp lý) chứa chấp (đồ gian), chứa đựng, đỡ, chịu, bị;"
+    },
+    {
+      "title": "いたみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {痛み} • - {pain} , sự đau đớn, sự đau khổ (thể chất, tinh thần), (số nhiều) sự đau đẻ, (số nhiều) nỗi khó nhọc công sức, hình phạt, chịu thương chịu khó làm cái gì, quấy rầy ai, c",
+      "detail": "- {ache} , sự đau, sự nhức, đau, nhức, nhức nhối, (nghĩa bóng) đau đớn"
+    },
+    {
+      "title": "いちばん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一番} • - {best} , tốt nhất, hay nhất, đẹp nhất, giỏi nhất, đại bộ phận, đi thật nhanh, đi ba chân bốn cẳng, (nghĩa bóng) làm công việc mình thành thạo nhất, tốt nhất, hay nhất; h",
+      "detail": "- {first} , thứ nhất, đầu tiên; quan trọng nhất; cơ bản, trực tiếp, từ ban đầu, từ cái nhìn ban đầu, thoạt nhìn ((cũng) at first view), thoạt nhìn, (xem) blush, mới đầu, sang số 1,"
+    },
+    {
+      "title": "いっしゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一週} • - {week} , tuần lễ, tuần, những ngày làm việc trong tuần, by tuần, bốn mưi chín ngày, (thông tục) thời gian dài, tuần này tiếp đến tuần khác",
+      "detail": "- {一蹴}"
+    },
+    {
+      "title": "いっしょけんめい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一所懸命} • - {very hard}",
+      "detail": "- {with utmost effort}"
+    },
+    {
+      "title": "いつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {何時} • - {when} , khi nào, hồi nào, lúc nào, bao giờ, khi, lúc, hồi, trong khi mà, một khi mà, khi (lúc, hồi) mà, mà, khi đó, lúc đó, hồi đó; khi nào, hồi nào, bao giờ, lúc, thời",
+      "detail": "- {how soon}"
+    },
+    {
+      "title": "いのちがけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {命懸け} • - {life and death}",
+      "detail": "- {risking one's life}"
+    },
+    {
+      "title": "いのちとり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {命取り} • - {fatal} , chỗ béo bở, chỗ ngon, mỡ, chất béo, (sân khấu) vai thích hợp, vai tủ, (hoá học) chất béo,  glyxerit, (xem) chew, sự đã rồi chẳng còn làm gì được nữa, chuyện n",
+      "detail": ""
+    },
+    {
+      "title": "いろけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {色気} • - {interest in the opposite sex}",
+      "detail": "- {sex appeal} , sự hấp dẫn giới tính"
+    },
+    {
+      "title": "いんちょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {院長} • - {director} , giám đốc, người điều khiển, người chỉ huy, (sử học) quan đốc chính (hồi cách mạng Pháp), (tôn giáo) cha đạo, người đạo diễn (phim), (toán học) đường chuẩn, ",
+      "detail": ""
+    },
+    {
+      "title": "うけとめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受け止める} • - {catch} , sự bắt, sự nắm lấy; cái bắt, cái vồ, cái chộp, sự đánh cá; mẻ cá, nhiều người bị bắt, vật bị túm được; mồi ngon đáng để bẫy; món bở, cái gài, cái móc, cái t",
+      "detail": "- {stop the blow}"
+    },
+    {
+      "title": "うけとる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受け取る} • - {receive} , nhận, lĩnh, thu, tiếp, tiếp đón, tiếp đãi, kết nạp (ai vào một tổ chức), tiếp thu, tiếp nhận (một đề nghị...), (pháp lý) chứa chấp (đồ gian), chứa đựng, đỡ",
+      "detail": "- {get} , được, có được, kiếm được, lấy được, nhận được, xin được, hỏi được, tìm ra, tính ra, mua, học (thuộc lòng), mắc phải, (thông tục) ăn, bắt được (cá, thú rừng...); đem về, t"
+    },
+    {
+      "title": "うちあげる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち上げる} • - {launch} , xuồng lớn (lớn nhất trên một tàu chiến), xuồng du lịch, sự hạ thuỷ (tàu), hạ thuỷ (tàu), ném, phóng, quăng, liệng (tên lửa; lời đe doạ...); mở (cuộc tấn cô",
+      "detail": "- {shoot up}"
+    },
+    {
+      "title": "うちきず",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち傷} • - {打傷}",
+      "detail": "- {bruise} , vết thâm tím (trên người), vết thâm (trên hoa quả), làm thâm tím (mình mẩy); làm cho thâm lại (hoa quả), làm méo mó (đồ đồng...); làm sứt sẹo (gỗ), tán, giã (vật gì), "
+    },
+    {
+      "title": "うちきり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち切り} • - {end} , giới hạn, đầu, đầu mút (dây...); đuôi; đáy (thùng...) đoạn cuối, mẩu thừa, mẩu còn lại, sự kết thúc, sự kết liễu, sự chết, kết quả, mục đích, (xem) wit, hoàn t",
+      "detail": "- {close} , đóng kín, chật, chật chội; kín, bí hơi, ngột ngạt, chặt, bền, sít, khít, che đậy, bí mật, giấu giếm, kín, dè dặt, kín đáo, hà tiện, bủn xỉn, gần, thân, sát, chặt chẽ, k"
+    },
+    {
+      "title": "うちきる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち切る} • - {stop} , sự ngừng lại, sư dừng, sự đỗ lại, sự ở lại, sự lưu lại, chỗ đỗ (xe khách...), dấu chấm câu, (âm nhạc) sự ngừng để đổi giọng; sự bấm (kèn...); phím (đàn), điệu",
+      "detail": "- {abort} , sẩy thai; đẻ non ((nghĩa đen) & (nghĩa bóng)), (sinh vật học) không phát triển, thui, làm sẩy thai, phá thai"
+    },
+    {
+      "title": "うちくだく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち砕く} • - {smash} , sự vỡ ra từng mảnh; sự đập vỡ ra từng mảnh; tiếng vỡ xoảng, sự va mạnh, sự đâm mạnh vào, (thể dục,thể thao) cú đập mạnh (quần vợt), cú đấm mạnh, cú đấm thôi ",
+      "detail": "- {crush} , sự ép, sự vắt; sự nghiến, sự đè nát, đám đông, chen chúc, đám đông xô đẩy chen lấn nhau, buổi hội họp đông đúc, đòn trí mạng; (quân sự) sự tiêu diệt, sự vò nhàu, sự vò "
+    },
+    {
+      "title": "うちこわす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち壊す} • - {destroy} , phá, phá hoại, phá huỷ, tàn phá, tiêu diệt, làm mất hiệu lực, triệt phá",
+      "detail": "- {spoil} , (số nhiều) chiến lợi phẩm, lợi lộc, quyền lợi (sau khi chiến thắng),(đùa cợt) bổng lộc, lương lậu, (đánh bài) sự hoà, đất đá đào lên, đất bùn nạo vét lên, cướp phá, tướ"
+    },
+    {
+      "title": "うちだす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち出す} • - {begin} /bi'gæn/; begun /bi'gʌn/, bắt đầu, mở đầu, khởi đầu, bắt đầu nói, bắt đầu từ, bắt đầu làm (việc gì), trước hết là, đầu tiên là, (xem) world, bắt đầu tốt là làm",
+      "detail": "- {beat} , sự đập; tiếng đập, khu vực đi tuần (của cảnh sát); sự đi tuần, (thông tục) cái trội hơn hẳn, cái vượt hơn hẳn, (âm nhạc) nhịp, nhịp đánh (của người chỉ huy dàn nhạc), (v"
+    },
+    {
+      "title": "うちやぶる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち破る} • - {hit} , đòn, cú đánh trúng (đấm, bắn, ném), việc thành công; việc đạt kết quả; việc may mắn, ((thường) + at) lời chỉ trích cay độc, nhận xét gay gắt, đánh, đấm trúng, ",
+      "detail": "- {撃ち破る}"
+    },
+    {
+      "title": "うつす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {映す} • - {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thả",
+      "detail": "- {reflect} , phản chiếu, phản xạ, dội lại, phản ánh, mang lại (hành động, kết quả...), (từ hiếm,nghĩa hiếm) gập lại, suy nghĩ, ngẫm nghĩ, làm hại lây, làm xấu lây, làm mang tiếng,"
+    },
+    {
+      "title": "うらば",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {末葉} • - {杪葉}",
+      "detail": "- {end leaves}"
+    },
+    {
+      "title": "うれは",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {末葉} • - {杪葉}",
+      "detail": "- {end leaves}"
+    },
+    {
+      "title": "うわかわ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {上側} • - {upper side}",
+      "detail": "- {surface} , mặt, mặt ngoài bề mặt, (định ngữ) bề ngoài, (định ngữ) ở mặt biển, (toán học) mặt, trang trí mặt ngoài, cho nổi lên mặt nước (tàu ngầm), nổi lên mặt nước (tàu ngầm)"
+    },
+    {
+      "title": "うんこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {運行} • - {motion} , sự vận động, sự chuyển đông, sự di động, cử động, cử chỉ, dáng đi, bản kiến nghị; sự đề nghị, (y học) sự đi ngoài, sự đi ỉa, máy móc, ra hiệu, ra ý",
+      "detail": "- {revolution} , vòng, tua, (toán học); (thiên văn học) sự xoay vòng, cuộc cách mạng"
+    },
+    {
+      "title": "えいが",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {栄華} • - {glory} , danh tiếng, thanh danh; sự vinh quang, sự vẻ vang, vinh dự, vẻ huy hoàng, vẻ rực rỡ, vẻ lộng lẫy, hạnh phúc ở thiên đường, cảnh tiên, vầng hào quang (quanh đầu",
+      "detail": "- {splendour} , sự chói lọi, sự rực rỡ, sự lộng lẫy, sự huy hoàng ((từ Mỹ,nghĩa Mỹ) (cũng) splendor)"
+    },
+    {
+      "title": "えり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {襟} • - {衿}",
+      "detail": "- {neck} , cổ (người, súc vật; chai, lọ), thịt cổ (cừu), chỗ thắt lại, chỗ hẹp lại (của một cái gì), (từ lóng) tính táo tợn, tính liều lĩnh; người táo tợn, người liều lĩnh, khắc ph"
+    },
+    {
+      "title": "えんじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {臙脂} • - {rouge} , phấn hồng, sáp môi (dùng trang điểm), bột sắt oxyt (dùng để đánh bóng đồ bằng bạc), nhà cách mạng, đánh phấn hồng, tô son (môi)",
+      "detail": "- {lipstick} , son bôi môi"
+    },
+    {
+      "title": "えんしゅつか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {演出家} • - {producer} , người sản xuất, người xuất bản (sách), chủ nhiệm (phim, kịch), (kỹ thuật) máy sinh, máy phát",
+      "detail": "- {director} , giám đốc, người điều khiển, người chỉ huy, (sử học) quan đốc chính (hồi cách mạng Pháp), (tôn giáo) cha đạo, người đạo diễn (phim), (toán học) đường chuẩn, máy ngắm "
+    },
+    {
+      "title": "えんぶん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {艶文} • - {love letter}",
+      "detail": "- {艶聞}"
+    },
+    {
+      "title": "おおい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {覆い} • - {被い}",
+      "detail": "- {mantle} , áo khoác, áo choàng không tay, (nghĩa bóng) cái che phủ, cái che đậy, măng sông đèn, (giải phẫu) vỏ nâo, vỏ đại não, (động vật học) áo (của động vật thân mềm), choàng,"
+    },
+    {
+      "title": "おおいかくす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {覆い隠す} • - {mask} , mạng che mặt của phụ nữ ngày xưa; mặt nạ ((nghĩa đen) & (nghĩa bóng)), mặt nạ phòng độc, đeo mặt nạ cho, che giấu, giấu giếm, che kín, (quân sự) nguỵ trang (q",
+      "detail": "- {cover} , vỏ, vỏ bọc, cái bọc ngoài; bìa sách; phong bì, vung, nắp, lùm cây, bụi rậm, chỗ núp, chỗ trốn, chỗ trú, màn che, lốt, mặt nạ ((nghĩa bóng)), bộ đồ ăn cho một người (ở b"
+    },
+    {
+      "title": "おおう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {覆う} • - {被う}",
+      "detail": "- {cover} , vỏ, vỏ bọc, cái bọc ngoài; bìa sách; phong bì, vung, nắp, lùm cây, bụi rậm, chỗ núp, chỗ trốn, chỗ trú, màn che, lốt, mặt nạ ((nghĩa bóng)), bộ đồ ăn cho một người (ở b"
+    },
+    {
+      "title": "おおぎり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {大切り} • - {last piece on the program}",
+      "detail": "- {close} , đóng kín, chật, chật chội; kín, bí hơi, ngột ngạt, chặt, bền, sít, khít, che đậy, bí mật, giấu giếm, kín, dè dặt, kín đáo, hà tiện, bủn xỉn, gần, thân, sát, chặt chẽ, k"
+    },
+    {
+      "title": "おしつぶす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {押し潰す} • - {squash} , quả bí, (thực vật học) cây bí, sự nén, sự ép, cái dễ nén, cái dễ ép; vật bị nén, vật bị ép; thức uống chế bằng nước quả ép, khối mềm nhão, đám đông, tiếng r",
+      "detail": "- {crush} , sự ép, sự vắt; sự nghiến, sự đè nát, đám đông, chen chúc, đám đông xô đẩy chen lấn nhau, buổi hội họp đông đúc, đòn trí mạng; (quân sự) sự tiêu diệt, sự vò nhàu, sự vò "
+    },
+    {
+      "title": "おちいる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {陥る} • - {落ち入る}",
+      "detail": "- {fall} , sự rơi, sự ngã; sự rụng xuống (lá); sự rũ xuống; sự hạ, sự sụp đổ, sự suy sụp (của một đế quốc...); sự sa sút, sự mất địa vị, sự xuống thế, sự xuống dốc (của một người.."
+    },
+    {
+      "title": "おつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {乙} • - {strange} , lạ, xa lạ, không quen biết, kỳ lạ, kỳ dị, kỳ quặc, mới, chưa quen, thấy trong người khang khác, thấy choáng váng, thấy lạ, cảm thấy xa lạ, cảm thấy không được",
+      "detail": "- {quaint} , có vẻ cổ cổ là lạ; nhìn hay hay là lạ, kỳ quặc, (từ cổ,nghĩa cổ) có duyên, xinh đẹp"
+    },
+    {
+      "title": "おもやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {重役} • - {heavy responsibilities}",
+      "detail": "- {director} , giám đốc, người điều khiển, người chỉ huy, (sử học) quan đốc chính (hồi cách mạng Pháp), (tôn giáo) cha đạo, người đạo diễn (phim), (toán học) đường chuẩn, máy ngắm "
+    },
+    {
+      "title": "おわる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {終る} • - {終わる}",
+      "detail": "- {finish} , sự kết thúc, sự kết liễu; phần cuối, phần kết thúc, đoạn kết thúc, sự sang sửa, cuối cùng, sự hoàn thiện, tích chất kỹ, tính chất trau chuốt, hoàn thành, kết thúc, làm"
+    },
+    {
+      "title": "かいき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {買い気} • - {buying mood}",
+      "detail": "- {会期}"
+    },
+    {
+      "title": "かいせん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {回旋} • - {rotation} , sự quay, sự xoay vòng, sự luân phiên",
+      "detail": "- {revolution} , vòng, tua, (toán học); (thiên văn học) sự xoay vòng, cuộc cách mạng"
+    },
+    {
+      "title": "かかくかくめい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {価格革命} • - {price revolution} , (Econ) Cách mạng giá.+ Tên đặt cho dòng chảy của vàng và bạc từ các nước mới khám phá ở châu Mỹ trong các thế kỷ 15 và 16 đã làm cho giá cả tăng g",
+      "detail": ""
+    },
+    {
+      "title": "かがる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {縢がる} • - {縢る}",
+      "detail": "- {cross-stitch} , mũi chéo nhau, mũi chữ thập (khâu, thêu)"
+    },
+    {
+      "title": "かくす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {隠す} • - {hide} , da sống (chưa thuộc, mới chỉ cạo và rửa),(đùa cợt) da người, không có bất cứ một dấu vết gì, để cứu lấy tính mạng mình; cầu an bảo mạng, lột da, (thông tục) đán",
+      "detail": "- {conceal} , giấu giếm, giấu, che đậy"
+    },
+    {
+      "title": "かくまう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {匿う} • - {shelter} , chỗ che, chỗ nương tựa, chỗ ẩn, chỗ núp, hầm, lầu, chòi, phòng,  cabin (người lái), che, che chở, bảo vệ, ẩn, núp, nấp, trốn",
+      "detail": "- {shield} , cái mộc, cái khiên, tấm chắn, lưới chắn (ở máy), người che chở, vật che chở, (sinh vật học) bộ phận hình khiên, miếng độn (ở cổ áo, nách áo, cho khỏi bẩn mồ hôi...), m"
+    },
+    {
+      "title": "かくめい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {革命} • - {revolution} , vòng, tua, (toán học); (thiên văn học) sự xoay vòng, cuộc cách mạng",
+      "detail": ""
+    },
+    {
+      "title": "かくめいか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {革命家} • - {revolutionary} , cách mạng, nhà cách mạng",
+      "detail": "- {革命歌}"
+    },
+    {
+      "title": "かくれ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {隠れ} • - {hidden} , da sống (chưa thuộc, mới chỉ cạo và rửa),(đùa cợt) da người, không có bất cứ một dấu vết gì, để cứu lấy tính mạng mình; cầu an bảo mạng, lột da, (thông tục) đ",
+      "detail": "- {underground} , dưới đất, ngầm, (nghĩa bóng) kín, bí mật, dưới đất, ngầm, kín, bí mật, khoảng dưới mặt đất, xe điện ngầm,  mêtrô, (nghĩa bóng) sự kháng cự bí mật, sự chống đối ng"
+    },
+    {
+      "title": "かくれる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {隠れる} • - {hide} , da sống (chưa thuộc, mới chỉ cạo và rửa),(đùa cợt) da người, không có bất cứ một dấu vết gì, để cứu lấy tính mạng mình; cầu an bảo mạng, lột da, (thông tục) đá",
+      "detail": "- {be hidden}"
+    },
+    {
+      "title": "かけはぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {掛け接} • - {invisible mending (of clothes)}",
+      "detail": "- {掛接ぎ}"
+    },
+    {
+      "title": "かこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {火口} • - {crater} , miệng núi lửa, hố (bom, đạn đại bác...)",
+      "detail": "- {佳肴}"
+    },
+    {
+      "title": "かめん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仮面} • - {mask} , mạng che mặt của phụ nữ ngày xưa; mặt nạ ((nghĩa đen) & (nghĩa bóng)), mặt nạ phòng độc, đeo mặt nạ cho, che giấu, giấu giếm, che kín, (quân sự) nguỵ trang (quâ",
+      "detail": "- {disguise} , sự trá hình, sự cải trang, quần áo cải trang, sự giá trị; sự nguỵ trang; bề ngoài lừa dối, sự che giấu, sự che đậy, (xem) blessing, trá hình, cải trang, nguỵ trang ("
+    },
+    {
+      "title": "かわ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {皮} • - {skin} , da, bì, vỏ, da thú, bầu bằng da thú (để đựng nước, rượu...), vỏ tàu, (từ lóng) không dính dáng đến ai, không động chạm đến ai, không ảnh hưởng gì đến ai, gầy chỉ",
+      "detail": "- {hide} , da sống (chưa thuộc, mới chỉ cạo và rửa),(đùa cợt) da người, không có bất cứ một dấu vết gì, để cứu lấy tính mạng mình; cầu an bảo mạng, lột da, (thông tục) đánh đòn, (s"
+    },
+    {
+      "title": "かわをはぐ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {皮をはぐ} • - {skin} , da, bì, vỏ, da thú, bầu bằng da thú (để đựng nước, rượu...), vỏ tàu, (từ lóng) không dính dáng đến ai, không động chạm đến ai, không ảnh hưởng gì đến ai, gầy ",
+      "detail": ""
+    },
+    {
+      "title": "がんきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {元金} • - {capital} , thủ đô, thủ phủ, chữ viết hoa, tiền vốn, tư bản, (kiến trúc) đầu cột, kiếm lợi ở, kiếm chác ở, lợi dụng, quan hệ đến sinh mạng; tử hình, chính, ở đầu, ở trên",
+      "detail": "- {principal} , chính, chủ yếu, (ngôn ngữ học) chính, người đứng đầu, giám đốc, hiệu trưởng, chủ, chủ mướn, chủ thuê, người uỷ nhiệm, người đọ súng (đọ gươm) tay đôi, thủ phạm chín"
+    },
+    {
+      "title": "かんじん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {寛仁} • - {magnanimous} , hào hiệp, cao thượng",
+      "detail": "- {勧進}"
+    },
+    {
+      "title": "かんちょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {管長} • - {superintendent priest}",
+      "detail": "- {chief abbot}"
+    },
+    {
+      "title": "がんぽん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {元本} • - {principal (invest.)}",
+      "detail": "- {capital} , thủ đô, thủ phủ, chữ viết hoa, tiền vốn, tư bản, (kiến trúc) đầu cột, kiếm lợi ở, kiếm chác ở, lợi dụng, quan hệ đến sinh mạng; tử hình, chính, ở đầu, ở trên đầu, ở t"
+    },
+    {
+      "title": "かんよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {寛容} • - {forbearance} , sự nhịn (không làm), tính chịu đựng, tính kiên nhẫn, (tục ngữ) hoãn không phải là thoát nợ",
+      "detail": "- {tolerance} , lòng khoan dung; sự tha thứ, sự kiên nhẫn, sự chịu đựng; sức chịu đựng, (y học) sự chịu được thuốc"
+    },
+    {
+      "title": "かんらく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {歓楽} • - {pleasure} , niềm vui thích, điều thích thú, điều thú vị, điều vui thú, điều khoái trá, khoái lạc, hoan lạc; sự ăn chơi truỵ lạc, ý muốn, ý thích, làm vui lòng, làm vui ",
+      "detail": "- {merriment} , sự vui vẻ, sự hớn hở; sự vui chơi"
+    },
+    {
+      "title": "きず",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {瑕} • - {粗}",
+      "detail": "- {defect} , thiếu sót, sai sót, nhược điểm; tật xấu, khuyết điểm, (vật lý) sự hụt; độ hụt, (toán học) số khuyết, góc khuyết, đào ngũ; bỏ đi theo địch; bỏ đảng; (tôn giáo) bỏ đạo, "
+    },
+    {
+      "title": "きっする",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {喫する} • - {take} , sự cầm, sự nắm, sự lấy, chầu, mẻ (số lượng săn được, câu được, bắt được), tiền thu (trong buổi hoà nhạc, diễn kịch), (điện ảnh) cảnh quay (vào phim), cầm, nắm,",
+      "detail": "- {drink} , đồ uống, thức uống, rượu mạnh ((cũng) strong drink), hớp, ngụm; cốc, ly (rượu, nước giải khát), thói rượu chè, thói nghiện rượu, (hàng không),  (từ lóng) biển, uống (rư"
+    },
+    {
+      "title": "じどうデータしょり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {自動データ処理} • - {automatic datprocessing}",
+      "detail": "- {ADP} , truy cập dữ liệu tự động (automatic  data  proccessing)"
+    },
+    {
+      "title": "ビデオテックス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {videotex} , cũng videotext, hệ thống thông tin điện tử đặc biệt telex (hoặc hệ hiển thị dữ liệu)",
+      "detail": ""
+    },
+    {
+      "title": "自動データ処理",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {じどうデータしょり} • - {automatic datprocessing}",
+      "detail": "- {ADP} , truy cập dữ liệu tự động (automatic  data  proccessing)"
+    },
+    {
+      "title": "あぶくぜに",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {泡銭} • - {easy money} , (Econ) Tiền dễ vay.+ Tình trạng chung của việc vay tiền dễ dàng và rẻ trong hệ thống tài chính.",
+      "detail": ""
+    },
+    {
+      "title": "あまつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {天} • - {heavenly} , (thuộc) trời; ở trên trời, ở thiên đường, (thông tục) tuyệt trần, siêu phàm",
+      "detail": "- {imperial} , (thuộc) hoàng đế, (thuộc) đế quốc, có toàn quyền; có uy quyền lớn, uy nghi, oai vệ, đường bệ; lộng lẫy, tráng lệ, nguy nga, (từ Mỹ,nghĩa Mỹ) hống hách, (thuộc) hệ th"
+    },
+    {
+      "title": "いたしかた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {致し方} • - {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm",
+      "detail": "- {method} , phương pháp, cách thức, thứ tự; hệ thống,(đùa cợt) cứ bán cái điên của nó đi mà ăn"
+    },
+    {
+      "title": "いちりん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一輪} • - {one flower}",
+      "detail": "- {wheel} , bánh (xe) ((nghĩa đen) & (nghĩa bóng)), (số nhiều) hệ thống bánh xe (của máy...), xe hình (để buộc tội nhân vào mà đánh), (kỹ thuật) bàn quay (của người làm đồ gốm), bá"
+    },
+    {
+      "title": "いっかん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一巻} • - {one volume}",
+      "detail": "- {一環}"
+    },
+    {
+      "title": "いったいか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一体化} • - {unification} , sự thống nhất, sự hợp nhất",
+      "detail": "- {integration} , sự hợp lại thành một hệ thống thống nhất, sự bổ sung thành một thể thống nhất, sự hợp nhất, sự hoà hợp với môi trường, (toán học) phép tích phân; sự tích phân, (t"
+    },
+    {
+      "title": "いって",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一手} • - {move (in game)}",
+      "detail": "- {method} , phương pháp, cách thức, thứ tự; hệ thống,(đùa cợt) cứ bán cái điên của nó đi mà ăn"
+    },
+    {
+      "title": "うちたてる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち立てる} • - {establish} , lập, thành lập, thiết lập, kiến lập, đặt (ai vào một địa vị...), chứng minh, xác minh (sự kiện...), đem vào, đưa vào (thói quen, tín ngưỡng...), chính t",
+      "detail": "- {formulate} , làm thành công thức; đưa vào một công thức, trình bày rõ ràng chính xác, phát biểu có hệ thống (ý kiến...)"
+    },
+    {
+      "title": "うちゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {宇宙} • - {universe} , vũ trụ, vạn vật; thế giới, thiên hạ, thế gian",
+      "detail": "- {cosmos} , vũ trụ, sự trật tự, sự hài hoà, hệ thống hài hoà (tư tưởng...), (thực vật học) cúc vạn thọ tây"
+    },
+    {
+      "title": "うれくち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {売れ口} • - {outlet} , chỗ thoát ra, lối ra; (nghĩa bóng) phương tiện thoả mãn... (chí hướng...), cửa sông (ra biển, vào hồ...), dòng sông, dòng nước (chảy từ hồ...), (thương nghiệ",
+      "detail": "- {market} , chợ, thị trường, nơi tiêu thụ; khách hàng, giá thị trường; tình hình thị trường, làm hỏng việc, làm lỡ việc; hỏng kế hoạch, tính sai, bán rẻ danh dự, bán ở chợ, bán ở "
+    },
+    {
+      "title": "おうじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {王子} • - {prince} , hoàng tử; hoàng thân; ông hoàng, tay cự phách, chúa trùm, xa tăng, Chúa Giê,xu, (xem) regent, (xem) royal, cái đã mất phần quan trọng, cái đã mất bản chất",
+      "detail": "- {皇子}"
+    },
+    {
+      "title": "おんいんがく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {音韻学} • - {phonetics} , ngữ âm học",
+      "detail": "- {phonology} , (ngôn ngữ học) âm vị học, hệ thống âm vị (của một ngôn ngữ)"
+    },
+    {
+      "title": "おんいんろん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {音韻論} • - {phonemics} , (từ Mỹ,nghĩa Mỹ) âm vị học",
+      "detail": "- {phonology} , (ngôn ngữ học) âm vị học, hệ thống âm vị (của một ngôn ngữ)"
+    },
+    {
+      "title": "かいそう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {廻送} • - {forwarding}",
+      "detail": "- {海草}"
+    },
+    {
+      "title": "かかくきこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {価格機構} • - {price mechanism} , (Econ) Cơ chế giá.+ Được dùng liên quan đến hệ thống thị trường tự do và cách thức mà giá hành động như những tín hiệu tự động phối hợp hành động c",
+      "detail": ""
+    },
+    {
+      "title": "かがくてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {科学的} • - {scientific} , khoa học; có hệ thống; chính xác, có kỹ thuật",
+      "detail": "- {化学的}"
+    },
+    {
+      "title": "かくいつてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {画一的} • - {uniform} , đồng dạng, cùng một kiểu, giống nhau, không thay đổi, không biến hoá, đều, đồng phục; (quân) quân phục, (quân sự) mặc quân phục",
+      "detail": "- {standard} , cờ hiệu, cờ (đen & bóng), (thực vật học) cánh cờ (của hoa đậu...), tiêu chuẩn, chuẩn, mẫu, trình độ, mức, chất lượng trung bình, lớp học (ở các trường cấp hai); hạng"
+    },
+    {
+      "title": "かくさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {画策} • - {劃策}",
+      "detail": "- {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm, vẻ bản "
+    },
+    {
+      "title": "かぜい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {寡勢} • - {small military force}",
+      "detail": "- {numerically inferior force}"
+    },
+    {
+      "title": "かだい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {花台} • - {stand for flower vase}",
+      "detail": "- {歌題}"
+    },
+    {
+      "title": "かへい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {花柄} • - {flower pattern}",
+      "detail": "- {寡兵}"
+    },
+    {
+      "title": "かみこなす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {噛み熟す} • - {chew} , sự nhai, sự nhai thuốc lá; mồi thuốc lá (để) nhai, nhai, ngẫm nghĩ, nghiền ngẫm nghĩ tới nghĩ lui, (xem) bite, (xem) cud, (từ lóng) lải nhải ca cẩm, làu nhàu,",
+      "detail": "- {digest} , sách tóm tắt (chủ yếu là luật), tập san văn học, tập san thời sự[di'dʤest], phân loại, sắp đặt có hệ thống; tóm tắt có hệ thống, suy nghĩ kỹ càng, sắp xếp trong óc, ti"
+    },
+    {
+      "title": "かみしめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {噛締める} • - {chew thoroughly}",
+      "detail": "- {reflect upon}"
+    },
+    {
+      "title": "かわせかんり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {為替管理} • - {exchange control} , (Econ) Quản lý ngoại hối.+ Là một hệ thống mà nhà nước sử dụng để kiểm soát các giao dịch bằng ngoại tệ và vàng.",
+      "detail": ""
+    },
+    {
+      "title": "かんさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {奸策} • - {shrewd (dirty) trick}",
+      "detail": "- {sinister scheme (design)}"
+    },
+    {
+      "title": "きかく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {企画} • - {planning} , sự lập kế hoạch (cho cái gì), sự quy hoạch thành phố",
+      "detail": "- {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thảo kế hoạc"
+    },
+    {
+      "title": "きく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {起句} • - {opening line}",
+      "detail": "- {opening line of (Chinese) poem}"
+    },
+    {
+      "title": "きじく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {機軸} • - {axis} , trục, (vật lý) tia xuyên, (chính trị) trục Béc,lin,  Rô,ma,  Tô,ki,ô (khối liên minh), (định ngữ) (thuộc) trục Béc,lin,  Rô,ma,  Tô,ki,ô, (động vật học) hươu sa",
+      "detail": "- {axle} , (kỹ thuật) trục xe"
+    },
+    {
+      "title": "きしつてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {器質的} • - {organic} , (thuộc) cơ quan, có cơ quan, có tổ chức, (hoá học),  (y học) hữu cơ, (pháp lý) cơ bản, có kết cấu, có hệ thống, có phối hợp, hữu cơ",
+      "detail": ""
+    },
+    {
+      "title": "きじゅん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {基準} • - {規準}",
+      "detail": "- {standard} , cờ hiệu, cờ (đen & bóng), (thực vật học) cánh cờ (của hoa đậu...), tiêu chuẩn, chuẩn, mẫu, trình độ, mức, chất lượng trung bình, lớp học (ở các trường cấp hai); hạng"
+    },
+    {
+      "title": "きそくただしい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規則正しい} • - {regular} , đều đều, không thay đổi; thường lệ, cân đối, đều, đều đặn, trong biên chế, chuyên nghiệp, chính quy, hợp thức; (ngôn ngữ học) có (theo đúng) quy tắc, quy ",
+      "detail": "- {systematic} , có hệ thống, có phương pháp"
+    },
+    {
+      "title": "きそくてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規則的} • - {systematic} , có hệ thống, có phương pháp",
+      "detail": "- {regular} , đều đều, không thay đổi; thường lệ, cân đối, đều, đều đặn, trong biên chế, chuyên nghiệp, chính quy, hợp thức; (ngôn ngữ học) có (theo đúng) quy tắc, quy củ, đúng mực"
+    },
+    {
+      "title": "きと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {企図} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm",
+      "detail": "- {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thảo kế hoạc"
+    },
+    {
+      "title": "きはん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {軌範} • - {規範}",
+      "detail": "- {model} , kiểu, mẫu, mô hình, (nghĩa bóng) người làm gương, người gương mẫu, (thông tục) người giống hệt; vật giống hệt, người làm kiểu, vật làm kiểu (để vẽ, nặn tượng), người đà"
+    },
+    {
+      "title": "きぼ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規模} • - {scale} , vảy (cá, rắn, cánh sâu bọ), (thực vật học) vảy bắc, vảy, vật hình vảy, lớp gỉ (trên sắt), cáu cặn; bựa (răng), đánh vảy, lột vảy, cạo lớp gỉ, cạo cáu, cạo bựa,",
+      "detail": "- {scope} , phạm vi, tầm xa (kiến thức); dịp; nơi phát huy, (hàng hải) chiều dài dây neo (khi tàu bỏ neo), (quân sự) tầm tên lửa, (từ hiếm,nghĩa hiếm) mục tiêu, mục đích, ý định"
+    },
+    {
+      "title": "きほん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {基本} • - {foundation} , sự thành lập, sự sáng lập, sự thiết lập, tổ chức (học viện, nhà thương... do một quỹ tư cấp tiền), nền móng, căn cứ, cơ sở, nền tảng",
+      "detail": "- {basis} /'beisi:z/, nền tảng, cơ sở, căn cứ (quân sự)"
+    },
+    {
+      "title": "きほんてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {基本的} • - {fundamental} , cơ bản, cơ sở, chủ yếu, (âm nhạc) gốc, quy tắc cơ bản; nguyên tắc cơ bản, (âm nhạc) nốt gốc",
+      "detail": "- {standard} , cờ hiệu, cờ (đen & bóng), (thực vật học) cánh cờ (của hoa đậu...), tiêu chuẩn, chuẩn, mẫu, trình độ, mức, chất lượng trung bình, lớp học (ở các trường cấp hai); hạng"
+    },
+    {
+      "title": "ぎんこうシステム",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {銀行システム} • - {banking system} , (Tech) hệ thống ngân hàng",
+      "detail": ""
+    },
+    {
+      "title": "ぎんほんい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {銀本位} • - {silver standard} , bản vị bạc (hệ thống tiền tệ)",
+      "detail": ""
+    },
+    {
+      "title": "くそく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {矩則} • - {standard} , cờ hiệu, cờ (đen & bóng), (thực vật học) cánh cờ (của hoa đậu...), tiêu chuẩn, chuẩn, mẫu, trình độ, mức, chất lượng trung bình, lớp học (ở các trường cấp h",
+      "detail": "- {rule} , phép tắc, quy tắc, nguyên tắc; quy luật; điều lệ, luật lệ, thói quen, lệ thường, quyền lực, sự thống trị, thước (có) chia độ (của thợ mộc), (pháp lý) quyết định của toà "
+    },
+    {
+      "title": "ぐちゃぐちゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {pulpy} , mềm nhão, có nhiều cơm, có nhiều thịt (trái cây) • - {soppy} , ẩm ướt; đẫm nước, sũng nước, (thông tục) yếu ớt, ướt át, sướt mướt (tình cảm)",
+      "detail": "- {sloppy} , ướt át, lõng bõng, đầy nước, có nhiều vũng nước (đường sá), ướt bẩn, có nước bẩn (sân nhà, mặt bàn...), không có hệ thống; tuỳ tiện, luộm thuộm, không đến nơi đến chốn"
+    },
+    {
+      "title": "くふう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {工夫} • - {device} , phương sách, phương kế; chước mưu, vật sáng chế ra (để dùng vào mục đích gì); thiết bị, dụng cụ, máy móc, hình vẽ; hình trang trí; hình tương trưng, châm ngôn",
+      "detail": "- {scheme} , sự sắp xếp theo hệ thống, sự phối hợp, kế hoạch; âm mưu; mưu đồ; ý đồ, lược đồ, giản đồ, sơ đồ, vạch kế hoạch (làm gì); có kế hoạch thực hiện (điều gì), âm mưu, mưu đồ"
+    },
+    {
+      "title": "くらいどる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {位取る} • - {scale} , vảy (cá, rắn, cánh sâu bọ), (thực vật học) vảy bắc, vảy, vật hình vảy, lớp gỉ (trên sắt), cáu cặn; bựa (răng), đánh vảy, lột vảy, cạo lớp gỉ, cạo cáu, cạo bựa",
+      "detail": ""
+    },
+    {
+      "title": "くるま",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {俥} • - {rickshaw} , xe kéo, xe tay",
+      "detail": "- {jinrikisha} , xe tay, xe kéo"
+    },
+    {
+      "title": "けい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {桂} • - {knight (shogi)}",
+      "detail": "- {軽}"
+    },
+    {
+      "title": "けいかく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計画} • - {plan} , sơ đồ, đồ án (nhà...), bản đồ thành phố, bản đồ, mặt phẳng (luật xa gần), dàn bài, dàn ý (bài luận văn...), kế hoạch; dự kiến, dự định, cách tiến hành, cách làm",
+      "detail": "- {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thảo kế hoạc"
+    },
+    {
+      "title": "けいかくてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計画的} • - {systematic} , có hệ thống, có phương pháp",
+      "detail": ""
+    },
+    {
+      "title": "けいじばんシステム",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {掲示板システム} • - {bulletin board system (BBS)} , (Tech) hệ thống bảng công báo",
+      "detail": ""
+    },
+    {
+      "title": "けいせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経世} • - {administration} , sự trông nom, sự quản lý; sự cai quản, sự cai trị, chính phủ, chính quyền, sự thi hành; việc áp dụng, sự cho uống (thuốc), sự làm lễ (tuyên thệ); sự c",
+      "detail": "- {government} , sự cai trị, sự thống trị, chính phủ, nội các, chính quyền, chính thể, bang; tỉnh (địa hạt dưới quyền cai trị của một viên thống đốc hoặc thủ hiến), sự cai quản, sự"
+    },
+    {
+      "title": "けいとう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {傾倒} • - {admiration} , sự ngắm nhìn một cách vui thích, sự khâm phục, sự thán phục, sự cảm phục, sự hâm mộ, sự ngưỡng mộ; sự ca tụng, người được khâm phục, người được hâm mộ, ng",
+      "detail": "- {adoration} , sự kính yêu, sự quý mến, sự mê thích, sự hết sức yêu chuộng, sự yêu thiết tha, (thơ ca) sự tôn sùng, sự sùng bái, sự tôn thờ"
+    },
+    {
+      "title": "けいとうてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {系統的} • - {systematic} , có hệ thống, có phương pháp",
+      "detail": ""
+    },
+    {
+      "title": "けいりょうき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計量器} • - {meter} , cái đo; cái đòng hồ đo; người đo ((thường) trong từ ghép), (từ Mỹ,nghĩa Mỹ) (như) metre",
+      "detail": "- {gauge} , máy đo (sức gió, chiều cao của thuỷ triều, lượng nước mưa...), cái đo cỡ (dây...), loại, kiểu, cỡ, tầm, quy mô, khả năng, khoảng cách đường ray, tiêu chuẩn đánh giá, ph"
+    },
+    {
+      "title": "けいれつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {系列} • - {series} , loạt, dãy, chuỗi, đợt, (địa lý,địa chất) thống, hệ (địa tầng), (hoá học) nhóm cùng gốc, (toán học) cấp số; chuỗi, (động vật học) nhóm",
+      "detail": "- {system} , hệ thống; chế độ, phương pháp, (the system) cơ thể, hệ thống phân loại; sự phân loại"
+    },
+    {
+      "title": "けいれつか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {系列化} • - {putting in order}",
+      "detail": "- {systemize} , hệ thống hoá, sắp xếp theo hệ thống"
+    },
+    {
+      "title": "げすい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下水} • - {drainage} , sự rút nước, sự tháo nước, sự tiêu nước, hệ thống thoát nước, hệ thống cống rãnh, hệ thống mương máng, (y học) sự dẫn lưu, nước thoát đi (qua cống rãnh...);",
+      "detail": "- {sewage} , nước cống, rác cống, bón tưới bằng nước cống; bón bằng rác cống"
+    },
+    {
+      "title": "けた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {桁} • - {column} , cột, trụ ((nghĩa đen) & (nghĩa bóng)), hàng dọc; đội hình hàng dọc (đơn vị bộ đội, tàu chiến), cột; mục (báo), (xem) agony, bọn cộng tác với địch (ở một nước đ",
+      "detail": "- {beam} , (kiến trúc) xà, rầm, đòn, cán (cân); bắp (cây); trục cuốn chỉ (máy dệt); gạc chính (sừng hươu), (kỹ thuật) đòn cân bằng; con lắc, (hàng hải) sườn ngang của sàn tàu; sống"
+    },
+    {
+      "title": "けっせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {血清} • - {serum} /'serə/,  serums /'siərəmz/, huyết thanh, nước sữa",
+      "detail": "- {結成}"
+    },
+    {
+      "title": "けんぼう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {権謀} • - {scheme} , sự sắp xếp theo hệ thống, sự phối hợp, kế hoạch; âm mưu; mưu đồ; ý đồ, lược đồ, giản đồ, sơ đồ, vạch kế hoạch (làm gì); có kế hoạch thực hiện (điều gì), âm mư",
+      "detail": "- {stratagem} , mưu, mưu mẹo"
+    },
+    {
+      "title": "こうき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {校旗} • - {school flag}",
+      "detail": "- {興起}"
+    },
+    {
+      "title": "こうぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {広義} • - {wide sense}",
+      "detail": "- {broader application}"
+    },
+    {
+      "title": "こうせん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {交戦} • - {war} , chiến tranh, đấu tranh, (định ngữ) chiến tranh, (+ down) lấy chiến tranh để khuất phục, (nghĩa bóng) đấu tranh, chống lại, đối chọi, mâu thuẫn, (từ cổ,nghĩa cổ) ",
+      "detail": "- {battle} , trận đánh; cuộc chiến đấu, chiến thuật, trận loạn đả, đánh hộ cho người nào hưởng; làm cỗ sẵn cho ai, trận thắng do tài chỉ huy, trận đánh do đánh giỏi và dũng cảm, ch"
+    },
+    {
+      "title": "こっかく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {骨骼} • - {physique} , cơ thể vóc người, dạng người",
+      "detail": "- {frame} , cấu trúc, cơ cấu; hệ thống, thứ tự, trạng thái, khung (ảnh, cửa, xe...), sườn (tàu, nhà...), thân hình, tầm vóc, ảnh (trong một loại ảnh truyền hình), lồng kính (che câ"
+    },
+    {
+      "title": "こなす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {熟す} • - {break pieces}",
+      "detail": "- {digest} , sách tóm tắt (chủ yếu là luật), tập san văn học, tập san thời sự[di'dʤest], phân loại, sắp đặt có hệ thống; tóm tắt có hệ thống, suy nghĩ kỹ càng, sắp xếp trong óc, ti"
+    },
+    {
+      "title": "こんたん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {魂胆} • - {soul} , linh hồn, tâm hồn, tâm trí, linh hồn, cột trụ, vĩ nhân, hồn, sức sống, sức truyền cảm, người, dân",
+      "detail": "- {ulterior motive}"
+    },
+    {
+      "title": "さくせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {削井} • - {well drilling}",
+      "detail": "- {鑿井}"
+    },
+    {
+      "title": "さくりゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {策略} • - {scheme} , sự sắp xếp theo hệ thống, sự phối hợp, kế hoạch; âm mưu; mưu đồ; ý đồ, lược đồ, giản đồ, sơ đồ, vạch kế hoạch (làm gì); có kế hoạch thực hiện (điều gì), âm mư",
+      "detail": "- {tactic} , cách; chước; thủ đoạn, mưu kế, mẹo (phương tiện để thực hiện cái gì)"
+    },
+    {
+      "title": "さばけぐち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {捌け口} • - {market} , chợ, thị trường, nơi tiêu thụ; khách hàng, giá thị trường; tình hình thị trường, làm hỏng việc, làm lỡ việc; hỏng kế hoạch, tính sai, bán rẻ danh dự, bán ở c",
+      "detail": "- {outlet} , chỗ thoát ra, lối ra; (nghĩa bóng) phương tiện thoả mãn... (chí hướng...), cửa sông (ra biển, vào hồ...), dòng sông, dòng nước (chảy từ hồ...), (thương nghiệp) thị trư"
+    },
+    {
+      "title": "さんまん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {散漫} • - {vague} , mơ hồ, lờ mờ, mập mờ, lơ đãng (cái nhìn...)",
+      "detail": "- {desultory} , rời rạc, không mạch lạc, không hệ thống; lung tung, linh tinh"
+    },
+    {
+      "title": "しかた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仕方} • - {仕形}",
+      "detail": "- {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm vi, thẩm "
+    },
+    {
+      "title": "しくち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仕口} • - {method} , phương pháp, cách thức, thứ tự; hệ thống,(đùa cợt) cứ bán cái điên của nó đi mà ăn",
+      "detail": "- {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm vi, thẩm "
+    },
+    {
+      "title": "じじょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {自助} • - {self-help} , sự tự lực",
+      "detail": "- {自叙}"
+    },
+    {
+      "title": "しじょうけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {市場経済} • - {market economics}",
+      "detail": "- {market economy} , (Econ) Nền kinh tế thị trường+ Là một hệ thống kinh tế trong đó các quyết định về việc phân bổ nguồn lực và sản xuất được diễn ra trên cơ sở các mức giá được x"
+    },
+    {
+      "title": "しつらえる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {設える} • - {provide} , ((thường) + for,  against) chuẩn bị đầy đủ, dự phòng, ((thường) + for) cung cấp, chu cấp, lo cho cái ăn cái mặc cho; lo liệu cho, ((thường) + with,  for,  t",
+      "detail": "- {arrange} , sắp xếp, sắp đặt, sửa soạn, thu xếp; chuẩn bị, dàn xếp, hoà giải (một cuộc cãi nhau...), cải biên, soạn lại, (toán học) chỉnh hợp, (kỹ thuật) lắp ráp, (quân sự) sắp x"
+    },
+    {
+      "title": "しゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {杓} • - {ladle} , cái môi (để múc), múc bằng môi",
+      "detail": "- {dipper} , người nhúng, người ngân, người dìm, tín đồ giáo phái chỉ rửa tội người lớn, chim hét nước, chim xinclut, (từ Mỹ,nghĩa Mỹ) cái môi (để múc), (thiên văn học) chòm sao Gấ"
+    },
+    {
+      "title": "しゃくど",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {尺度} • - {linear measure}",
+      "detail": "- {scale} , vảy (cá, rắn, cánh sâu bọ), (thực vật học) vảy bắc, vảy, vật hình vảy, lớp gỉ (trên sắt), cáu cặn; bựa (răng), đánh vảy, lột vảy, cạo lớp gỉ, cạo cáu, cạo bựa, tróc vảy"
+    },
+    {
+      "title": "しゃたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {車体} • - {body (of car)}",
+      "detail": "- {frame} , cấu trúc, cơ cấu; hệ thống, thứ tự, trạng thái, khung (ảnh, cửa, xe...), sườn (tàu, nhà...), thân hình, tầm vóc, ảnh (trong một loại ảnh truyền hình), lồng kính (che câ"
+    },
+    {
+      "title": "しゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {周} • - {circuit} , chu vi, đường vòng quanh, sự đi vòng quanh, cuộc kinh lý, cuộc tuần du, cuộc tuần tra (của các quan toà để xét xử); địa phận đi kinh lý, (vật lý) mạch, (thể d",
+      "detail": "- {lap} , vạt áo, vạt váy, lòng, dái tai, thung (chỗ trũng giữa hai quả đồi), may mắn, có trời biết, trong cảnh xa hoa, vật phủ (lên một vật khác), vòng dây, vòng chỉ (quấn vào một"
+    },
+    {
+      "title": "しゅうぜい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {収税} • - {tax collection}",
+      "detail": "- {taxation} , sự đánh thuế, hệ thống thuế, thuế, tiền thuế thu được, (pháp lý) sự định chi phí kiện tụng"
+    },
+    {
+      "title": "きみつせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {機密性} • - {confidentiality} , (Tech) bí mật, cơ mật; bảo mật",
+      "detail": ""
+    },
+    {
+      "title": "機密性",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {きみつせい} • - {confidentiality} , (Tech) bí mật, cơ mật; bảo mật",
+      "detail": ""
+    },
+    {
+      "title": "うp主",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (từ lóng Internet) Người tải lên. • (Nguồn: Wiktionary Tiếng Việt — CC BY-SA 4.0)",
+      "detail": ""
+    },
+    {
+      "title": "アイキャン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet Corporation for Assigned Names and Numbers (ICANN)}",
+      "detail": ""
+    },
+    {
+      "title": "インターネット",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {the Internet}",
+      "detail": ""
+    },
+    {
+      "title": "インターネットカフェ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet cafe} • - {cybercafe}",
+      "detail": ""
+    },
+    {
+      "title": "インターネットラジオ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet radio}",
+      "detail": ""
+    },
+    {
+      "title": "インターネットワーク",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {internetwork}",
+      "detail": ""
+    },
+    {
+      "title": "インターネット接続",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {インターネットせつぞく} • - {Internet connection}",
+      "detail": ""
+    },
+    {
+      "title": "インターネット放送",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {インターネットほうそう} • - {Webcast}",
+      "detail": "- {Internet broadcast}"
+    },
+    {
+      "title": "ネットビジネス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet business}",
+      "detail": ""
+    },
+    {
+      "title": "プロバイダー",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet service provider (ISP)}",
+      "detail": ""
+    },
+    {
+      "title": "ポータルサイト",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Internet portal}",
+      "detail": ""
+    },
+    {
+      "title": "リョナ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "[noun] (từ lóng Internet) Kiểu sùng bái tình dục đối với các cảnh nhân vật nữ chịu đựng sự lạm dụng về thể chất hoặc tâm lý từ kẻ tấn công. • (Nguồn: Wiktionary Tiếng Việt — CC BY-",
+      "detail": ""
+    },
+    {
+      "title": "公衆送信権",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {こうしゅうそうしんけん} • - {public transmission rights (e.g. putting copyrightable material on the Internet)}",
+      "detail": ""
+    },
+    {
+      "title": "あてはめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {当てはめる} • - {当て嵌める}",
+      "detail": "- {apply} , gắn vào, áp vào, ghép vào, đính vào, đắp vào, tra vào, dùng ứng dụng, dùng áp dụng, chăm chú, chuyên tâm, xin, thỉnh cầu, có thể áp dụng vào, thích ứng với, hợp với, ap"
+    },
+    {
+      "title": "うんよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {運用} • - {making use of}",
+      "detail": "- {application} , sự gắn vào, sự áp vào, sự ghép vào, sự đính vào, sự đắp vào, sự tra vào ((cũng) appliance), vật gắn, vật áp, vật ghép, vật đính, vật đắp, vật tra, sự dùng, sự áp "
     }
   ]
 }

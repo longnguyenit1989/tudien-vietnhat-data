@@ -3,7 +3,7 @@
   "category": "Chuyên ngành",
   "title": "Tiếng Nhật Xuất nhập khẩu & Văn phòng",
   "subtitle": "Thuật ngữ thương mại, chứng từ hải quan, hợp đồng, email công sở",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "source": "Biên soạn gốc kết hợp trích lọc Kinh tế – Xuất nhập khẩu từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)",
   "items": [
     {
       "title": "貿易",
@@ -136,6 +136,2274 @@
       "reading": "アポイント",
       "subtitle": "Lịch hẹn gặp khách hàng",
       "detail": "来週訪問のアポイントを取りました。"
+    },
+    {
+      "title": "あさましい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {浅ましい} • - {wretched} , khốn khổ, cùng khổ; bất hạnh, xấu, tồi, đáng chê, thảm hại, quá tệ",
+      "detail": "- {miserable} , cực khổ, khốn khổ, khổ sở, cùng khổ; đáng thương, tồi tàn, nghèo nàn"
+    },
+    {
+      "title": "あって",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {当て} • - {当って}",
+      "detail": "- {object} , đồ vật, vật thể, đối tượng; (triết học) khách thể, mục tiêu, mục đích, người đáng thương, người lố lăng, vật đáng khinh, vật lố lăng, (ngôn ngữ học) bổ ngữ, không thàn"
+    },
+    {
+      "title": "あて",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {宛} • - {宛て}",
+      "detail": "- {addressed to}"
+    },
+    {
+      "title": "あてごと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {当て事} • - {hopes}",
+      "detail": "- {expectations} , (Econ) Kỳ vọng; dự tính.+ Là các quan điểm hay sự tin tưởng vào các giá trị tương lai của các biến số kinh tế."
+    },
+    {
+      "title": "いっちしすう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一致指数} • - {coincident indicator} , (Econ) Chỉ số báo trùng hợp.+ Một dãy số liệu kinh tế biến động theo cùng chu kỳ kinh doanh, nghĩa là tăng lên cùng một lúc với giai đoạn tăng",
+      "detail": ""
+    },
+    {
+      "title": "いにん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {委任} • - {charge} , vật mang, vật chở, vật gánh; gánh nặng ((nghĩa đen) & (nghĩa bóng)), số đạn nạp, số thuốc nạp (vào súng); điện tích (nạp vào ắc quy); sự nạp điện, sự tích điệ",
+      "detail": "- {trust} , sự tín nhiệm, lòng tin, sự tin cậy, niềm hy vọng, kỳ vọng, sự tin tưởng, sự trông mong, sự giao phó, sự phó thác, sự uỷ thác, trách nhiệm, (thương nghiệp) sự mua chịu, "
+    },
+    {
+      "title": "いやしい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {卑しい} • - {greedy} , tham ăn, háu ăn, tham lam, hám, thèm khát, thiết tha",
+      "detail": "- {vulgar} , thông thường, thường, thông tục, thô bỉ, thô tục, kỷ nguyên Cơ đốc, tiếng nói dân tộc (đối lại với tiếng La tinh), the vulgar quần chúng, thường dân"
+    },
+    {
+      "title": "いらい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {以来} • - {since} , từ lâu; từ đó, trước đây, từ, từ khi, từ khi, từ lúc, vì, vì lẽ rằng, bởi chưng",
+      "detail": "- {henceforth} , từ nay trở đi, từ nay về sau"
+    },
+    {
+      "title": "おとく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {お徳} • - {economical} , tiết kiệm, kinh tế",
+      "detail": ""
+    },
+    {
+      "title": "お徳",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おとく} • - {economical} , tiết kiệm, kinh tế",
+      "detail": ""
+    },
+    {
+      "title": "かいき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {買い気} • - {buying mood}",
+      "detail": "- {会期}"
+    },
+    {
+      "title": "かいしゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {改宗} • - {conversion} , (Tech) đổi, chuyển hoán/đổi, biến đổi",
+      "detail": "- {会衆}"
+    },
+    {
+      "title": "かいしゅうきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {回収金} • - {recovery} , sự lấy lại được, sự tìm lại được (vật đã mất...), sự đòi lại được (món nợ...), sự bình phục, sự khỏi bệnh, sự khôi phục lại, sự phục hồi lại (kinh tế), (th",
+      "detail": ""
+    },
+    {
+      "title": "かいほうけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {開放経済} • - {open economy} , (Econ) Nền kinh tế mở.+ Là một nền kinh tế tham gia vào thương mại quốc tế.",
+      "detail": ""
+    },
+    {
+      "title": "かいゆ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {快癒} • - {recovery} , sự lấy lại được, sự tìm lại được (vật đã mất...), sự đòi lại được (món nợ...), sự bình phục, sự khỏi bệnh, sự khôi phục lại, sự phục hồi lại (kinh tế), (thể",
+      "detail": "- {convalescence} , sự lại sức, sự hồi phục (sau khi ốm), thời kỳ dưỡng bệnh"
+    },
+    {
+      "title": "かがく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {科学} • - {science} , khoa học, khoa học tự nhiên, ngành khoa học, (thường)(đùa cợt) kỹ thuật (quyền anh), (từ cổ,nghĩa cổ) trí thức, kiến thức, khoa kinh tế chính trị",
+      "detail": "- {価額}"
+    },
+    {
+      "title": "がくじゅつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {学術} • - {science} , khoa học, khoa học tự nhiên, ngành khoa học, (thường)(đùa cợt) kỹ thuật (quyền anh), (từ cổ,nghĩa cổ) trí thức, kiến thức, khoa kinh tế chính trị",
+      "detail": "- {learning} , sự học, sự hiểu biết; kiến thức, thời kỳ phục hưng, những môn học mới (đưa vào nước Anh trong (thế kỷ) 16 như tiếng Hy,lạp...)"
+    },
+    {
+      "title": "かちはんだん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {価値判断} • - {value judgement} , (Econ) Đánh giá chủ quan.+ Một nhận định mà nói chung có thể được tóm tắt là X là tốt (hay xấu). Cụm thuật ngữ chủ quan gây nhiều nhầm lẫn trong ki",
+      "detail": ""
+    },
+    {
+      "title": "かへいすうりょうせつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貨幣数量説} • - {quantity theory of money} , (Econ) Lý thuyết định lượng về tiền tệ.+ Lý thuyết về CẦU TIỀN TỆ đã tạo nên yếu tố quan trọng nhất của phân tích kinh tế vĩ mô trước của",
+      "detail": ""
+    },
+    {
+      "title": "きぎょうごうどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {企業合同} • - {trust} , sự tín nhiệm, lòng tin, sự tin cậy, niềm hy vọng, kỳ vọng, sự tin tưởng, sự trông mong, sự giao phó, sự phó thác, sự uỷ thác, trách nhiệm, (thương nghiệp) sự",
+      "detail": ""
+    },
+    {
+      "title": "きぎょうれんごう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {企業連合} • - {cartel} , (kinh tế) cacten ((cũng) kartell), sự phối hợp hành động chung (giữa các nhóm chính trị), sự thoả thuận giữa hai nước đang đánh nhau (về việc trao đổi tù bi",
+      "detail": "- {syndicate} , Xanhđica, công đoàn, nghiệp đoàn, tổ chức cung cấp bài báo (cho một số báo để cùng đăng một lúc), nhóm uỷ viên ban đặc trách (đại học Căm,brít), nhóm người thuê cun"
+    },
+    {
+      "title": "きぼのけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規模の経済} • - {economies of scale} , (Econ) Tính kinh tế nhờ qui mô; Lợi thế kinh tế nhờ quy mô.+ Giảm chi phí trung bình của một sản phẩm xét trong dài hạn nhờ tăng sản lượng.",
+      "detail": ""
+    },
+    {
+      "title": "ぎょうせきあっか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {業績悪化} • - {downturn} , sự suy sụp (trong hoạt động (kinh tế))",
+      "detail": ""
+    },
+    {
+      "title": "きょうどうきぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {共同企業} • - {joint venture} , (Econ) Liên doanh.+ Một tình huống trong đó cả khu vực công cộng và tư nhân hợp tác với nhau trong một hoạt động kinh tế; điều này đặc biệt phổ biến ",
+      "detail": ""
+    },
+    {
+      "title": "きんかぎょくじょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金科玉条} • - {golden rule} , (Econ) Nguyên tắc vàng; Quy tắc vàng.+ Con đường tăng trưởng tối ưu đưa ra mức tiêu dùng đầu người là bền vững và tối đa trong một nền kinh tế.",
+      "detail": ""
+    },
+    {
+      "title": "きんしゅく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {緊縮} • - {shrinkage} , sự co lại (của vải...), sự hụt cân (của súc vật từ khi chuyên chở đến khi giết thịt), số lượng co, số cân hụt",
+      "detail": "- {contraction} , sự tiêm nhiễm, sự mắc (bệnh, nợ), sự thu nhỏ, sự co, sự teo lại, (ngôn ngữ học) cách viết gọn; sự rút gọn; từ rút gọn"
+    },
+    {
+      "title": "けいかくけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {計画経済} • - {planned economy} , (Econ) Nền kinh tế kế hoạch hoá.+ Một nền kinh tế trong đó các quá trình kinh tế chủ yếu được quyết định ở một mức độ lớn không phải do các tác nhâ",
+      "detail": ""
+    },
+    {
+      "title": "けいきこうたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {景気後退} • - {recession} , sự lùi lại, sự thụt lại, sự lùi vào, sự thụt vào; chỗ thụt vào, chỗ lõm vào (ở tường), sự rút đi, (kinh tế) tình trạng buôn bán ế ẩm; tình trạng sản xuất",
+      "detail": ""
+    },
+    {
+      "title": "けいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {軽罪} • - {minor offense}",
+      "detail": "- {misdemeanor} , như misdemeanour"
+    },
+    {
+      "title": "けいざいがく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経済学} • - {economics} , khoa kinh tế chính trị, nền kinh tế (cho một nước)",
+      "detail": ""
+    },
+    {
+      "title": "けいざいせいさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経済政策} • - {economic policy} , (Econ) Chính sách kinh tế.+ Sự điều hành của nhà nước đối với nền kinh tế của một quốc gia.",
+      "detail": ""
+    },
+    {
+      "title": "けいざいせいちょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経済成長} • - {economic growth} , (Econ) Tăng trưởng kinh tế.+ Thường để chỉ mức tăng sản lượng thực tế của SẢN PHẨM QUỐC DÂN RÒNG, mặc dù thước đo này sẽ nhạy cảm với cách tính sản",
+      "detail": ""
+    },
+    {
+      "title": "けいざいてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経済的} • - {economic} , kinh tế, mang lợi, có lợi (việc kinh doanh...)",
+      "detail": "- {economical} , tiết kiệm, kinh tế"
+    },
+    {
+      "title": "けいざいはってん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {経済発展} • - {economic development} , (Econ) Phát triển kinh tế.+ Quá trình cải thiện mức sônngs và sự sung túc của dân chúng của các nước đang phát triển bằng cách tăng thu nhập t",
+      "detail": ""
+    },
+    {
+      "title": "げらく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下落} • - {depreciation} , sự sụt giá, sự giảm giá, sự gièm pha, sự nói xấu, sự làm giảm giá trị; sự chê bai, sự coi khinh, sự đánh giá thấp",
+      "detail": "- {decline} , sự sụt, sự suy tàn, sự suy sụp, sự tàn tạ, (y học) bệnh gầy mòn, sự sụt sức, nghiêng đi, dốc nghiêng đi, nghiêng mình, cúi mình, cúi đầu rũ xuống, tàn dần (ngày); xế,"
+    },
+    {
+      "title": "げれつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下劣} • - {base} , cơ sở, nền, nền tảng, nền móng, đáy, chấn đế, căn cứ, (toán học) đường đáy, mặt đáy, (toán học) cơ số, (ngôn ngữ học) gốc từ, (hoá học) Bazơ, (từ Mỹ,nghĩa Mỹ), ",
+      "detail": "- {mean} , khoảng giữa, trung độ, trung gian, trung dung, (toán học) giá trị trung bình; số trung bình, (số nhiều) ((thường) dùng như số ít) phương tiện, kế, biện pháp, cách, (số n"
+    },
+    {
+      "title": "けん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {腱} • - {tendon} , (giải phẫu) gân",
+      "detail": "- {件}"
+    },
+    {
+      "title": "けんやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {倹約} • - {thrift} , sự tiết kiệm; tính tiết kiệm, tính tằn tiện, (thực vật học) cây thạch thung dung",
+      "detail": "- {economy} , sự quản lý kinh tế; nền kinh tế; tổ chức kinh tế, sự tiết kiệm (thì giờ, tiền của...); phương pháp tiết kiệm, cơ cấu tổ chức"
+    },
+    {
+      "title": "けんやくか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {倹約家} • - {thrifty person}",
+      "detail": "- {economist} , nhà kinh tế học, người tiết kiệm, người quản lý (tiền bạc...), nhà nông học"
+    },
+    {
+      "title": "こうけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {高見} • - {watching with detachment}",
+      "detail": "- {後件}"
+    },
+    {
+      "title": "ごうべんじぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合弁事業} • - {joint venture} , (Econ) Liên doanh.+ Một tình huống trong đó cả khu vực công cộng và tư nhân hợp tác với nhau trong một hoạt động kinh tế; điều này đặc biệt phổ biến ",
+      "detail": ""
+    },
+    {
+      "title": "こうろう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {功労} • - {meritorious deed}",
+      "detail": "- {services} , (Econ) Các dịch vụ.+ Trên giác độ kinh tế, dịch vụ là các chức năng hoặc các nhiệm vụ được thực hiện mà người ta có cầu và do đó tạo ra giá cả hình thành nên một thị"
+    },
+    {
+      "title": "こくみんしょとく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {国民所得} • - {national income} , (Econ) Thu nhập quốc dân.+ Là thước đo giá trị tiền tệ và hàng hoá và dịch vụ được cung cấp trên toàn quốc từ hoạt động kinh tế.",
+      "detail": ""
+    },
+    {
+      "title": "こまらせる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {困らせる} • - {trouble with questions}",
+      "detail": "- {embarrass} , làm lúng túng, làm ngượng nghịu, làm rắc rối, làm rối rắm, gây khó khăn cho, ngăn trở, (từ Mỹ,nghĩa Mỹ) làm nợ đìa, làm mang công mắc nợ, gây khó khăn về kinh tế ch"
+    },
+    {
+      "title": "こんごうけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {混合経済} • - {mixed economy} , (Econ) Nền kinh tế hỗn hợp.",
+      "detail": ""
+    },
+    {
+      "title": "さいき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {祭器} • - {equipment used in rituals}",
+      "detail": "- {才気}"
+    },
+    {
+      "title": "ざいさん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {財産} • - {property} , quyền sở hữu, tài sản, của cải, vật sở hữu, đặc tính, tính chất, đồ dùng sân khấu (trang trí, phục trang, dàn cảnh...), (định ngữ) (thuộc) quyền sở hữu, (th",
+      "detail": "- {fortune} , vận may; sự may mắn, thần vận mệnh, thần tài; vận, vận mệnh, sự giàu có, sự thịnh vượng; của cải, cơ đồ, lính đánh thuê, có gan thì làm giàu, thử liều chinh chiến (để"
+    },
+    {
+      "title": "ざいせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {在世} • - {being alive}",
+      "detail": "- {living} , cuộc sống sinh hoạt, cách sinh nhai, sinh kế, người sống, (tôn giáo) môn nhập khoản, hoa lợi, sự ăn uống sang trong xa hoa, sống, đang sống, đang tồn tại; sinh động, g"
+    },
+    {
+      "title": "ざいせいせいさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {財政政策} • - {fiscal policy} , (Econ) Chính sách thuế khoá; Chính sách thu chi ngân sách.+ Nói chùn đề cập đến việc sử dụng thuế và chi tiêu chính phủ để điều tiết tổng mức các hoạ",
+      "detail": ""
+    },
+    {
+      "title": "さいび",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {細微} • - {minute} , phút, một lúc, một lát, một thời gian ngắn, (toán học) phút (1 thoành 0 của một độ), (ngoại giao) giác the, (số nhiều) biên bản, đúng giờ, ngay khi, tính phút",
+      "detail": "- {meager} , gầy còm, gầy gò, khẳng khiu, hom hem, nghèo, xoàng, sơ sài, đạm bạc"
+    },
+    {
+      "title": "ざいりょく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {財力} • - {assets} , (toán kinh tế) tài sản; tiền có, fixed a. tài sản cố định, personal a. động sản, real a.bất động sản",
+      "detail": ""
+    },
+    {
+      "title": "さすが",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {流石} • - {clever} , lanh lợi, thông minh, giỏi, tài giỏi, khéo léo, lành nghề, thần tình, tài tình, hay; khôn ngoan, lâu, (từ Mỹ,nghĩa Mỹ),  (thông tục) tốt bụng, tử tế",
+      "detail": "- {adept} , người giỏi, người tinh thông, người thông thạo, người lão luyện (nghề hay vấn đề gì), (từ cổ,nghĩa cổ) nhà luyện đan thông thạo, nhà giả kim lão luyện, giỏi, thạo, tinh"
+    },
+    {
+      "title": "さもしい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {selfish} , ích kỷ • - {self-seeking} ,seeking/, sự tự tư tự lợi, tự tư tự lợi",
+      "detail": "- {self-interested} , vụ lợi, ích kỷ"
+    },
+    {
+      "title": "さんらく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {惨落} • - {slump} , sự hạ giá nhanh, sự sụt giá bất thình lình, sự ế ẩm, sự đình trệ (trong buôn bán), sự khủng hoảng kinh tế, sự mất hứng thú, hạ nhanh, sụt thình lình (giá cả), ",
+      "detail": "- {sudden fall of market price}"
+    },
+    {
+      "title": "しかた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {仕方} • - {仕形}",
+      "detail": "- {way} , đường, đường đi, lối đi, đoạn đường, quãng đường, khoảng cách, phía, phương, hướng, chiều, cách, phương pháp, phương kế, biện pháp, cá tính, lề thói, việc; phạm vi, thẩm "
+    },
+    {
+      "title": "しけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {時化} • - {stormy weather}",
+      "detail": "- {poor turn-out}"
+    },
+    {
+      "title": "しざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {死罪} • - {capital crime}",
+      "detail": "- {crime resulting in death penalty}"
+    },
+    {
+      "title": "しさん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {試算} • - {trial calculation}",
+      "detail": "- {資産}"
+    },
+    {
+      "title": "しじょうけいざい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {市場経済} • - {market economics}",
+      "detail": "- {market economy} , (Econ) Nền kinh tế thị trường+ Là một hệ thống kinh tế trong đó các quyết định về việc phân bổ nguồn lực và sản xuất được diễn ra trên cơ sở các mức giá được x"
+    },
+    {
+      "title": "しほんきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {資本金} • - {capital stock} , (Econ) Dung lượng vốn+ Tổng số TƯ LIỆU SẢN XUẤT trong một nền kinh tế.(Xem CAPITAL CONTROVERSY)",
+      "detail": ""
+    },
+    {
+      "title": "しゃかいか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {社会化} • - {socialization} , sự xã hội hoá",
+      "detail": "- {社会科}"
+    },
+    {
+      "title": "しゃかいかがく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {社会科学} • - {social science} , khoa học xã hội (nhóm những vấn đề có liên quan đến những con người trong xã hội bao gồm <kinh tế> học, <chtrị> học, và địa lý)",
+      "detail": ""
+    },
+    {
+      "title": "しよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {私用} • - {personal use}",
+      "detail": "- {private business}"
+    },
+    {
+      "title": "しろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {intestine (yakitori)} • - {代}",
+      "detail": "- {price} , giá ((nghĩa đen) & (nghĩa bóng)), giá đánh cuộc, (từ cổ,nghĩa cổ) giá trị, sự quý giá, treo giải thưởng lấy đầu ai, (từ lóng) là cái thá gì...?, nước mẹ gì...?, đặt giá"
+    },
+    {
+      "title": "しろい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {白い} • - {white} , trắng, bạch, bạc, tái mét, xanh nhợt, trắng bệch, trong, không màu sắc (nước, không khí...), (nghĩa bóng) ngây th, trong trắng; tinh, sạch, sạch sẽ; (nghĩa bón",
+      "detail": ""
+    },
+    {
+      "title": "しろたえ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {白妙} • - {white cloth}",
+      "detail": "- {white} , trắng, bạch, bạc, tái mét, xanh nhợt, trắng bệch, trong, không màu sắc (nước, không khí...), (nghĩa bóng) ngây th, trong trắng; tinh, sạch, sạch sẽ; (nghĩa bóng) vô tội"
+    },
+    {
+      "title": "しん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {心} • - {芯}",
+      "detail": "- {core} , lõi, hạch (quả táo, quả lê...), điểm trung tâm, nòng cốt, hạt nhân, lõi dây thừng, (kỹ thuật) nòng, lõi, ruột, (nghĩa bóng) đáy lòng, thâm tâm, nơi thầm kín nhất, lấy lõ"
+    },
+    {
+      "title": "しんたく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {神託} • - {oracle} , lời sấm; thẻ (lời thánh dạy, bói toán); lời tiên tri, nhà tiên tri, người có uy tín; thánh nhân; người chỉ đường vạch lối; vật hướng dẫn, miếu thờ (nơi xin th",
+      "detail": "- {信託}"
+    },
+    {
+      "title": "しんにん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {新任} • - {inaugural} , (thuộc) buổi khai mạc; (thuộc) lễ khánh thành, mở đầu, khai trương, lễ nhậm chức (của tổng thống Mỹ...), bài diễn văn khai mạc; bài diễn văn nhậm chức (của",
+      "detail": "- {new} , mới, mới mẻ, mới lạ, khác hẳn, tân tiến, tân thời, hiện đại, mới nổi (gia đình, người), mới từ (nơi nào đến), chưa quen, (xem) leaf, mới ((thường) trong từ ghép)"
+    },
+    {
+      "title": "しんぴょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {信憑} • - {trust} , sự tín nhiệm, lòng tin, sự tin cậy, niềm hy vọng, kỳ vọng, sự tin tưởng, sự trông mong, sự giao phó, sự phó thác, sự uỷ thác, trách nhiệm, (thương nghiệp) sự m",
+      "detail": "- {credit} , sự tin, lòng tin, danh tiếng; danh vọng, uy tín, nguồn vẻ vang; sự vẻ vang, thế lực, ảnh hưởng, công trạng, sự cho nợ, sự cho chịu, (tài chính) tiền gửi ngân hàng, (kế"
+    },
+    {
+      "title": "しんらい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {信頼} • - {reliance} , sự tin cậy, sự tín nhiệm, nơi nương tựa",
+      "detail": "- {trust} , sự tín nhiệm, lòng tin, sự tin cậy, niềm hy vọng, kỳ vọng, sự tin tưởng, sự trông mong, sự giao phó, sự phó thác, sự uỷ thác, trách nhiệm, (thương nghiệp) sự mua chịu, "
+    },
+    {
+      "title": "しんらいかん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {信頼感} • - {trust} , sự tín nhiệm, lòng tin, sự tin cậy, niềm hy vọng, kỳ vọng, sự tin tưởng, sự trông mong, sự giao phó, sự phó thác, sự uỷ thác, trách nhiệm, (thương nghiệp) sự ",
+      "detail": ""
+    },
+    {
+      "title": "せっけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {石鹸} • - {石けん}",
+      "detail": "- {soap} , xà phòng, xát xà phòng, vò xà phòng, giặt bằng xà phòng"
+    },
+    {
+      "title": "せつげん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {節減} • - {retrenchment} , sự bớt, sự giảm bớt (tiền chi tiêu), sự bỏ bớt, sự cắt xén (một đoạn văn), (quân sự) sự đắp luỹ, sự xây thành",
+      "detail": "- {curtailment} , sự cắt xén, sự cắt bớt, sự rút ngắn, sự tước đi"
+    },
+    {
+      "title": "ぜんしんしゅぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {漸進主義} • - {gradualism} , (Econ) Trường phái tuần tiến; Chủ nghĩa tuần tiến; thuyết tuần tiến.+ Một quan điểm của chính sách phát triển kinh tế cho rằng quá trình phát triển kinh",
+      "detail": "- {slow-and-steady policy}"
+    },
+    {
+      "title": "たいきょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {退去} • - {departure} , sự rời khỏi, sự ra đi, sự khởi hành, sự sao lãng (nhiệm vụ); sự đi trệch (hướng), sự lạc (đề), (từ lóng) sự chệch hướng; sự đổi hướng, (định ngữ) khởi hành",
+      "detail": "- {leaving}"
+    },
+    {
+      "title": "たちなおり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {立ち直り} • - {recovery} , sự lấy lại được, sự tìm lại được (vật đã mất...), sự đòi lại được (món nợ...), sự bình phục, sự khỏi bệnh, sự khôi phục lại, sự phục hồi lại (kinh tế), (t",
+      "detail": "- {restoration} , sự hoàn lại, sự trả lại (vật gì mất), sự sửa chữa, sự tu bổ lại; sự xây dựng lại như cũ, sự phục hồi (chức vị...), sự khôi phục, sự hồi phục; sự lập lại, (the res"
+    },
+    {
+      "title": "だっかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {脱会} • - {withdrawal (from membership of organization)}",
+      "detail": "- {奪回}"
+    },
+    {
+      "title": "だっかん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {奪還} • - {recovery} , sự lấy lại được, sự tìm lại được (vật đã mất...), sự đòi lại được (món nợ...), sự bình phục, sự khỏi bệnh, sự khôi phục lại, sự phục hồi lại (kinh tế), (thể",
+      "detail": "- {rescue} , sự giải thoát, sự cứu, sự cứu nguy, (pháp lý) sự phong thích không hợp pháp tù nhân, (pháp lý) sự cưỡng đoạt lại (tài sản), cứu, cứu thoát, cứu nguy, (pháp lý) phóng t"
+    },
+    {
+      "title": "ちゅうどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {中道} • - {the middle road}",
+      "detail": "- {middle of the road}"
+    },
+    {
+      "title": "あきない",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {商い} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "いんしぜい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {印紙税} • - {stamp duty} , (Econ) Thuế tem .+ Một loại thuế cũ lần đầu tiên áp dụng ở Anh năm 1694. Nhiều loại giấy tờ pháp lý và thương mại phải được đóng dấu để trả thúê.",
+      "detail": ""
+    },
+    {
+      "title": "えいい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {栄位} • - {exalted position}",
+      "detail": "- {営為}"
+    },
+    {
+      "title": "えいぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {営業} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành tàu ngầm"
+    },
+    {
+      "title": "えいりてき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {営利的} • - {commercial} , (thuộc) buôn bán; (thuộc) thương mại; (thuộc) thương nghiệp, (từ Mỹ,nghĩa Mỹ) buổi phát thanh quảng cáo hàng, (thông tục) người chào hàng, buổi phát than",
+      "detail": ""
+    },
+    {
+      "title": "おうかん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {往還} • - {traffic} , sự đi lại, sự giao thông, sự vận tải, sự chuyên chở (hàng hoá, hành khách...), sự buôn bán, sự thương mại; sự đổi chác, buôn bán, bán rẻ danh dự",
+      "detail": "- {coming and going}"
+    },
+    {
+      "title": "かぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {稼業} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "かんち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {完治} • - {complete recovery}",
+      "detail": "- {寒地}"
+    },
+    {
+      "title": "ぎょうかい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {業界} • - {industry} , công nghiệp, sự chăm chỉ, tính cần cù, tính siêng năng ((cũng) industriousness), ngành kinh doanh; nghề làm ăn",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "ぎょうむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {業務} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {affairs}"
+    },
+    {
+      "title": "こうえき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {公役} • - {public service}",
+      "detail": "- {公益}"
+    },
+    {
+      "title": "こうつう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {交通} • - {communication} , sự truyền đạt, sự thông tri, sự thông tin; tin tức truyền đạt; thông báo, sự giao thiệp, sự liên lạc, sự giao thông, sự thông nhau, (số nhiều) (quân sự",
+      "detail": "- {transportation} , sự chuyên chở, sự vận tải, (pháp lý) sự đưa đi đày, sự đày ải; tội đày, (từ Mỹ,nghĩa Mỹ) phiếu vận tải, vé (tàu, xe)"
+    },
+    {
+      "title": "こうつうりょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {交通量} • - {traffic} , sự đi lại, sự giao thông, sự vận tải, sự chuyên chở (hàng hoá, hành khách...), sự buôn bán, sự thương mại; sự đổi chác, buôn bán, bán rẻ danh dự",
+      "detail": "- {traffic volume}"
+    },
+    {
+      "title": "こくさいてきとりひき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {国際的取引き} • - {international trade} , (Econ) Thương mại quốc tế.+ Trao đổi buôn bán hàng hoá và dịch vụ giữa các quốc gia.",
+      "detail": ""
+    },
+    {
+      "title": "こくさいてきぼうえき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {国際的貿易} • - {international trade} , (Econ) Thương mại quốc tế.+ Trao đổi buôn bán hàng hoá và dịch vụ giữa các quốc gia.",
+      "detail": ""
+    },
+    {
+      "title": "ごし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {越し} • - {across} , qua, ngang, ngang qua, bắt chéo, chéo nhau, chéo chữ thập, qua, ngang, ngang qua, ở bên kia, ở phía bên kia, (xem) come, cãi nhau với ai, (xem) trun, (từ lóng",
+      "detail": "- {over} , trên; ở trên, trên khắp, ở khắp, hơn, trên, hơn, nhiều hơn, qua, sang, đến tận, (từ lóng) mê ai, phải lòng ai, say ai, từ bên này đến bên kia, bao quát, khó quá chúng tô"
+    },
+    {
+      "title": "こと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {古都} • - {ancient city}",
+      "detail": "- {former capital}"
+    },
+    {
+      "title": "じぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {事業} • - {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, thả",
+      "detail": "- {enterprise} , việc làm khó khăn; việc làm táo bạo, tính dám làm, (từ Mỹ,nghĩa Mỹ) tổ chức kinh doanh, hãng"
+    },
+    {
+      "title": "じつぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {実業} • - {industry} , công nghiệp, sự chăm chỉ, tính cần cù, tính siêng năng ((cũng) industriousness), ngành kinh doanh; nghề làm ăn",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "じむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {事務} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {office work}"
+    },
+    {
+      "title": "しゅうしゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {収拾} • - {control} , quyền hành, quyền lực, quyền chỉ huy, sự điều khiển, sự lái, sự cầm lái, sự kiềm chế, sự nén lại, sự kiểm tra, sự kiểm soát, sự thử lại; tiêu chuẩn so sánh (",
+      "detail": "- {settling} , sự dàn xếp, sự bố trí, sự sắp đặt, sự chỉnh lý, sự giải quyết, sự lắng xuống, (thương mại) sự thanh toán, (số nhiều) chất lắng"
+    },
+    {
+      "title": "じゆうぼうえきちいき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {自由貿易地域} • - {free trade zone}",
+      "detail": "- {free trade area} , (Econ) Khu vực thương mại tự do.+ Một sự phân nhóm không chặt chẽ giữa các nước đã loại bỏ THUẾ QUAN và các hàng rào thương mại khác."
+    },
+    {
+      "title": "しょうぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {商業} • - {commerce} , sự buôn bán; thương mại; thương nghiệp, sự quan hệ, sự giao thiệp, (pháp lý) sự giao cấu, sự ăn nằm với nhau",
+      "detail": "- {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành tàu ngầm"
+    },
+    {
+      "title": "しょうぎょうてがた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {商業手形} • - {commercial bill} , (Econ) Hối phiếu thương mại.+ Một HỐI PHIẾU được rút để tài trợ cho các hoạt động sản xuất, buôn bán hoặc thương mại khác. Nó khác với HỐI PHIẾU BỘ",
+      "detail": "- {commercial paper (CP)}"
+    },
+    {
+      "title": "しょうばい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {商売} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "しょうほう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勝報} • - {news of victory}",
+      "detail": "- {捷報}"
+    },
+    {
+      "title": "しょくぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {職業} • - {occupation} , sự chiếm, sự giữ, sự chiếm giữ, sự chiếm đóng, sự ở (một ngôi nhà), thời hạn thuê, nghề nghiệp; công việc, việc làm",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "しょよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {所用} • - {engagement} , sự hứa hẹn, sự ước hẹn, sự cam kết, sự ràng buộc, sự hứa hôn, sự hứa gặp, sự thuê mướn (người làm...), sự tuyển mộ, công việc làm (của người thư ký, người",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "そのみち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {その道} • - {line (of business)}",
+      "detail": "- {profession} , nghề, nghề nghiệp, (the profession) những người cùng nghề, những người trong nghề; ((sân khấu),  (từ lóng)) đào kép, sự tuyên bố, sự công bố; sự bày tỏ; lời tuyên "
+    },
+    {
+      "title": "その道",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {そのみち} • - {line (of business)}",
+      "detail": "- {profession} , nghề, nghề nghiệp, (the profession) những người cùng nghề, những người trong nghề; ((sân khấu),  (từ lóng)) đào kép, sự tuyên bố, sự công bố; sự bày tỏ; lời tuyên "
+    },
+    {
+      "title": "たかくぼうえき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {多角貿易} • - {multilateral trade} , (Econ) Thương mại đa phương+ Là hình thức thương mại giữa một số nước với nhau, những lượng hàng xuất và nhập của các nước này không cân bằng gi",
+      "detail": ""
+    },
+    {
+      "title": "つうしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {通商} • - {commerce} , sự buôn bán; thương mại; thương nghiệp, sự quan hệ, sự giao thiệp, (pháp lý) sự giao cấu, sự ăn nằm với nhau",
+      "detail": "- {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành tàu ngầm"
+    },
+    {
+      "title": "つとめ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勤め} • - {務め}",
+      "detail": "- {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ dẫn bảo q"
+    },
+    {
+      "title": "でんししょうとりひき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {電子商取引} • - {e-commerce} , thương mại điện tử",
+      "detail": "- {electronic commerce}"
+    },
+    {
+      "title": "とせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {都政} • - {the metropolitgovernment (of Tokyo)}",
+      "detail": "- {渡世}"
+    },
+    {
+      "title": "とりひき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {取り引き} • - {取引}",
+      "detail": "- {transactions}"
+    },
+    {
+      "title": "にぎやかさ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {賑やかさ} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình di",
+      "detail": "- {liveliness} , tính vui vẻ, tính hoạt bát, tính hăng hái, tính năng nổ, tính sôi nổi"
+    },
+    {
+      "title": "にこくかんしゅぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {二国間主義} • - {bilateralism} , (thương mại và <tchính>) nguyên tắc song phương",
+      "detail": ""
+    },
+    {
+      "title": "ばいばい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {売買} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành",
+      "detail": "- {buying and selling}"
+    },
+    {
+      "title": "はんかがい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {繁華街} • - {business district}",
+      "detail": "- {shopping district}"
+    },
+    {
+      "title": "ぼうえきしゅうし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貿易収支} • - {trade balance} , (Econ) Cán cân thương mại.",
+      "detail": ""
+    },
+    {
+      "title": "ぼく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "@僕 • - tôi, ta, tao, tớ",
+      "detail": "- đầy tớ trai"
+    },
+    {
+      "title": "みんかんほうそう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {民間放送} • - {commercial broadcasting} , (Tech) quảng bá thương mại, truyền thanh,truyền hình thương mại",
+      "detail": ""
+    },
+    {
+      "title": "やくめ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {役目} • - {duty} , sự tôn kính, lòng kính trọng (người trên), bổn phận, nhiệm vụ, trách nhiệm, phận sự, chức vụ, công việc, phần việc làm; phiên làm, phiên trực nhật, thuế (hải qu",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "ゆそうりょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {輸送量} • - {traffic} , sự đi lại, sự giao thông, sự vận tải, sự chuyên chở (hàng hoá, hành khách...), sự buôn bán, sự thương mại; sự đổi chác, buôn bán, bán rẻ danh dự",
+      "detail": "- {volume or quantity of goods transported}"
+    },
+    {
+      "title": "よう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {夭} • - {early death}",
+      "detail": "- {calamity} , tai hoạ, tai ương; thiên tai, anh chàng bi quan yếm thế luôn luôn kêu khổ"
+    },
+    {
+      "title": "ようけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {用件} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {要件}"
+    },
+    {
+      "title": "ようむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {用務} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {要務}"
+    },
+    {
+      "title": "イングランドぎんこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {イングランド銀行} • - {Bank of England} , (Econ) Ngân hàng Anh+ Là ngân hàng TRUNG ƯƠNG của Anh. Do thương nhân London đề xướng như một ngân hàng thương mại và được thành lập theo đạo l",
+      "detail": ""
+    },
+    {
+      "title": "イングランド銀行",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {イングランドぎんこう} • - {Bank of England} , (Econ) Ngân hàng Anh+ Là ngân hàng TRUNG ƯƠNG của Anh. Do thương nhân London đề xướng như một ngân hàng thương mại và được thành lập theo đạo",
+      "detail": ""
+    },
+    {
+      "title": "コボル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {COBOL} , <tin> ngôn ngữ lập trình dành cho thương mại (Common business oriented language) • - {Common Business Oriented Language}",
+      "detail": ""
+    },
+    {
+      "title": "コマーシャル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {commercial} , (thuộc) buôn bán; (thuộc) thương mại; (thuộc) thương nghiệp, (từ Mỹ,nghĩa Mỹ) buổi phát thanh quảng cáo hàng, (thông tục) người chào hàng, buổi phát thanh quảng cá",
+      "detail": ""
+    },
+    {
+      "title": "ジュグラーのサイクル",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {Juglar cycle} , (Econ) Chu kỳ Juglar.+ Một chu kỳ trong thương mại trong mức độ hoạt động kinh tế với thời gian từ 9 tới 10 năm.",
+      "detail": ""
+    },
+    {
+      "title": "ショッピングセンター",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {shopping centre} , trung tâm buôn bán, trung tâm thương mại • - {mall} , búa nặng, búa tạ, phố buôn bán lớn, cuộc đi dạo nơi nhiều bóng mát, nơi bóng mát để đi dạo",
+      "detail": ""
+    },
+    {
+      "title": "トラフィック",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {traffic} , sự đi lại, sự giao thông, sự vận tải, sự chuyên chở (hàng hoá, hành khách...), sự buôn bán, sự thương mại; sự đổi chác, buôn bán, bán rẻ danh dự",
+      "detail": ""
+    },
+    {
+      "title": "トレード",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành tàu ngầm",
+      "detail": ""
+    },
+    {
+      "title": "ビジネス",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ",
+      "detail": ""
+    },
+    {
+      "title": "ファクタリング",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {factoring} , (Econ) Bao thanh toán; mua nợ; Giải thoát nợ.+ Phương pháp giải thoát số nợ thương mại thông qua đó một công ty có thể bán được số nợ này cho một thể chế tài chính.",
+      "detail": ""
+    },
+    {
+      "title": "事務",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {じむ} • - {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn",
+      "detail": "- {office work}"
+    },
+    {
+      "title": "事業",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {じぎょう} • - {project} , kế hoạch, đề án, dự án, công trình (nghiên cứu), công cuộc lớn (đòi hỏi nhiều tiền, thiết bị, nhân lực), phóng; chiếu ra, (toán học) chiếu, đặt kế hoạch, t",
+      "detail": "- {enterprise} , việc làm khó khăn; việc làm táo bạo, tính dám làm, (từ Mỹ,nghĩa Mỹ) tổ chức kinh doanh, hãng"
+    },
+    {
+      "title": "二国間主義",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にこくかんしゅぎ} • - {bilateralism} , (thương mại và <tchính>) nguyên tắc song phương",
+      "detail": ""
+    },
+    {
+      "title": "二国間相互主義",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {にこくかんそうごしゅぎ} • - {bilateralism} , (thương mại và <tchính>) nguyên tắc song phương",
+      "detail": ""
+    },
+    {
+      "title": "互市",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ごし} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành",
+      "detail": "- {commerce} , sự buôn bán; thương mại; thương nghiệp, sự quan hệ, sự giao thiệp, (pháp lý) sự giao cấu, sự ăn nằm với nhau"
+    },
+    {
+      "title": "交易",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {こうえき} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngà",
+      "detail": "- {commerce} , sự buôn bán; thương mại; thương nghiệp, sự quan hệ, sự giao thiệp, (pháp lý) sự giao cấu, sự ăn nằm với nhau"
+    },
+    {
+      "title": "交通",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {こうつう} • - {communication} , sự truyền đạt, sự thông tri, sự thông tin; tin tức truyền đạt; thông báo, sự giao thiệp, sự liên lạc, sự giao thông, sự thông nhau, (số nhiều) (quân ",
+      "detail": "- {transportation} , sự chuyên chở, sự vận tải, (pháp lý) sự đưa đi đày, sự đày ải; tội đày, (từ Mỹ,nghĩa Mỹ) phiếu vận tải, vé (tàu, xe)"
+    },
+    {
+      "title": "交通量",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {こうつうりょう} • - {traffic} , sự đi lại, sự giao thông, sự vận tải, sự chuyên chở (hàng hoá, hành khách...), sự buôn bán, sự thương mại; sự đổi chác, buôn bán, bán rẻ danh dự",
+      "detail": "- {traffic volume}"
+    },
+    {
+      "title": "務め",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {つとめ} • - {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ",
+      "detail": "- {duty} , sự tôn kính, lòng kính trọng (người trên), bổn phận, nhiệm vụ, trách nhiệm, phận sự, chức vụ, công việc, phần việc làm; phiên làm, phiên trực nhật, thuế (hải quan...), ("
+    },
+    {
+      "title": "勤め",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {つとめ} • - {service} , (thực vật học) cây thanh lương trà ((cũng) service,tree), sự phục vụ, sự hầu hạ, ban, vụ, sở, cục, ngành phục vụ, sự giúp đỡ, sự có ích, sự giúp ích, sự chỉ",
+      "detail": "- {duty} , sự tôn kính, lòng kính trọng (người trên), bổn phận, nhiệm vụ, trách nhiệm, phận sự, chức vụ, công việc, phần việc làm; phiên làm, phiên trực nhật, thuế (hải quan...), ("
+    },
+    {
+      "title": "印紙税",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {いんしぜい} • - {stamp duty} , (Econ) Thuế tem .+ Một loại thuế cũ lần đầu tiên áp dụng ở Anh năm 1694. Nhiều loại giấy tờ pháp lý và thương mại phải được đóng dấu để trả thúê.",
+      "detail": ""
+    },
+    {
+      "title": "収拾",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しゅうしゅう} • - {control} , quyền hành, quyền lực, quyền chỉ huy, sự điều khiển, sự lái, sự cầm lái, sự kiềm chế, sự nén lại, sự kiểm tra, sự kiểm soát, sự thử lại; tiêu chuẩn so sá",
+      "detail": "- {settling} , sự dàn xếp, sự bố trí, sự sắp đặt, sự chỉnh lý, sự giải quyết, sự lắng xuống, (thương mại) sự thanh toán, (số nhiều) chất lắng"
+    },
+    {
+      "title": "取り引き",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {とりひき} • - {transactions}",
+      "detail": "- {dealings}"
+    },
+    {
+      "title": "取引",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {とりひき} • - {transactions}",
+      "detail": "- {dealings}"
+    },
+    {
+      "title": "商い",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {あきない} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngà",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "商売",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しょうばい} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ng",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "商業",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しょうぎょう} • - {commerce} , sự buôn bán; thương mại; thương nghiệp, sự quan hệ, sự giao thiệp, (pháp lý) sự giao cấu, sự ăn nằm với nhau",
+      "detail": "- {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ngành tàu ngầm"
+    },
+    {
+      "title": "商業手形",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しょうぎょうてがた} • - {commercial bill} , (Econ) Hối phiếu thương mại.+ Một HỐI PHIẾU được rút để tài trợ cho các hoạt động sản xuất, buôn bán hoặc thương mại khác. Nó khác với HỐI PHI",
+      "detail": "- {commercial paper (CP)}"
+    },
+    {
+      "title": "商法",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しょうほう} • - {trade} , nghề, nghề nghiệp, thương nghiệp, thương mại, sự buôn bán, mậu dịch, ngành buôn bán; những người trong ngành buôn bán, (hàng hải),  (từ lóng) (the trade) ng",
+      "detail": "- {business} , việc buôn bán, việc kinh doanh, việc thương mại, công tác, nghề nghiệp; công việc, nhiệm vụ việc phải làm, quyền, việc khó khăn, tuồm vấn đề; quá trình diễn biến, vấ"
+    },
+    {
+      "title": "営利的",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {えいりてき} • - {commercial} , (thuộc) buôn bán; (thuộc) thương mại; (thuộc) thương nghiệp, (từ Mỹ,nghĩa Mỹ) buổi phát thanh quảng cáo hàng, (thông tục) người chào hàng, buổi phát th",
+      "detail": ""
+    },
+    {
+      "title": "いしゅつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {移出} • - {export} , hàng xuất khẩu; (số nhiều) khối lượng hàng xuất khẩu, sự xuất khẩu, (định ngữ) xuất khẩu",
+      "detail": "- {shipping out}"
+    },
+    {
+      "title": "ぎゃくゆしゅつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逆輸出} • - {reexportation} , sự xuất khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "さいゆしゅつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {再輸出} • - {re-exportation} , sự xuất khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "ゆしゅつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {輸出} • - {export} , hàng xuất khẩu; (số nhiều) khối lượng hàng xuất khẩu, sự xuất khẩu, (định ngữ) xuất khẩu",
+      "detail": ""
+    },
+    {
+      "title": "エクスポート",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {export} , hàng xuất khẩu; (số nhiều) khối lượng hàng xuất khẩu, sự xuất khẩu, (định ngữ) xuất khẩu",
+      "detail": ""
+    },
+    {
+      "title": "オアペック",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {OAPEC} , (Econ) Tổ chức các nước A,rập xuất khẩu dầu • - {Organization of Arab Petroleum Exporting Countries} , (Econ) (OAPEC) , Tổ chức Các nước Ả rập xuất khẩu dầu mỏ.+ Là một",
+      "detail": ""
+    },
+    {
+      "title": "オペック",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {OPEC} , (Econ) Tổ chức các nước xuất khẩu dầu mỏ. • - {Organization of Petroleum Exporting Countries} , (Econ) (OPEC) , Tổ chức các nước xuất khẩu dầu mỏ.+ Là một tổ chức hàng h",
+      "detail": ""
+    },
+    {
+      "title": "再輸出",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {さいゆしゅつ} • - {re-exportation} , sự xuất khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "移出",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {いしゅつ} • - {export} , hàng xuất khẩu; (số nhiều) khối lượng hàng xuất khẩu, sự xuất khẩu, (định ngữ) xuất khẩu",
+      "detail": "- {shipping out}"
+    },
+    {
+      "title": "逆輸出",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ぎゃくゆしゅつ} • - {reexportation} , sự xuất khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "いにゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {移入} • - {importation} , sự nhập, sự nhập khẩu, hàng nhập, hàng nhập khẩu",
+      "detail": "- {ingression} , sự đi vào"
+    },
+    {
+      "title": "かんぜい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勧説} • - {urging}",
+      "detail": "- {persuasion} , sự làm cho tin, sự thuyết phục, sự tin, sự tin chắc, tín ngưỡng; giáo phái,(đùa cợt) loại, phái, giới"
+    },
+    {
+      "title": "ぎゃくゆにゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逆輸入} • - {reimportation} , nhập khẩu lại, sự nhập khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "さいゆにゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {再輸入} • - {reimportation} , nhập khẩu lại, sự nhập khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "しきたり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {為来り} • - {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan",
+      "detail": "- {仕来たり}"
+    },
+    {
+      "title": "ぜいりつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {税率} • - {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế",
+      "detail": "- {tax rate}"
+    },
+    {
+      "title": "ぞく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {族} • - {periodic table group}",
+      "detail": "- {tribe} , bộ lạc, lũ, bọn, tụi, (động vật học) tông"
+    },
+    {
+      "title": "とまりちん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {泊り賃} • - {hotel charges}",
+      "detail": "- {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế"
+    },
+    {
+      "title": "とらい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {渡来} • - {visit} , sự đi thăm, sự thăm hỏi, sự thăm viếng, sự tham quan; thời gian ở lại thăm, (từ Mỹ,nghĩa Mỹ),  (thông tục) cuộc truyện trò thân mật (lúc đến thăm nhau), (y học",
+      "detail": "- {introduction} , sự giới thiệu, lời giới thiệu, sự đưa vào (phong tục, cây lạ...), sự đưa (đạo luật dự thảo) ra nghị viện, sự bước đầu làm quen cho, sự khai tâm, sự vỡ lòng, lời "
+    },
+    {
+      "title": "ないよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {内容} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp, (",
+      "detail": "- {contents} , (Tech) nội dung, dung lượng"
+    },
+    {
+      "title": "はくさい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {舶載} • - {ocetransportation}",
+      "detail": "- {importation} , sự nhập, sự nhập khẩu, hàng nhập, hàng nhập khẩu"
+    },
+    {
+      "title": "ふうぎ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {風儀} • - {manners}",
+      "detail": "- {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan"
+    },
+    {
+      "title": "ふうぞく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {風俗} • - {manners}",
+      "detail": "- {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan"
+    },
+    {
+      "title": "ゆにゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {輸入} • - {importation} , sự nhập, sự nhập khẩu, hàng nhập, hàng nhập khẩu",
+      "detail": "- {import} , sự nhập, sự nhập khẩu (hàng hoá), ((thường) số nhiều) hàng nhập, hàng nhập khẩu, ý nghĩa, nội dung (của một từ, một văn kiện), tầm quan trọng, nhập, nhập khẩu (hàng ho"
+    },
+    {
+      "title": "ゆにゅうぎょうしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {輸入業者} • - {importer} , người nhập hàng, người nhập khẩu; hãng nhập hàng, hãng nhập khẩu",
+      "detail": "- {import merchant (trader)}"
+    },
+    {
+      "title": "ゆにゅうせいげん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {輸入制限} • - {import restrictions} , (Econ) Các hạn chế nhập khẩu.+ Các hạn chế về số lượng hoặc chủng loại hàng hoá được nhập khẩu vào một nước thông qua việc sử dụng thuế quan ha",
+      "detail": ""
+    },
+    {
+      "title": "りょうきんひょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {料金表} • - {list or table of charges}",
+      "detail": "- {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế"
+    },
+    {
+      "title": "りょうりつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {両立} • - {compatibility} , tính hợp nhau, tính tương hợp",
+      "detail": "- {coexistence} , sự chung sống, sự cùng tồn tại"
+    },
+    {
+      "title": "インポート",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {import} , sự nhập, sự nhập khẩu (hàng hoá), ((thường) số nhiều) hàng nhập, hàng nhập khẩu, ý nghĩa, nội dung (của một từ, một văn kiện), tầm quan trọng, nhập, nhập khẩu (hàng ho",
+      "detail": ""
+    },
+    {
+      "title": "カスタムズ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan",
+      "detail": ""
+    },
+    {
+      "title": "内容",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ないよう} • - {subject} , chủ đề; vấn đề, dân, thần dân, (ngôn ngữ học) chủ ngữ, (triết học) chủ thể, đối tượng (thí nghiệm, nghiên cứu), môn học, người (có vấn đề, ốm yếu...), dịp,",
+      "detail": "- {contents} , (Tech) nội dung, dung lượng"
+    },
+    {
+      "title": "再輸入",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {さいゆにゅう} • - {reimportation} , nhập khẩu lại, sự nhập khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "料率",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {りょうりつ} • - {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế",
+      "detail": "- {rates} , (Econ) Thuế địa ốc.+ Một hứ thuế dựa trên giá trị có thể bị đánh thuế của đất đai và nhà ở, đã được thay thế bằng phí cộng đồng vào cuối những năm 80 ở Anh. Khi áp dụng"
+    },
+    {
+      "title": "料金表",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {りょうきんひょう} • - {list or table of charges}",
+      "detail": "- {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế"
+    },
+    {
+      "title": "泊り賃",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {とまりちん} • - {hotel charges}",
+      "detail": "- {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế"
+    },
+    {
+      "title": "渡来",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {とらい} • - {visit} , sự đi thăm, sự thăm hỏi, sự thăm viếng, sự tham quan; thời gian ở lại thăm, (từ Mỹ,nghĩa Mỹ),  (thông tục) cuộc truyện trò thân mật (lúc đến thăm nhau), (y họ",
+      "detail": "- {introduction} , sự giới thiệu, lời giới thiệu, sự đưa vào (phong tục, cây lạ...), sự đưa (đạo luật dự thảo) ra nghị viện, sự bước đầu làm quen cho, sự khai tâm, sự vỡ lòng, lời "
+    },
+    {
+      "title": "為来り",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {しきたり} • - {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan",
+      "detail": ""
+    },
+    {
+      "title": "移入",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {いにゅう} • - {importation} , sự nhập, sự nhập khẩu, hàng nhập, hàng nhập khẩu",
+      "detail": "- {ingression} , sự đi vào"
+    },
+    {
+      "title": "税率",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ぜいりつ} • - {tariff} , giá, bảng kẻ giá, thuế quan, thuế xuất nhập khẩu (một loại hàng gì), biểu thuế quan, định giá, định thuế",
+      "detail": "- {tax rate}"
+    },
+    {
+      "title": "舶載",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {はくさい} • - {ocetransportation}",
+      "detail": "- {importation} , sự nhập, sự nhập khẩu, hàng nhập, hàng nhập khẩu"
+    },
+    {
+      "title": "輸入制限",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ゆにゅうせいげん} • - {import restrictions} , (Econ) Các hạn chế nhập khẩu.+ Các hạn chế về số lượng hoặc chủng loại hàng hoá được nhập khẩu vào một nước thông qua việc sử dụng thuế qua",
+      "detail": ""
+    },
+    {
+      "title": "輸入業者",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ゆにゅうぎょうしゃ} • - {importer} , người nhập hàng, người nhập khẩu; hãng nhập hàng, hãng nhập khẩu",
+      "detail": "- {import merchant (trader)}"
+    },
+    {
+      "title": "逆輸入",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ぎゃくゆにゅう} • - {reimportation} , nhập khẩu lại, sự nhập khẩu lại",
+      "detail": ""
+    },
+    {
+      "title": "風俗",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ふうぞく} • - {manners}",
+      "detail": "- {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan"
+    },
+    {
+      "title": "風儀",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {ふうぎ} • - {manners}",
+      "detail": "- {customs} , thuế đánh vào hàng nhập từ nước ngoài vào; thuế nhập khẩu, cơ quan chính phủ thu sắc thuế này; hải quan"
+    },
+    {
+      "title": "あがりこむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {上がり込む} • - {enter} , đi vào, (sân khấu) ra, tuyên bố tham dự (cuộc thi), đi vào (một nơi nào...); đâm (vào thịt...), gia nhập (quân đội...), bắt đầu luyện (chó ngựa), ghi (tên v",
+      "detail": "- {step in}"
+    },
+    {
+      "title": "あがる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {上がる} • - {上る}",
+      "detail": "- {enter} , đi vào, (sân khấu) ra, tuyên bố tham dự (cuộc thi), đi vào (một nơi nào...); đâm (vào thịt...), gia nhập (quân đội...), bắt đầu luyện (chó ngựa), ghi (tên vào sổ, cuộc "
+    },
+    {
+      "title": "あき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {空き} • - {明き}",
+      "detail": "- {room} , buồng, phòng, cả phòng (những người ngồi trong phòng), (số nhiều) căn nhà ở (có nhiều phòng), chỗ, cơ hội, khả năng; duyên cớ, lý do, thay thế vào, ở vào địa vị..., hẹp "
+    },
+    {
+      "title": "あけはらう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {明け払う} • - {open} , mở, ngỏ, mở rộng, không hạn chế; không cấm, trần, không có mui che; không gói, không bọc, trống, hở, lộ thiên, thoáng rộng, thông, không bị tắn nghẽn, công kh",
+      "detail": "- {vacate} , bỏ trống, bỏ không, bỏ, thôi, xin thôi, (pháp lý) huỷ bỏ (hợp đồng...)"
+    },
+    {
+      "title": "あけわたす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {明け渡す} • - {vacate} , bỏ trống, bỏ không, bỏ, thôi, xin thôi, (pháp lý) huỷ bỏ (hợp đồng...)",
+      "detail": "- {surrender} , sự đầu hàng, sự giao lại, sự dâng, sự nộp (thành trì... để đầu hàng), bỏ, từ bỏ, giao lại, dâng, nộp (thành trì... để đầu hàng), đầu hàng, chịu để cho (tập quán, ản"
+    },
+    {
+      "title": "いちばん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一番} • - {best} , tốt nhất, hay nhất, đẹp nhất, giỏi nhất, đại bộ phận, đi thật nhanh, đi ba chân bốn cẳng, (nghĩa bóng) làm công việc mình thành thạo nhất, tốt nhất, hay nhất; h",
+      "detail": "- {first} , thứ nhất, đầu tiên; quan trọng nhất; cơ bản, trực tiếp, từ ban đầu, từ cái nhìn ban đầu, thoạt nhìn ((cũng) at first view), thoạt nhìn, (xem) blush, mới đầu, sang số 1,"
+    },
+    {
+      "title": "いっち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一致} • - {coincidence} , sự trùng khớp, sự trùng nhau, sự trùng khớp ngẫu nhiên (sự việc xảy ra)",
+      "detail": "- {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống, số...), "
+    },
+    {
+      "title": "うけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受け} • - {receiving}",
+      "detail": "- {holder} , người giữ, người nắm giữ; người giữ một chức vụ; (thể dục,thể thao) người giữ kỷ lục, bót (thuốc lá); quản (bút); tay cầm, tay nắm, tay quay; đui (đèn), (kỹ thuật) mâm"
+    },
+    {
+      "title": "うけおう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {請け負う} • - {contract} , hợp đồng, giao kèo, khế ước, giấy ký kết, sự ký hợp đồng, sự ký giao kèo, việc bỏ thầu, việc đấu giá, đính ước, giao ước, kết giao, nhiễm, mắc, tiêm nhiễm",
+      "detail": "- {undertake} , làm, định làm, nhận làm, cam kết, bảo đảm, cam đoan, (thông tục) làm nghề lo liệu đám ma, (từ cổ,nghĩa cổ) hứa làm, cam đoan làm được"
+    },
+    {
+      "title": "えいきょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {英京} • - {London (British Capital)}",
+      "detail": "- {影響}"
+    },
+    {
+      "title": "おおまた",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {大股} • - {long (great, swinging) stride}",
+      "detail": "- {straddle} , sự đứng giạng chân, sự ngồi hai chân hai bên (như khi cưỡi ngựa), sự cưỡi lên, (nghĩa bóng) sự đứng chân trong chân ngoài, hợp đồng chứng khoán hai chiều (cho phép đ"
+    },
+    {
+      "title": "おちいる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {陥る} • - {落ち入る}",
+      "detail": "- {fall} , sự rơi, sự ngã; sự rụng xuống (lá); sự rũ xuống; sự hạ, sự sụp đổ, sự suy sụp (của một đế quốc...); sự sa sút, sự mất địa vị, sự xuống thế, sự xuống dốc (của một người.."
+    },
+    {
+      "title": "おもむき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {趣} • - {趣き}",
+      "detail": "- {meaning} , nghĩa, ý nghĩa, có ý nghĩa, đầy ý nghĩa"
+    },
+    {
+      "title": "かい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {傀} • - {large} , rộng, lớn, to, rộng rãi, (từ cổ,nghĩa cổ) rộng lượng, hào phóng, to như vật thật, (+ at) tự do, không bị giam cầm, đầy đủ chi tiết, dài dòng, nói chung, rộng rã",
+      "detail": "- {怪}"
+    },
+    {
+      "title": "かくほ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {確保} • - {guarantee} , (pháp lý) sự bảo đảm, sự cam đoan; sự bảo lãnh, (pháp lý) người bảo đảm, người bảo lãnh, (pháp lý) người được bảo lãnh, (pháp lý) vật bảo đảm; giấy bảo đảm",
+      "detail": "- {ensure} , bảo đảm, giành được chắc chắn (cái gì) (cho ai), (từ cổ,nghĩa cổ) bảo hiểm"
+    },
+    {
+      "title": "かこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {火口} • - {crater} , miệng núi lửa, hố (bom, đạn đại bác...)",
+      "detail": "- {佳肴}"
+    },
+    {
+      "title": "かしきる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貸し切る} • - {reserve} , sự dự trữ; vật dự trữ, (quân sự) ((thường) số nhiều) quân dự bị, lực lượng dự trữ, (thể dục,thể thao) đấu thủ dự bị, sự hạn chế; giới hạn; sự dè dặt, tính ",
+      "detail": "- {charter} , hiến chương, đặc quyền, sự thuê tàu; hợp đồng thuê tàu, giấy nhượng đất, ban đặc quyền, thuê mướn (tàu biển); (thông tục) xe cộ"
+    },
+    {
+      "title": "かたく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {家宅} • - {domicile} , nhà ở, nơi ở, (pháp lý) nơi ở cố định; sự ở, (thương nghiệp) nơi thanh toán (hối phiếu), ở tại, định chỗ ở tại (nơi nào), định chỗ ở (cho ai), (thương nghiệ",
+      "detail": "- {premises} , ngôi nhà hoặc các toà nhà khác có nhà phụ, đất đai...; cơ ngơi, business premises, cơ ngơi kinh doanh, (pháp lý) các chi tiết về tài sản, tên người... đã được ghi rõ"
+    },
+    {
+      "title": "がっち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合致} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống,",
+      "detail": "- {concurrence} , sự trùng nhau, sự xảy ra đồng thời, sự hợp lực, sự góp vào, sự tán thành, sự đồng ý, sự nhất trí, (toán học) điểm đồng qui"
+    },
+    {
+      "title": "がってん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合点} • - {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành",
+      "detail": "- {assent} , sự chuẩn y, sự phê chuẩn, sự đồng ý, sự tán thành, assent to đồng ý, tán thành (đề nghị, ý kiến, lời tuyên bố...)"
+    },
+    {
+      "title": "がてん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合点} • - {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành",
+      "detail": "- {assent} , sự chuẩn y, sự phê chuẩn, sự đồng ý, sự tán thành, assent to đồng ý, tán thành (đề nghị, ý kiến, lời tuyên bố...)"
+    },
+    {
+      "title": "かりあげる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借り上げる} • - {借上げる}",
+      "detail": "- {hire} , sự thuê; sự cho thuê, (từ Mỹ,nghĩa Mỹ) sự mướn (nhân công), tiền thuê; tiền trả công; tiền thưởng, thuê; cho thuê (nhà...), (từ Mỹ,nghĩa Mỹ) mướn, thuê (nhân công), trả "
+    },
+    {
+      "title": "かりいれる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借り入れる} • - {borrow} , vay, mượn, theo, mượn",
+      "detail": "- {rent} , chỗ rách (ở quần áo); kẽ hở (ở đám mây); khe lá, chỗ nẻ, kẽ nứt (ở mặt đất), khe núi, (nghĩa bóng) sự phân ly, sự chia rẽ (trong một đảng...), tiền thuê (nhà, đất); tô, "
+    },
+    {
+      "title": "かんばん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {乾板} • - {dry plate}",
+      "detail": "- {看板}"
+    },
+    {
+      "title": "かんらく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {歓楽} • - {pleasure} , niềm vui thích, điều thích thú, điều thú vị, điều vui thú, điều khoái trá, khoái lạc, hoan lạc; sự ăn chơi truỵ lạc, ý muốn, ý thích, làm vui lòng, làm vui ",
+      "detail": "- {merriment} , sự vui vẻ, sự hớn hở; sự vui chơi"
+    },
+    {
+      "title": "ききめ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {効き目} • - {効目}",
+      "detail": "- {利き目}"
+    },
+    {
+      "title": "ぎじょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {儀仗} • - {cortege}",
+      "detail": "- {guard} , (thể dục,thể thao) sự thủ thế, sự giữ miếng (đấu gươm, quyền Anh...), sự đề phòng, cái chắn, (quân sự) sự thay phiên gác; lính gác; đội canh gác, người bảo vệ; (số nhiề"
+    },
+    {
+      "title": "ぎてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {義弟} • - {younger brother-in-law}",
+      "detail": "- {議定}"
+    },
+    {
+      "title": "きめ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {決め} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống,",
+      "detail": "- {rule} , phép tắc, quy tắc, nguyên tắc; quy luật; điều lệ, luật lệ, thói quen, lệ thường, quyền lực, sự thống trị, thước (có) chia độ (của thợ mộc), (pháp lý) quyết định của toà "
+    },
+    {
+      "title": "きやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {規約} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống,",
+      "detail": "- {rules}"
+    },
+    {
+      "title": "きょうしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {狭小} • - {narrow} , hẹp, chật hẹp, eo hẹp, hẹp hòi, nhỏ nhen, kỹ lưỡng, tỉ mỉ, (xem) escape, (thông tục) may mà thoát được, may mà tránh được, thắng lợi đạt được một cách khó khă",
+      "detail": "- {cramped} , khó đọc (chữ), chật hẹp, tù túng, không được tự do, gò bó không thanh thoát, không phóng túng (văn)"
+    },
+    {
+      "title": "きょうてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {胸底} • - {the bottom of one's heart}",
+      "detail": "- {協定}"
+    },
+    {
+      "title": "きょうていあん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {協定案} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống",
+      "detail": "- {proposal} , sự đề nghị, sự đề xuất, điều đề nghị, dự kiến đề nghị, kế hoạch đề xuất, sự cầu hôn"
+    },
+    {
+      "title": "きょうていしょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {協定書} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống",
+      "detail": "- {protocol} , nghi thức ngoại giao, lễ tân, (the protocol) vụ lễ tân (của bộ ngoại giao), nghị định thư"
+    },
+    {
+      "title": "きょうやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {共軛} • - {(math) conjugation}",
+      "detail": "- {協約}"
+    },
+    {
+      "title": "けいごう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {契合} • - {coincidence of opinions, etc.}",
+      "detail": "- {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống, số...), "
+    },
+    {
+      "title": "けいやく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {契約} • - {contract} , hợp đồng, giao kèo, khế ước, giấy ký kết, sự ký hợp đồng, sự ký giao kèo, việc bỏ thầu, việc đấu giá, đính ước, giao ước, kết giao, nhiễm, mắc, tiêm nhiễm, ",
+      "detail": "- {compact} , sự thoả thuận, hiệp ước, hợp đồng, giao kèo, khế ước, hộp phấn sáp bỏ túi, kết, đặc, chặt, rắn chắc; chắc nịch, chật ních, chen chúc, (văn học) cô động, súc tích, (+ "
+    },
+    {
+      "title": "げんしゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {減収} • - {fall} , sự rơi, sự ngã; sự rụng xuống (lá); sự rũ xuống; sự hạ, sự sụp đổ, sự suy sụp (của một đế quốc...); sự sa sút, sự mất địa vị, sự xuống thế, sự xuống dốc (của mộ",
+      "detail": "- {decrease (in income)}"
+    },
+    {
+      "title": "けんしょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {謙称} • - {refer modestly}",
+      "detail": "- {顕彰}"
+    },
+    {
+      "title": "こう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {校} • - {-school}",
+      "detail": "- {proof} , chứng, chứng cớ, bằng chứng, sự chứng minh, sự thử, sự thử thách, sự thử súng, sự thử chất nổ; nơi thử súng, nơi thử chất nổ, ống thử, bản in thử, tiêu chuẩn, nồng độ c"
+    },
+    {
+      "title": "ごうい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {合意} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống,",
+      "detail": "- {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành"
+    },
+    {
+      "title": "こうか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {黄禍} • - {Yellow Peril}",
+      "detail": "- {後架}"
+    },
+    {
+      "title": "こうない",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {坑内} • - {within pit or (mine) shaft}",
+      "detail": "- {港内}"
+    },
+    {
+      "title": "こうのう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {効能} • - {effect} , kết quả, hiệu lực, hiệu quả, tác dụng, tác động, ảnh hưởng; ấn tượng, mục đích, ý định, (số nhiều) của, của cải, vật dụng, (vật lý) hiệu ứng, thực hiện, thi h",
+      "detail": "- {efficacy} , tính có hiệu quả; hiệu lực"
+    },
+    {
+      "title": "こうよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {公用} • - {government business}",
+      "detail": "- {public use}"
+    },
+    {
+      "title": "こうりょく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {光力} • - {the intensity or illuminating power of light}",
+      "detail": "- {効力}"
+    },
+    {
+      "title": "こける",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {転ける} • - {倒ける}",
+      "detail": "- {fall} , sự rơi, sự ngã; sự rụng xuống (lá); sự rũ xuống; sự hạ, sự sụp đổ, sự suy sụp (của một đế quốc...); sự sa sút, sự mất địa vị, sự xuống thế, sự xuống dốc (của một người.."
+    },
+    {
+      "title": "こぢんまり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {compact} , sự thoả thuận, hiệp ước, hợp đồng, giao kèo, khế ước, hộp phấn sáp bỏ túi, kết, đặc, chặt, rắn chắc; chắc nịch, chật ních, chen chúc, (văn học) cô động, súc tích, (+ ",
+      "detail": ""
+    },
+    {
+      "title": "さがる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下がる} • - {下る}",
+      "detail": "- {hang down}"
+    },
+    {
+      "title": "さく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {作} • - {work} , sự làm việc; việc, công việc, công tác, việc làm; nghề nghiệp, đồ làm ra, sản phẩm, tác phẩm, công trình xây dựng, công việc xây dựng, dụng cụ, đồ dùng, vật liệu",
+      "detail": "- {harvest} , việc gặt (lúa...), việc thu hoạch (hoa quả...); mùa gặt, vụ thu hoạch, thu hoạch, vụ gặt, (nghĩa bóng) kết quả, thu hoạch (của một việc gì), gặt hái, thu hoạch ((nghĩ"
+    },
+    {
+      "title": "さだめ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {定め} • - {law} , phép, phép tắc, luật; quy luật, định luật; điều lệ, pháp luật, luật, luật học; nghề luật sư, tiến sĩ luật khoa, toà án, việc kiện cáo, giới luật gia, (thể dục,th",
+      "detail": "- {provision} , ((thường) + for,  against) sự chuẩn bị, sự dự phòng, sự trữ sẵn, đồ dự phòng, đồ trữ sẵn, (số nhiều) lương thực cung cấp; thực phẩm dự trữ; thức ăn thức uống, điều "
+    },
+    {
+      "title": "さよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {然様} • - {so} , như thế, như vậy, cũng thế, cũng vậy, đến như thế, dường ấy, đến như vậy, thế (dùng trong câu hỏi), chừng, khoảng, (xem) ever, vân vân, (xem) far, để, để cho, đặn",
+      "detail": "- {such} , như thế, như vậy, như loại đó, thật là, quả là, đến nỗi, (như) such,and,such, cha nào con nấy, thầy nào tớ ấy, cái đó, điều đó, những cái đó, những thứ đó; những cái như"
+    },
+    {
+      "title": "さんせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {産制} • - {birth control}",
+      "detail": "- {三世}"
+    },
+    {
+      "title": "しさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {詩作} • - {composition of poem}",
+      "detail": "- {支索}"
+    },
+    {
+      "title": "したうけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下請} • - {下請け}",
+      "detail": "- {subcontract} , hợp đồng phụ, thầu lại; ký hợp đồng phụ"
+    },
+    {
+      "title": "したうけおい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下請負} • - {subcontract} , hợp đồng phụ, thầu lại; ký hợp đồng phụ",
+      "detail": ""
+    },
+    {
+      "title": "したしごと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {下仕事} • - {spade work}",
+      "detail": "- {subcontract} , hợp đồng phụ, thầu lại; ký hợp đồng phụ"
+    },
+    {
+      "title": "しっかん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {疾患} • - {disease} , bệnh, bệnh tật, (nghĩa bóng) tệ nạn; sự hủ bại (xã hội...)",
+      "detail": "- {ailment} , sự đau đớn, sự phiền não, sự lo lắng, sự ốm đau bệnh tật, sự khổ sở"
+    },
+    {
+      "title": "しっつい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {失墜} • - {abasement} , sự làm hạ phẩm giá, sự làm mất thể diện, sự làm nhục",
+      "detail": "- {fall} , sự rơi, sự ngã; sự rụng xuống (lá); sự rũ xuống; sự hạ, sự sụp đổ, sự suy sụp (của một đế quốc...); sự sa sút, sự mất địa vị, sự xuống thế, sự xuống dốc (của một người.."
+    },
+    {
+      "title": "しばる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {縛る} • - {tie} , dây buộc, dây cột, dây trói; dây giày, ca vát, nơ, nút, bím tóc, (kiến trúc) thanh nối; (từ Mỹ,nghĩa Mỹ) tà vẹt đường ray, (nghĩa bóng) mối ràng buộc, quan hệ, s",
+      "detail": "- {bind} /baund/,  bounden /'baundən/ (từ cổ,nghĩa cổ), trói, buộc, bỏ lại, ký hợp đồng học nghề, ràng buộc, chấp nhận, thừa nhận (một giao kèo, giá cả mua bán...), làm táo bón (đồ"
+    },
+    {
+      "title": "しめかためる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {締め固める} • - {compact} , sự thoả thuận, hiệp ước, hợp đồng, giao kèo, khế ước, hộp phấn sáp bỏ túi, kết, đặc, chặt, rắn chắc; chắc nịch, chật ních, chen chúc, (văn học) cô động, s",
+      "detail": ""
+    },
+    {
+      "title": "しゃくちけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借地権} • - {lease} , hợp đồng cho thuê, đem cho thuê, cho thuê theo hợp đồng, lại hoạt động, lại vui sống (sau khi ốm nặng hay sau khi một việc lo buồn), cho thuê; thuê",
+      "detail": "- {leasehold} , thuê có hợp đồng"
+    },
+    {
+      "title": "しゅうき",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {秋気} • - {autumn (fall) air}",
+      "detail": "- {宗規}"
+    },
+    {
+      "title": "しょういん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {勝因} • - {cause of victory}",
+      "detail": "- {証印}"
+    },
+    {
+      "title": "しょうだく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {承諾} • - {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành",
+      "detail": "- {acquiescence} , sự bằng lòng, sự ưng thuận, sự đồng ý; sự bằng lòng ngầm, sự mặc nhận, sự phục tùng"
+    },
+    {
+      "title": "しょうち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {承知} • - {consent} , sự đồng ý, sự ưng thuận, sự bằng lòng, sự thoả thuận; sự tán thành), tuổi kết hôn, tuổi cập kê, (xem) silence, đồng ý, ưng thuận, thoả thuận; tán thành",
+      "detail": "- {acceptance} , sự nhận, sự chấp nhận, sự chấp thuận, sự thừa nhận, sự công nhận, sự hoan nghênh, sự tán thưởng, sự tán thành; sự tin, (thương nghiệp) sự nhận thanh toán (hoá đơn)"
+    },
+    {
+      "title": "しょうちのすけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {承知之助} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giốn",
+      "detail": ""
+    },
+    {
+      "title": "しょうちのまく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {承知の幕} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giốn",
+      "detail": ""
+    },
+    {
+      "title": "しょうにん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {商人} • - {trader} , nhà buôn, thương gia, (hàng hải) tàu buôn",
+      "detail": "- {shopkeeper} , người chủ hiệu, nhân dân Anh, nước Anh"
+    },
+    {
+      "title": "しょうもん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {掌紋} • - {palm print}",
+      "detail": "- {証文}"
+    },
+    {
+      "title": "せいさく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {正朔} • - {beginning of the month or the year}",
+      "detail": "- {New Year's Day}"
+    },
+    {
+      "title": "せいやくしょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {誓約書} • - {written oath}",
+      "detail": "- {covenant} , hiệp ước, hiệp định, thoả ước; điều khoản (của bản hiệp ước...), (pháp lý) hợp đồng giao kèo, ký hiệp ước, ký kết; thoả thuận bằng giao kèo"
+    },
+    {
+      "title": "せばまる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {狭まる} • - {narrow} , hẹp, chật hẹp, eo hẹp, hẹp hòi, nhỏ nhen, kỹ lưỡng, tỉ mỉ, (xem) escape, (thông tục) may mà thoát được, may mà tránh được, thắng lợi đạt được một cách khó kh",
+      "detail": "- {contract} , hợp đồng, giao kèo, khế ước, giấy ký kết, sự ký hợp đồng, sự ký giao kèo, việc bỏ thầu, việc đấu giá, đính ước, giao ước, kết giao, nhiễm, mắc, tiêm nhiễm, ký giao k"
+    },
+    {
+      "title": "せばめる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {狭める} • - {narrow} , hẹp, chật hẹp, eo hẹp, hẹp hòi, nhỏ nhen, kỹ lưỡng, tỉ mỉ, (xem) escape, (thông tục) may mà thoát được, may mà tránh được, thắng lợi đạt được một cách khó kh",
+      "detail": "- {reduce} , giảm, giảm bớt, hạ, làm nhỏ đi, làm gầy đi, làm yếu đi, làm nghèo đi, làm cho sa sút, làm cho, khiến phải, bắt phải, đổi, biến đổi (sang một trạng thái, hình thức đơn "
+    },
+    {
+      "title": "せんぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {賎業} • - {low or meoccupation}",
+      "detail": "- {専業}"
+    },
+    {
+      "title": "そしゃく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {咀嚼} • - {bite} , sự cắn, sự ngoạm; miếng cắn; vết cắn, sự châm, sự đốt; nốt đốt (muỗi, ong...), miếng (thức ăn); thức ăn, sự đau nhức, sự nhức nhối của vết thương, sự cắn câu (c",
+      "detail": "- {租借}"
+    },
+    {
+      "title": "たおれる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {倒れる} • - {collapse} , đổ, sập, sụp, đổ sập, gãy vụn, gãy tan, suy sụp, sụp đổ, sụt giá, phá giá (tiền), xẹp, xì hơi (lốp xe...), ngã quỵ xuống, gục (vì suy nhược), méo mó, cong ",
+      "detail": "- {break down}"
+    },
+    {
+      "title": "だけつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {妥結} • - {agreement} , hiệp định, hiệp nghị, hợp đồng, giao kèo, sự bằng lòng, sự tán thành, sự đồng ý, sự thoả thuận, sự phù hợp, sự hoà hợp, (ngôn ngữ học) sự hợp (cách, giống,",
+      "detail": ""
+    },
+    {
+      "title": "あいこ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {愛顧} • - {patronage} , sự bảo trợ, sự đỡ đầu, sự lui tới của khách hàng quen, quyền ban chức cho giáo sĩ; quyền bổ nhiệm (các chức vụ hành chính...), vẻ kẻ cả, vẻ bề trên; vẻ hạ ",
+      "detail": "- {favour} , thiện ý; sự quý mến, sự đồng ý, sự thuận ý, sự chiếu cố; sự thiên vị; ân huệ; đặc ân, sự giúp đỡ, sự che chở, sự ủng hộ, vật ban cho; (từ Mỹ,nghĩa Mỹ) quà nhỏ, vật kỷ "
+    },
+    {
+      "title": "あかじ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {赤字} • - {deficit} , (tài chính) số tiền thiếu hụt (do chi lớn hơn thu)",
+      "detail": "- {go in the red}"
+    },
+    {
+      "title": "あがりだか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {上がり高} • - {revenue} , thu nhập (quốc gia), ((thường) số nhiều) lợi tức, hoa lợi (của cá nhân), ngân khố quốc gia; sở thu thuế, (định ngữ) (thuộc) hải quan",
+      "detail": "- {income} , thu nhập, doanh thu, lợi tức"
+    },
+    {
+      "title": "あがりもの",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {上がり物} • - {food offering}",
+      "detail": "- {yield} , sản lượng, hoa lợi (thửa ruộng); hiệu suất (máy...), (tài chính) lợi nhuận, lợi tức, (kỹ thuật) sự cong, sự oằn, (nông nghiệp) sản xuất, sản ra, mang lại, (tài chính) s"
+    },
+    {
+      "title": "あずかり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {預かり} • - {custody} , sự coi sóc, sự chăm sóc, sự trông nom, sự canh giữ, sự bắt giam, sự giam cầm, giao ai cho nhà chức trách",
+      "detail": "- {undecided match}"
+    },
+    {
+      "title": "あずけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {預け} • - {custody} , sự coi sóc, sự chăm sóc, sự trông nom, sự canh giữ, sự bắt giam, sự giam cầm, giao ai cho nhà chức trách",
+      "detail": "- {keeping} , sự giữ, sự giữ gìn, sự bảo quản, sự coi giữ, sự trông nom, sự bảo vệ, (pháp lý) sự giữ, sự tuân theo, (tài chính) sự giữ sổ sách, (thương nghiệp) sự quản lý (một cửa "
+    },
+    {
+      "title": "あたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {値} • - {価}",
+      "detail": "- {value} , giá trị, (thương nghiệp); (tài chính) giá cả, giá, (vật lý) năng suất, (văn học) nghĩa, ý nghĩa, (sinh vật học) bậc phân loại, (số nhiều) tiêu chuẩn, (thương nghiệp) đị"
+    },
+    {
+      "title": "あぶくぜに",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {泡銭} • - {easy money} , (Econ) Tiền dễ vay.+ Tình trạng chung của việc vay tiền dễ dàng và rẻ trong hệ thống tài chính.",
+      "detail": ""
+    },
+    {
+      "title": "あまり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {余り} • - {not very (this form only used as adverb)}",
+      "detail": "- {not much}"
+    },
+    {
+      "title": "ありがたみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {有り難み} • - {value} , giá trị, (thương nghiệp); (tài chính) giá cả, giá, (vật lý) năng suất, (văn học) nghĩa, ý nghĩa, (sinh vật học) bậc phân loại, (số nhiều) tiêu chuẩn, (thương",
+      "detail": "- {worth} , giá, đáng giá, đáng, bõ công, có, làm hết sức mình, không bảo đảm, không kèm theo cam kết gì, giá; giá cả, số lượng (hàng...) vừa giá (một số tiền nào đấy), giá trị"
+    },
+    {
+      "title": "あんせい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {安静} • - {rest} , sự nghỉ ngơi; lúc nghỉ ngơi; giấc ngủ, sự yên tâm, sự yên lòng, sự thanh thản, sự thư thái (trong tâm hồn), sự yên nghỉ (người chết), sự ngừng lại, nơi trú tạm,",
+      "detail": ""
+    },
+    {
+      "title": "あんそく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {安息} • - {rest} , sự nghỉ ngơi; lúc nghỉ ngơi; giấc ngủ, sự yên tâm, sự yên lòng, sự thanh thản, sự thư thái (trong tâm hồn), sự yên nghỉ (người chết), sự ngừng lại, nơi trú tạm,",
+      "detail": "- {repose} , sự nghỉ ngơi, sự nghỉ, sự yên tĩnh, giấc ngủ, sự phối hợp hài hoà (trong nghệ thuật), dáng ung dung, thư thái, dáng khoan thai đĩnh đạc, (kỹ thuật) góc nghỉ, đặt để, c"
+    },
+    {
+      "title": "あんまり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {余り} • - {not very (this form only used as adverb)}",
+      "detail": "- {not much}"
+    },
+    {
+      "title": "いこい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {憩い} • - {憩}",
+      "detail": "- {rest} , sự nghỉ ngơi; lúc nghỉ ngơi; giấc ngủ, sự yên tâm, sự yên lòng, sự thanh thản, sự thư thái (trong tâm hồn), sự yên nghỉ (người chết), sự ngừng lại, nơi trú tạm, chỗ nghỉ"
+    },
+    {
+      "title": "いこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {衣桁} • - {clothes rack}",
+      "detail": "- {遺香}"
+    },
+    {
+      "title": "いただく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {戴く} • - {頂く}",
+      "detail": "- {receive} , nhận, lĩnh, thu, tiếp, tiếp đón, tiếp đãi, kết nạp (ai vào một tổ chức), tiếp thu, tiếp nhận (một đề nghị...), (pháp lý) chứa chấp (đồ gian), chứa đựng, đỡ, chịu, bị;"
+    },
+    {
+      "title": "いっさつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {一冊} • - {one copy (e.g. book)}",
+      "detail": "- {一札}"
+    },
+    {
+      "title": "いんきょ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {允許} • - {permission} , sự cho phép, sự chấp nhận, phép; giấy phép",
+      "detail": "- {licence} , cho phép; cấp giấy phép, cấp môn bài, cấp đăng ký, sự cho phép; giấy phép, môn bài, đăng ký, bằng, chứng chỉ, bằng cử nhân, sự phóng túng, sự bừa bâi; sự dâm loạn, (t"
+    },
+    {
+      "title": "いんたい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {引退} • - {retire} , rời bỏ, đi ra, rút về, lui về (một nơi nào kín đáo...), đi ngủ ((cũng) to retire to bed), thôi việc; về hưu, (quân sự) rút lui, thể bỏ cuộc, cho về hưu (công ",
+      "detail": "- {隠退}"
+    },
+    {
+      "title": "いんとん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {隠遁} • - {retirement} , sự ẩn dật, nơi hẻo lánh, nơi ẩn dật, sự về hưu, sự thôi (làm việc kinh doanh...), (quân sự) sự rút lui, (thể dục,thể thao) sự bỏ cuộc, (tài chính) sự rút ",
+      "detail": "- {seclusion} , sự tách biệt, sự ẩn dật, chỗ hẻo lánh, chỗ khuất nẻo"
+    },
+    {
+      "title": "うがつ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {穿つ} • - {drill} , (kỹ thuật) mũi khoan; máy khoan, (động vật học) ốc khoan, khoan, (quân sự) sự tập luyện, (nghĩa bóng) kỷ luật chặt chẽ; sự rèn luyện thường xuyên, rèn luyện, l",
+      "detail": "- {bore} , lỗ khoan (dò mạch mỏ), nòng (súng); cỡ nòng (súng), khoan đào, xoi, lách qua, chèn (một con ngựa khác) ra khỏi vòng đua (đua ngựa), thò cổ ra (ngựa), việc chán ngắt, việ"
+    },
+    {
+      "title": "うけつけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受け付け} • - {受付}",
+      "detail": "- {receipt} , công thức (làm bánh, nấu món ăn...), đơn thuốc, sự nhận được (thơ...), ((thường) số nhiều) (thương nghiệp); (tài chính) sự thu; số thu, giấy biên nhận, biên lai (nhận"
+    },
+    {
+      "title": "うけとり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {受取} • - {受け取り}",
+      "detail": "- {受け取}"
+    },
+    {
+      "title": "うちみず",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {打ち水} • - {watering} , sự tưới, sự tưới nước, sự cho súc vật uống nước, sự pha nước, sự pha loãng (rượu, sữa...), (kỹ thuật) sự cung cấp nước (cho máy), sự làm vân sóng (cho tơ l",
+      "detail": "- {sprinkling} , sự rải, sự rắc, một ít"
+    },
+    {
+      "title": "うんえい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {雲影} • - {cloud shape}",
+      "detail": "- {運営}"
+    },
+    {
+      "title": "うんてん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {運転} • - {operation} , sự hoạt động; quá trình hoạt động, thao tác, hiệu quả, tác dụng, sự giao dịch tài chính, (y học) sự mổ xẻ; ca mổ, (quân sự) cuộc hành quân, (toán học) phép",
+      "detail": "- {motion} , sự vận động, sự chuyển đông, sự di động, cử động, cử chỉ, dáng đi, bản kiến nghị; sự đề nghị, (y học) sự đi ngoài, sự đi ỉa, máy móc, ra hiệu, ra ý"
+    },
+    {
+      "title": "えんざん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {遠山} • - {distant mountain}",
+      "detail": "- {演算}"
+    },
+    {
+      "title": "おしむ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {惜しむ} • - {be frugal}",
+      "detail": "- {be sparing}"
+    },
+    {
+      "title": "おとろえる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {衰える} • - {become weak}",
+      "detail": "- {decline} , sự sụt, sự suy tàn, sự suy sụp, sự tàn tạ, (y học) bệnh gầy mòn, sự sụt sức, nghiêng đi, dốc nghiêng đi, nghiêng mình, cúi mình, cúi đầu rũ xuống, tàn dần (ngày); xế,"
+    },
+    {
+      "title": "おびる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {佩びる} • - {wear} , sự mang; sự dùng; sự mặc, quần áo; giầy dép, sự chịu mòn, sự mặc được, sự dùng được, sự hao mòn, sự mòn; (pháp lý) sự hư hỏng (nhà cửa), (kỹ thuật) sự mòn, (tà",
+      "detail": "- {put on (sword)}"
+    },
+    {
+      "title": "おやすみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {お休み} • - {御休み}",
+      "detail": "- {holiday} , ngày lễ, ngày nghỉ, (số nhiều) kỳ nghỉ (hè, đông...), (định ngữ) (thuộc) ngày lễ, (thuộc) ngày nghỉ, nghỉ, nghỉ hè"
+    },
+    {
+      "title": "お休み",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {おやすみ} • - {holiday} , ngày lễ, ngày nghỉ, (số nhiều) kỳ nghỉ (hè, đông...), (định ngữ) (thuộc) ngày lễ, (thuộc) ngày nghỉ, nghỉ, nghỉ hè",
+      "detail": "- {absence} , sự vắng mặt, sự nghỉ (học), sự đi vắng; thời gian vắng mặt, lúc đi vắng, sự thiếu, sự không có, sự điểm danh, (xem) leave"
+    },
+    {
+      "title": "かいけい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {会計} • - {account} , sự tính toán, sự kế toán; sổ sách, kế toán, bản kê khai; bản thanh toán tiền, bản ghi những món tiền phải trả, sự thanh toán, sự trả dần, sự trả làm nhiều kỳ",
+      "detail": "- {finance} , tài chính, sở quản lý tài chính, (số nhiều) tài chính, tiền của, cấp tiền cho, bỏ vốn cho, tìm vốn cho, làm công tác tài chính, hoạt động trong ngành tài chính"
+    },
+    {
+      "title": "かいてい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {海底} • - {bottom of the ocean}",
+      "detail": "- {改定}"
+    },
+    {
+      "title": "がいろ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {街路} • - {road} , con đường, (từ Mỹ,nghĩa Mỹ) đường sắt, đường phố, cách, phương pháp, con đường (dẫn tới cái gì...), ((thường) số nhiều) (hàng hải) vũng tàu, (tục ngữ) tất cả mọ",
+      "detail": "- {street} , phố, đường phố, hàng phố (tất cả những người ở cùng một phố), (từ cổ,nghĩa cổ) đường cái, (xem) queer, vượt bất cứ ai trong một lĩnh vực nào, cùng một hoàn cảnh với ai"
+    },
+    {
+      "title": "かかく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {過客} • - {traveller (passing through)}",
+      "detail": "- {歌格}"
+    },
+    {
+      "title": "かけ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {欠け} • - {fragment} , mảnh, mảnh vỡ, khúc, đoạn, mấu (của cái gì không liên tục hay chưa hoàn thành), tác phẩm chưa hoàn thành",
+      "detail": "- {splinter} , mảnh vụn (gỗ, đá, đạn...), làm vỡ ra từng mảnh, vỡ ra từng mảnh"
+    },
+    {
+      "title": "かける",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {懸ける} • - {hang} , sự cúi xuống, sự gục xuống, dốc, mặt dốc, cách treo (một vật gì), ý riêng, nghĩa riêng; cách làm, cách nói, (thông tục) bất chấp, cóc cần, treo, mắc, treo cổ (",
+      "detail": "- {construct} , làm xây dựng (nhà cửa...), đặt (câu), vẽ (hình); dựng (vở kịch)"
+    },
+    {
+      "title": "かしもと",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貸し元} • - {financier} , chuyên gia tài chính, nhà tư bản tài chính, nhà tài phiệt, người xuất vốn, người bỏ vốn, (thường), đuốm nhoét lạu chùi phuyễn ngoại động từ, cung cấp tiền",
+      "detail": "- {gambling boss}"
+    },
+    {
+      "title": "かち",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {価値} • - {value} , giá trị, (thương nghiệp); (tài chính) giá cả, giá, (vật lý) năng suất, (văn học) nghĩa, ý nghĩa, (sinh vật học) bậc phân loại, (số nhiều) tiêu chuẩn, (thương n",
+      "detail": "- {worth} , giá, đáng giá, đáng, bõ công, có, làm hết sức mình, không bảo đảm, không kèm theo cam kết gì, giá; giá cả, số lượng (hàng...) vừa giá (một số tiền nào đấy), giá trị"
+    },
+    {
+      "title": "かねぐら",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金蔵} • - {treasure house}",
+      "detail": "- {金庫}"
+    },
+    {
+      "title": "かぶ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {蕪} • - {turnip} , (thực vật học) cây cải, củ cải",
+      "detail": "- {下部}"
+    },
+    {
+      "title": "かぶる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {被る} • - {wear} , sự mang; sự dùng; sự mặc, quần áo; giầy dép, sự chịu mòn, sự mặc được, sự dùng được, sự hao mòn, sự mòn; (pháp lý) sự hư hỏng (nhà cửa), (kỹ thuật) sự mòn, (tài",
+      "detail": "- {put on (head)}"
+    },
+    {
+      "title": "きはん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {軌範} • - {規範}",
+      "detail": "- {model} , kiểu, mẫu, mô hình, (nghĩa bóng) người làm gương, người gương mẫu, (thông tục) người giống hệt; vật giống hệt, người làm kiểu, vật làm kiểu (để vẽ, nặn tượng), người đà"
+    },
+    {
+      "title": "きゅう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {九} • - {nine} , chín, cái kỳ lạ nhất thời, số chín, (đánh bài) quân chín, (từ Mỹ,nghĩa Mỹ),  (thể dục,thể thao) đội bóng chín người, (the nine) (thần thoại,thần học) chín nàng t",
+      "detail": "- {旧}"
+    },
+    {
+      "title": "きゅうけい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {宮刑} • - {castration} , sự thiến, (nghĩa bóng) sự cắt xén đoạn dở, sự cắt xén đoạn thừa (trong một cuốn sách...)",
+      "detail": "- {confinement in palace}"
+    },
+    {
+      "title": "きゅうし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {急死} • - {sudden death}",
+      "detail": "- {窮死}"
+    },
+    {
+      "title": "きゅうそく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {休足} • - {resting} , (thực vật học) nghỉ ngơi; có vẻ không sinh trưởng; (sinh vật học) không hoạt động tích cực",
+      "detail": "- {休息}"
+    },
+    {
+      "title": "きゅうよう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {急用} • - {urgent business}",
+      "detail": "- {給養}"
+    },
+    {
+      "title": "きる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {斬る} • - {behead} , chặt đầu, chém đầu",
+      "detail": "- {murder} , tội giết người, tội ám sát, la ó om sòm, (từ Mỹ,nghĩa Mỹ),  (từ lóng) nghịch ngợm (phá phách...) mà không bị làm sao, tất cả điều bí mật bị lộ; vụ âm mưu đã bị khám ph"
+    },
+    {
+      "title": "きんけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金券} • - {gold certificate} , (Econ) Giấy chứng gửi vàng.+ Một phương tiện ghi nợ hay giấy bạc do Bộ tài chính phát hành thể hiện ý muốn của Bộ tài chính biến một lượng vàng nhất",
+      "detail": "- {金権}"
+    },
+    {
+      "title": "きんこ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {禁固} • - {imprisonment} , sự bỏ tù, sự tống giam, sự giam cầm, (nghĩa bóng) sự giam hãm, sự o bế",
+      "detail": "- {禁錮}"
+    },
+    {
+      "title": "きんゆうがい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金融街} • - {Wall Street} , (từ Mỹ,nghĩa Mỹ) phố Uôn (ở Niu,oóc, khu tập trung những nhà tư bản tài chính Mỹ)",
+      "detail": ""
+    },
+    {
+      "title": "きんゆうしほん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金融資本} • - {financial capital} , (Econ) Vốn tài chính.+ Tài sản có khả năng chuyển hoán khác với tài sản vật chất của một công ty.",
+      "detail": ""
+    },
+    {
+      "title": "きんゆうリスク",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {金融リスク} • - {financial risk} , (Econ) Rủi ro tài chính.+ Xem CORPORATE RISK",
+      "detail": ""
+    },
+    {
+      "title": "くっする",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {屈する} • - {yield} , sản lượng, hoa lợi (thửa ruộng); hiệu suất (máy...), (tài chính) lợi nhuận, lợi tức, (kỹ thuật) sự cong, sự oằn, (nông nghiệp) sản xuất, sản ra, mang lại, (tà",
+      "detail": "- {bend} , chỗ uốn, chỗ cong; chỗ rẽ, khuỷ (tay, chân), (hàng hải) chỗ nối (hai đầu dây); chỗ thắt nút, the bends (thông tục) bệnh khí ép, bệnh thợ lặn, cúi xuống; cong xuống; uốn "
+    },
+    {
+      "title": "くっぷく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {屈伏} • - {屈服}",
+      "detail": "- {yielding} , mềm, dẻo, đàn hồi, mềm mỏng, hay nhân nhượng, dễ tính, (nông nghiệp); (tài chính) đang sinh lợi, (kỹ thuật) cong, oằn"
+    },
+    {
+      "title": "くなん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {苦難} • - {trial} , sự thử, (pháp lý) việc xét xử, sự xử án, điều thử thách; nỗi gian nan, (tài chính), (hàng không)",
+      "detail": ""
+    },
+    {
+      "title": "くら",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {鞍} • - {saddle} , yên ngựa, yên xe, đèo (giữa hai đỉnh núi), vật hình yên, đang cưỡi ngựa; (nghĩa bóng) tại chức, đang nắm chính quyền, phê bình đúng (sai) người nào, thắng yên ",
+      "detail": "- {蔵}"
+    },
+    {
+      "title": "くらばらい",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {蔵払い} • - {clearance} , sự dọn quang, (hàng hải) sự rời bến, sự thanh toán các khoản thuế để rời bến, khoảng hở, khoảng trống; độ hở, độ trống, phép nghỉ, phép giải ngũ, phép thô",
+      "detail": ""
+    },
+    {
+      "title": "けっさんほうこく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {決算報告} • - {financial statement} , (Econ) Báo cáo tài chính.",
+      "detail": ""
+    },
+    {
+      "title": "けっそん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {欠損} • - {deficit} , (tài chính) số tiền thiếu hụt (do chi lớn hơn thu)",
+      "detail": "- {shortage} , sự thiếu; số lượng thiếu"
+    },
+    {
+      "title": "こうはん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {鋼板} • - {甲鈑}",
+      "detail": "- {steel sheet}"
+    },
+    {
+      "title": "こく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {石} • - {volume measure (approx. 180l, 5 bushels, 10 cub.ft)}",
+      "detail": "- {酷}"
+    },
+    {
+      "title": "こころみ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {試み} • - {trial} , sự thử, (pháp lý) việc xét xử, sự xử án, điều thử thách; nỗi gian nan, (tài chính), (hàng không)",
+      "detail": "- {experiment} , iks'periment//eks,peri'mentəlaiz/ (experimentalize) /eks,peri'mentəlaiz/, (+ on,  with) thí nghiệm, thử, cuộc thí nghiệm, sự thí nghiệm, sự thử"
+    },
+    {
+      "title": "こじんローン",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {個人ローン} • - {personal loan} , (Econ) Khoản vay cho cá nhân.+ Khoản vay do ngân hàng và một số thể chế tài chính khác quy định cho những người đi vay mang tính cá nhân (có nghĩa l",
+      "detail": ""
+    },
+    {
+      "title": "ごぶ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {五分} • - {half} , (một) nửa, phân chia đôi, nửa giờ, ba mươi phút, phần thưởng một nửa (không hoàn toàn là một nửa), học kỳ (ở những trường học có hai học kỳ trong một năm), vợ, ",
+      "detail": "- {50%}"
+    },
+    {
+      "title": "ごぶごぶ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {五分五分} • - {evenly matches}",
+      "detail": "- {tie} , dây buộc, dây cột, dây trói; dây giày, ca vát, nơ, nút, bím tóc, (kiến trúc) thanh nối; (từ Mỹ,nghĩa Mỹ) tà vẹt đường ray, (nghĩa bóng) mối ràng buộc, quan hệ, sự ràng bu"
+    },
+    {
+      "title": "ざいか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {在荷} • - {stock} , kho dữ trữ, kho; hàng trong kho, (tài chính) vốn; cổ phân, (thực vật học) thân chính, (thực vật học) gốc ghép, để (đe), báng (súng), cán, chuôi, nguyên vật liệ",
+      "detail": "- {goods on hand}"
+    },
+    {
+      "title": "ざいかいじん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {財界人} • - {financier} , chuyên gia tài chính, nhà tư bản tài chính, nhà tài phiệt, người xuất vốn, người bỏ vốn, (thường), đuốm nhoét lạu chùi phuyễn ngoại động từ, cung cấp tiền",
+      "detail": ""
+    },
+    {
+      "title": "さいけん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {債券} • - {bond} , dây đai, đay buộc; ((nghĩa bóng)) mối quan hệ, mối ràng buộc, giao kèo, khế ước, lời cam kết, (tài chính) phiếu nợ, bông, (số nhiều) gông cùm, xiềng xích, sự tù",
+      "detail": "- {debenture} , giấy nợ"
+    },
+    {
+      "title": "ざいこ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {在庫} • - {stockpile} , kho dữ trữ, dự trữ",
+      "detail": "- {stock} , kho dữ trữ, kho; hàng trong kho, (tài chính) vốn; cổ phân, (thực vật học) thân chính, (thực vật học) gốc ghép, để (đe), báng (súng), cán, chuôi, nguyên vật liệu, dòng d"
+    },
+    {
+      "title": "さいばん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {歳晩} • - {year's end}",
+      "detail": "- {裁判}"
+    },
+    {
+      "title": "さぎょう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {作業} • - {work} , sự làm việc; việc, công việc, công tác, việc làm; nghề nghiệp, đồ làm ra, sản phẩm, tác phẩm, công trình xây dựng, công việc xây dựng, dụng cụ, đồ dùng, vật liệ",
+      "detail": "- {operation} , sự hoạt động; quá trình hoạt động, thao tác, hiệu quả, tác dụng, sự giao dịch tài chính, (y học) sự mổ xẻ; ca mổ, (quân sự) cuộc hành quân, (toán học) phép tính, ph"
+    },
+    {
+      "title": "さげる",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {提げる} • - {take along}",
+      "detail": "- {hold in the hand}"
+    },
+    {
+      "title": "さしゆるす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {差し許す} • - {allow} , cho phép để cho, thừa nhận, công nhận, chấp nhận, cho, cấp cho, trợ cấp, cấp phát, (thương nghiệp); (tài chính) trừ bớt; thêm, (+ for) kể đến, tính đến; chiế",
+      "detail": "- {forgive} , tha, tha thứ, miễn nợ (cho ai), miễn (nợ), tha thứ"
+    },
+    {
+      "title": "さどう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {作動} • - {operation} , sự hoạt động; quá trình hoạt động, thao tác, hiệu quả, tác dụng, sự giao dịch tài chính, (y học) sự mổ xẻ; ca mổ, (quân sự) cuộc hành quân, (toán học) phép",
+      "detail": "- {functioning}"
+    },
+    {
+      "title": "あずける",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {預ける} • - {give incustody}",
+      "detail": "- {leave (child) in the care of}"
+    },
+    {
+      "title": "あたまきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {頭金} • - {down payment} , sự trả tiền mặt",
+      "detail": "- {deposit} , vật gửi, tiền gửi, tiền ký quỹ, tiền đặc cọc, chất lắng, vật lắng, (địa lý,địa chất) khoáng sản; mỏ, gửi (tiền, đồ vật...), gửi (tiền) ở ngân hàng, gửi (tiền) ký quỹ,"
+    },
+    {
+      "title": "えだ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {枝} • - {branch} , cành cây, nhánh (sông); ngả (đường)..., chi (của một dòng họ...); chi nhánh (ngân hàng...); ngành (sản xuất; mậu dịch...), (xem) root, ((thường) + out,  forth)",
+      "detail": "- {bow} , cái cung, vĩ (viôlông), cầu vồng, cái nơ con bướm, cốt yên ngựa ((cũng) saddke), (điện học) cần lấy điện (xe điện...), (kiến trúc) vòm, (nghĩa bóng) nói ngoa; cường điệu,"
+    },
+    {
+      "title": "えだわかれ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {枝分かれ} • - {ramification} , sự phân nhánh, sự chia nhánh, nhánh, chi nhánh",
+      "detail": "- {branch} , cành cây, nhánh (sông); ngả (đường)..., chi (của một dòng họ...); chi nhánh (ngân hàng...); ngành (sản xuất; mậu dịch...), (xem) root, ((thường) + out,  forth) đâm càn"
+    },
+    {
+      "title": "おりかばん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {折り鞄} • - {briefcase} , cái cặp để giấy tờ, tài liệu",
+      "detail": "- {portfolio} , cặp (giấy tờ, hồ sơ), danh sách vốn đầu tư (của một công ty, một nhà ngân hàng), (nghĩa bóng) chức vị bộ trưởng"
+    },
+    {
+      "title": "かしこし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {貸し越し} • - {overdraft} , sự rút quá số tiền gửi (ngân hàng)",
+      "detail": ""
+    },
+    {
+      "title": "かのう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {可能} • - {possible} , có thể, có thể được, có thể làm được, có thể xảy ra, có thể chơi (với) được, có thể chịu đựng được, sự có thể, điểm số cao nhất có thể đạt được (tập bắn...)",
+      "detail": "- {practicable} , làm được, thực hiện được, thực hành được, dùng được, đi được, qua lại được (đường xá, bến phà), (sân khấu) thực (cửa sổ...)"
+    },
+    {
+      "title": "かのうきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {化膿菌} • - {suppurative germ}",
+      "detail": "- {仮納金}"
+    },
+    {
+      "title": "かぶり",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "@過振り • - (ngân hàng) sự rút quá số tiền gửi",
+      "detail": "- (xây dựng) lớp bê tông bảo vệ cốt thép"
+    },
+    {
+      "title": "かりこし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借り越し} • - {outstanding debt}",
+      "detail": "- {overdraft} , sự rút quá số tiền gửi (ngân hàng)"
+    },
+    {
+      "title": "かりこしきん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借り越し金} • - {overdraft} , sự rút quá số tiền gửi (ngân hàng)",
+      "detail": "- {outstanding debt}"
+    },
+    {
+      "title": "かりこす",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {借り越す} • - {overdraw} , rút quá số tiền gửi (ngân hàng), phóng đại, cường điệu, cường điệu quá hoá hỏng",
+      "detail": ""
+    },
+    {
+      "title": "きし",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {己巳} • - {sixth of the sexagenary cycle}",
+      "detail": "- {棋士}"
+    },
+    {
+      "title": "きたく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {帰宅} • - {returning home}",
+      "detail": "- {寄託}"
+    },
+    {
+      "title": "ぎゃくかいてん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {逆回転} • - {spinning the opposite way}",
+      "detail": "- {backspin (tennis, baseball)}"
+    },
+    {
+      "title": "きょうたく",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {凶宅} • - {unlucky house}",
+      "detail": "- {教卓}"
+    },
+    {
+      "title": "きょうたくしゃ",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {供託者} • - {depositor} , người gửi đồ vật; người gửi tiền (ở ngân hàng), máy làn lắng",
+      "detail": ""
+    },
+    {
+      "title": "ぎんこう",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {銀坑} • - {銀鉱}",
+      "detail": "- {silver mine}"
+    },
+    {
+      "title": "ぎんこういん",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {銀行員} • - {bank employee}",
+      "detail": "- {banker} , chủ ngân hàng, giám đốc ngân hàng, người có cổ phần ở ngân hàng, nhà cái (đánh bạc), bài banke, để tôi cho anh ấy vay số tiền anh cần, thợ đấu, thợ làm đất, ngựa (đua,"
+    },
+    {
+      "title": "ぎんこうか",
+      "reading": "Từ vựng chuyên ngành",
+      "subtitle": "- {銀行家} • - {banker} , chủ ngân hàng, giám đốc ngân hàng, người có cổ phần ở ngân hàng, nhà cái (đánh bạc), bài banke, để tôi cho anh ấy vay số tiền anh cần, thợ đấu, thợ làm đất, ",
+      "detail": ""
     }
   ]
 }

@@ -34,20 +34,20 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Cơ khí – Xây dựng – Nhà máy",
     "subtitle": "An toàn lao động, 5S, gia công, công trường tại Nhật",
-    "itemCount": 25,
-    "sizeLabel": "~5 KB",
+    "itemCount": 400,
+    "sizeLabel": "~146 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_engineering.json",
-    "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Cơ khí – Xây dựng từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_hospitality",
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Nhà hàng – Khách sạn",
     "subtitle": "Kính ngữ phục vụ (Omotenashi), lễ tân, đặt bàn, thanh toán",
-    "itemCount": 22,
-    "sizeLabel": "~5 KB",
+    "itemCount": 300,
+    "sizeLabel": "~106 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_hospitality.json",
-    "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Nhà hàng – Khách sạn từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_interviews_extra",
@@ -64,10 +64,10 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật IT & BrSE",
     "subtitle": "Thuật ngữ lập trình, dự án phần mềm, họp khách hàng Nhật",
-    "itemCount": 30,
-    "sizeLabel": "~6 KB",
+    "itemCount": 300,
+    "sizeLabel": "~97 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_it_brse.json",
-    "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc chuyên ngành IT từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_jlpt_practice",
@@ -84,20 +84,20 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Điều dưỡng (Kaigo)",
     "subtitle": "Từ vựng chăm sóc người cao tuổi, viện dưỡng lão tại Nhật",
-    "itemCount": 25,
-    "sizeLabel": "~5 KB",
+    "itemCount": 350,
+    "sizeLabel": "~127 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_kaigo.json",
-    "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Y tế – Điều dưỡng từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   },
   {
     "id": "pack_kanji_compounds",
     "category": "Chuyên sâu JLPT",
     "title": "Từ ghép Hán tự (Jukugo) trọng tâm N3–N1",
     "subtitle": "Các từ ghép 2 chữ Kanji xuất hiện nhiều nhất trong đọc hiểu & báo chí Nhật",
-    "itemCount": 20,
-    "sizeLabel": "~4 KB",
+    "itemCount": 500,
+    "sizeLabel": "~138 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_kanji_compounds.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc 500+ Từ ghép Hán tự (Jukugo) từ OVDP (GNU GPL v2+)"
   },
   {
     "id": "pack_keigo_business",
@@ -144,9 +144,9 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Xuất nhập khẩu & Văn phòng",
     "subtitle": "Thuật ngữ thương mại, chứng từ hải quan, hợp đồng, email công sở",
-    "itemCount": 22,
-    "sizeLabel": "~5 KB",
+    "itemCount": 400,
+    "sizeLabel": "~139 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_trade.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
+    "source": "Biên soạn gốc kết hợp trích lọc Kinh tế – Xuất nhập khẩu từ OVDP (GNU GPL v2+) & Wiktionary (CC BY-SA 4.0)"
   }
 ]
