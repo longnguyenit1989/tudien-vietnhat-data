@@ -64,6 +64,126 @@
       "reading": "ふじさん (Fujisan)",
       "subtitle": "Núi Phú Sĩ (3.776m) — Biểu tượng của Nhật Bản",
       "detail": "晴れた日は東京からも富士山が見えます。"
+    },
+    {
+      "title": "青森",
+      "reading": "あおもり (Aomori)",
+      "subtitle": "Tỉnh Aomori — Nổi tiếng táo ngon nhất Nhật Bản",
+      "detail": "青森のりんごは甘くて美味しいです。"
+    },
+    {
+      "title": "仙台",
+      "reading": "せんだい (Sendai)",
+      "subtitle": "Sendai (Miyagi) — Thành phố cây xanh vùng Tohoku",
+      "detail": "仙台の牛タンはとても有名です。"
+    },
+    {
+      "title": "千葉",
+      "reading": "ちば (Chiba)",
+      "subtitle": "Tỉnh Chiba — Có sân bay quốc tế Narita & Disneyland",
+      "detail": "成田空港は千葉県にあります。"
+    },
+    {
+      "title": "埼玉",
+      "reading": "さいたま (Saitama)",
+      "subtitle": "Tỉnh Saitama — Giáp phía Bắc Tokyo, chi phí sống hợp lý",
+      "detail": "埼玉から東京へ電車で通勤しています。"
+    },
+    {
+      "title": "静岡",
+      "reading": "しずおか (Shizuoka)",
+      "subtitle": "Tỉnh Shizuoka — Nổi tiếng trà xanh và núi Phú Sĩ",
+      "detail": "静岡はお茶の産地として知られています。"
+    },
+    {
+      "title": "金沢",
+      "reading": "かなざわ (Kanazawa)",
+      "subtitle": "Kanazawa (Ishikawa) — Phố cổ và vườn Kenrokuen",
+      "detail": "金沢の兼六園は日本三名園の一つです。"
+    },
+    {
+      "title": "神戸",
+      "reading": "こうべ (Koube)",
+      "subtitle": "Kobe (Hyogo) — Thành phố cảng đẹp & thịt bò Kobe",
+      "detail": "神戸の港の景色はとてもおしゃれです。"
+    },
+    {
+      "title": "奈良",
+      "reading": "なら (Nara)",
+      "subtitle": "Nara — Cố đô nổi tiếng công viên hươu & chùa Todaiji",
+      "detail": "奈良公園では鹿にせんべいをあげられます。"
+    },
+    {
+      "title": "広島",
+      "reading": "ひろしま (Hiroshima)",
+      "subtitle": "Hiroshima — Đảo Miyajima & bánh xèo Okonomiyaki",
+      "detail": "広島の宮島は世界遺産に登録されています。"
+    },
+    {
+      "title": "沖縄",
+      "reading": "おきなわ (Okinawa)",
+      "subtitle": "Okinawa — Thiên đường biển đảo phía Nam Nhật Bản",
+      "detail": "沖縄の海は透き通っていて美しいです。"
+    },
+    {
+      "title": "秋葉原",
+      "reading": "あきはばら (Akihabara)",
+      "subtitle": "Akihabara (Tokyo) — Thiên đường đồ điện tử & Anime",
+      "detail": "秋葉原でパソコンの部品を買いました。"
+    },
+    {
+      "title": "原宿",
+      "reading": "はらじゅく (Harajuku)",
+      "subtitle": "Harajuku (Tokyo) — Khu thời trang trẻ & đền Meiji",
+      "detail": "休日に原宿と明治神宮を散策しました。"
+    },
+    {
+      "title": "浅草",
+      "reading": "あさくさ (Asakusa)",
+      "subtitle": "Asakusa (Tokyo) — Chùa cổ Senso-ji & cổng Kaminarimon",
+      "detail": "浅草の雷門で記念写真を撮りました。"
+    },
+    {
+      "title": "上野",
+      "reading": "うえの (Ueno)",
+      "subtitle": "Ueno (Tokyo) — Công viên hoa anh đào & chợ Ameyoko",
+      "detail": "上野公園は春の花見スポットです。"
+    },
+    {
+      "title": "池袋",
+      "reading": "いけぶくろ (Ikebukuro)",
+      "subtitle": "Ikebukuro (Tokyo) — Ga lớn nhộn nhịp phía Tây Bắc Tokyo",
+      "detail": "池袋には美味しいラーメン屋がたくさんあります。"
+    },
+    {
+      "title": "品川",
+      "reading": "しながわ (Shinagawa)",
+      "subtitle": "Ga Shinagawa — Trạm dừng Shinkansen & trung tâm văn phòng",
+      "detail": "品川駅から新幹線に乗って大阪へ行きます。"
+    },
+    {
+      "title": "難波",
+      "reading": "なんば (Namba)",
+      "subtitle": "Namba (Osaka) — Khu ăn uống & mua sắm sầm uất nhất Osaka",
+      "detail": "大阪に来たら難波の道頓堀へ行きたいです。"
+    },
+    {
+      "title": "梅田",
+      "reading": "うめだ (Umeda)",
+      "subtitle": "Umeda (Osaka) — Trung tâm thương mại & ga lớn phía Bắc Osaka",
+      "detail": "梅田駅は地下街がとても広いです。"
+    },
+    {
+      "title": "博多",
+      "reading": "はかた (Hakata)",
+      "subtitle": "Ga Hakata (Fukuoka) — Cửa ngõ Kyushu & món mì Hakata Ramen",
+      "detail": "博多ラーメンは細麺で豚骨スープが特徴です。"
+    },
+    {
+      "title": "札幌",
+      "reading": "さっぽろ (Sapporo)",
+      "subtitle": "Sapporo (Hokkaido) — Thành phố lễ hội tuyết nổi tiếng",
+      "detail": "札幌の冬は街全体が雪で真っ白になります。"
     }
   ]
 }

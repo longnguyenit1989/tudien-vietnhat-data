@@ -76,6 +76,84 @@
       "reading": "にんちしょう",
       "subtitle": "Chứng sa sút trí tuệ",
       "detail": "認知症の方には優しく寄り添って話します。"
+    },
+    {
+      "title": "見守り",
+      "reading": "みまもり",
+      "subtitle": "Quan sát, trông chừng an toàn",
+      "detail": "転倒しないよう廊下で見守りを行います。"
+    },
+    {
+      "title": "リハビリ",
+      "reading": "リハビリ",
+      "subtitle": "Phục hồi chức năng (Rehab)",
+      "detail": "午後は理学療法士とリハビリをします。"
+    },
+    {
+      "title": "介護記録",
+      "reading": "かいごきろく",
+      "subtitle": "Hồ sơ ghi chép chăm sóc",
+      "detail": "食事量と体調を介護記録に記入します。"
+    },
+    {
+      "title": "口腔ケア",
+      "reading": "こうくうケア",
+      "subtitle": "Chăm sóc vệ sinh răng miệng",
+      "detail": "食後の口腔ケアで誤嚥性肺炎を防ぎます。"
+    },
+    {
+      "title": "清拭",
+      "reading": "せいしき",
+      "subtitle": "Lau người (khi không tắm được)",
+      "detail": "体調が悪い日は温かいタオルで清拭します。"
+    },
+    {
+      "title": "更衣介助",
+      "reading": "こういかいじょ",
+      "subtitle": "Hỗ trợ thay quần áo",
+      "detail": "季節に合わせた服で更衣介助します。"
+    },
+    {
+      "title": "体位変換",
+      "reading": "たいいへんかん",
+      "subtitle": "Trở mình / Đổi tư thế nằm",
+      "detail": "褥瘡を防ぐため二時間ごとに体位変換します。"
+    },
+    {
+      "title": "褥瘡",
+      "reading": "じょくそう",
+      "subtitle": "Vết loét do nằm lâu (Bedsores)",
+      "detail": "体圧分散マットで褥瘡を予防します。"
+    },
+    {
+      "title": "誤嚥",
+      "reading": "ごえん",
+      "subtitle": "Sặc thức ăn vào khí quản",
+      "detail": "とろみをつけて誤嚥を防止します。"
+    },
+    {
+      "title": "レクリエーション",
+      "reading": "レクリエーション",
+      "subtitle": "Hoạt động giải trí tập thể",
+      "detail": "午後は歌や体操のレクリエーションがあります。"
+    },
+    {
+      "title": "ナースコール",
+      "reading": "ナースコール",
+      "subtitle": "Chuông gọi điều dưỡng",
+      "detail": "ナースコールが鳴ったらすぐ駆けつけます。"
+    },
+    {
+      "title": "感染症対策",
+      "reading": "かんせんしょうたいさく",
+      "subtitle": "Phòng chống bệnh truyền nhiễm",
+      "detail": "手洗いと換気で感染症対策を徹底します。"
+    },
+    {
+      "title": "ご家族",
+      "reading": "ごかぞく",
+      "subtitle": "Gia đình người cao tuổi",
+      "detail": "面会に来られたご家族へ近況を伝えます。"
     }
   ]
 }

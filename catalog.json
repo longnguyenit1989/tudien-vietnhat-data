@@ -14,8 +14,8 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Cơ khí – Xây dựng – Nhà máy",
     "subtitle": "An toàn lao động, 5S, gia công, công trường tại Nhật",
-    "itemCount": 12,
-    "sizeLabel": "~3 KB",
+    "itemCount": 25,
+    "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_engineering.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
   },
@@ -24,8 +24,8 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Nhà hàng – Khách sạn",
     "subtitle": "Kính ngữ phục vụ (Omotenashi), lễ tân, đặt bàn, thanh toán",
-    "itemCount": 10,
-    "sizeLabel": "~2 KB",
+    "itemCount": 22,
+    "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_hospitality.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
   },
@@ -44,8 +44,8 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật IT & BrSE",
     "subtitle": "Thuật ngữ lập trình, dự án phần mềm, họp khách hàng Nhật",
-    "itemCount": 15,
-    "sizeLabel": "~3 KB",
+    "itemCount": 30,
+    "sizeLabel": "~6 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_it_brse.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
   },
@@ -54,8 +54,8 @@
     "category": "Đề luyện JLPT",
     "title": "Luyện đề trắc nghiệm JLPT (N5–N1)",
     "subtitle": "Câu hỏi luyện thi ngữ pháp & từ vựng có giải thích đáp án",
-    "itemCount": 5,
-    "sizeLabel": "~2 KB",
+    "itemCount": 15,
+    "sizeLabel": "~6 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_jlpt_practice.json",
     "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
   },
@@ -64,8 +64,8 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Điều dưỡng (Kaigo)",
     "subtitle": "Từ vựng chăm sóc người cao tuổi, viện dưỡng lão tại Nhật",
-    "itemCount": 12,
-    "sizeLabel": "~3 KB",
+    "itemCount": 25,
+    "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_kaigo.json",
     "source": "Biên soạn gốc (Nihongo Việt — 100% Original)"
   },
@@ -74,8 +74,8 @@
     "category": "Gói mở rộng",
     "title": "Địa danh, Ga tàu & Tỉnh thành Nhật Bản",
     "subtitle": "Cách đọc & ý nghĩa các thành phố, ga tàu, địa danh nổi tiếng tại Nhật",
-    "itemCount": 10,
-    "sizeLabel": "~3 KB",
+    "itemCount": 30,
+    "sizeLabel": "~7 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_places_names.json",
     "source": "Biên soạn gốc (Tương thích mở rộng với JMnedict CC BY-SA 4.0)"
   },
@@ -84,8 +84,8 @@
     "category": "Gói mở rộng",
     "title": "Câu ví dụ song ngữ thực chiến (Mở rộng)",
     "subtitle": "Mẫu câu giao tiếp & phản xạ tự nhiên hàng ngày tại Nhật",
-    "itemCount": 8,
-    "sizeLabel": "~2 KB",
+    "itemCount": 20,
+    "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_sentences.json",
     "source": "Biên soạn gốc (Tương thích mở rộng với Tatoeba CC BY 2.0)"
   },
@@ -94,8 +94,8 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Nhật Xuất nhập khẩu & Văn phòng",
     "subtitle": "Thuật ngữ thương mại, chứng từ hải quan, hợp đồng, email công sở",
-    "itemCount": 10,
-    "sizeLabel": "~2 KB",
+    "itemCount": 22,
+    "sizeLabel": "~5 KB",
     "url": "https://tudien-vietnhat-data.pages.dev/pack_trade.json",
     "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)"
   }

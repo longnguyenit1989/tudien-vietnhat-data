@@ -94,6 +94,96 @@
       "reading": "さいてきか",
       "subtitle": "Tối ưu hóa (Optimization)",
       "detail": "検索クエリの最適化を行いました。"
+    },
+    {
+      "title": "サーバー",
+      "reading": "サーバー",
+      "subtitle": "Máy chủ (Server)",
+      "detail": "サーバーの負荷を確認します。"
+    },
+    {
+      "title": "データベース",
+      "reading": "データベース",
+      "subtitle": "Cơ sở dữ liệu (Database)",
+      "detail": "データベースのバックアップを取ります。"
+    },
+    {
+      "title": "ソースコード",
+      "reading": "ソースコード",
+      "subtitle": "Mã nguồn (Source code)",
+      "detail": "ソースコードをレビューしてもらいます。"
+    },
+    {
+      "title": "デプロイ",
+      "reading": "デプロイ",
+      "subtitle": "Triển khai lên server (Deploy)",
+      "detail": "今夜十時に本番環境へデプロイします。"
+    },
+    {
+      "title": "リリース",
+      "reading": "リリース",
+      "subtitle": "Phát hành sản phẩm (Release)",
+      "detail": "新バージョンを無事にリリースしました。"
+    },
+    {
+      "title": "修正",
+      "reading": "しゅうせい",
+      "subtitle": "Chỉnh sửa / Sửa lỗi (Fix)",
+      "detail": "指摘された箇所を修正しました。"
+    },
+    {
+      "title": "実装",
+      "reading": "じっそう",
+      "subtitle": "Lập trình / Hiện thực hóa (Implement)",
+      "detail": "新機能の実装が完了しました。"
+    },
+    {
+      "title": "見積もり",
+      "reading": "みつもり",
+      "subtitle": "Ước lượng công sức / thời gian (Estimate)",
+      "detail": "追加機能の工数見積もりを出します。"
+    },
+    {
+      "title": "工数",
+      "reading": "こうすう",
+      "subtitle": "Số công / Man-month",
+      "detail": "このタスクの工数は三日です。"
+    },
+    {
+      "title": "課題管理",
+      "reading": "かだいかんり",
+      "subtitle": "Quản lý đầu việc / Issue tracking",
+      "detail": "チケットで課題管理を徹底します。"
+    },
+    {
+      "title": "議事録",
+      "reading": "ぎじろく",
+      "subtitle": "Biên bản cuộc họp (Minutes)",
+      "detail": "打ち合わせの議事録を共有します。"
+    },
+    {
+      "title": "画面遷移",
+      "reading": "がめんせんい",
+      "subtitle": "Luồng chuyển màn hình (Screen flow)",
+      "detail": "画面遷移図をもとに設計します。"
+    },
+    {
+      "title": "API連携",
+      "reading": "エーピーアイれんけい",
+      "subtitle": "Tích hợp API",
+      "detail": "外部サービスとAPI連携します。"
+    },
+    {
+      "title": "障害対応",
+      "reading": "しょうがいたいおう",
+      "subtitle": "Xử lý sự cố hệ thống (Incident)",
+      "detail": "深夜の障害対応お疲れ様でした。"
+    },
+    {
+      "title": "引き継ぎ",
+      "reading": "ひきつぎ",
+      "subtitle": "Bàn giao công việc (Handover)",
+      "detail": "後任のエンジニアへ引き継ぎます。"
     }
   ]
 }

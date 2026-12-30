@@ -64,6 +64,78 @@
       "reading": "りょうしゅうしょ",
       "subtitle": "Hóa đơn đỏ / Biên lai",
       "detail": "領収書は必要でしょうか。"
+    },
+    {
+      "title": "ご予約",
+      "reading": "ごよやく",
+      "subtitle": "Đặt trước (phòng/bàn)",
+      "detail": "ご予約のお名前をお伺いできますか。"
+    },
+    {
+      "title": "ご案内",
+      "reading": "ごあんない",
+      "subtitle": "Hướng dẫn / Dẫn chỗ",
+      "detail": "お席へご案内いたします。"
+    },
+    {
+      "title": "お待たせいたしました",
+      "reading": "おまたせいたしました",
+      "subtitle": "Xin lỗi đã để quý khách đợi lâu",
+      "detail": "大変お待たせいたしました。ご注文のお品です。"
+    },
+    {
+      "title": "お召し上がり",
+      "reading": "おめしあがり",
+      "subtitle": "Dùng bữa (kính ngữ)",
+      "detail": "店内でお召し上がりですか。"
+    },
+    {
+      "title": "おすすめ",
+      "reading": "おすすめ",
+      "subtitle": "Món gợi ý / Đặc sản",
+      "detail": "本日のおすすめは季節の天ぷらです。"
+    },
+    {
+      "title": "お下げしてもよろしいですか",
+      "reading": "おさげしてもよろしいですか",
+      "subtitle": "Tôi dọn đĩa này đi được không ạ?",
+      "detail": "空いたお皿をお下げしてもよろしいですか。"
+    },
+    {
+      "title": "大浴場",
+      "reading": "だいよくじょう",
+      "subtitle": "Phòng tắm lớn (nhà nghỉ/khách sạn)",
+      "detail": "大浴場は夜十二時までご利用いただけます。"
+    },
+    {
+      "title": "アメニティ",
+      "reading": "アメニティ",
+      "subtitle": "Đồ dùng tiện ích trong phòng",
+      "detail": "歯ブラシなどのアメニティはロビーにございます。"
+    },
+    {
+      "title": "荷物預かり",
+      "reading": "にもつあずかり",
+      "subtitle": "Gửi hành lý tại lễ tân",
+      "detail": "チェックアウト後の荷物預かりも可能です。"
+    },
+    {
+      "title": "お見送り",
+      "reading": "おみおくり",
+      "subtitle": "Tiễn khách",
+      "detail": "玄関まで丁寧にお見送りいたします。"
+    },
+    {
+      "title": "またのお越しを",
+      "reading": "またのおこしを",
+      "subtitle": "Hẹn gặp lại quý khách lần sau",
+      "detail": "またのお越しを心よりお待ちしております。"
+    },
+    {
+      "title": "アレルギー対応",
+      "reading": "アレルギーたいおう",
+      "subtitle": "Hỗ trợ dị ứng thực phẩm",
+      "detail": "アレルギーのある食材はございますか。"
     }
   ]
 }

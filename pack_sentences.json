@@ -52,6 +52,78 @@
       "reading": "ひきつづきよろしくおねがいします。",
       "subtitle": "Rất mong tiếp tục nhận được sự hợp tác.",
       "detail": "Dùng rất nhiều cuối email công việc."
+    },
+    {
+      "title": "ご無沙汰しております。",
+      "reading": "ごぶさたしております。",
+      "subtitle": "Lâu rồi không liên lạc / thăm hỏi anh chị.",
+      "detail": "Lời mở đầu trang trọng khi gặp lại đối tác."
+    },
+    {
+      "title": "お手数をおかけします。",
+      "reading": "おてすうをおかけします。",
+      "subtitle": "Xin lỗi đã làm phiền anh/chị.",
+      "detail": "Rất hay dùng trong email nhờ vả công việc."
+    },
+    {
+      "title": "承知いたしました。",
+      "reading": "しょうちいたしました。",
+      "subtitle": "Vâng, tôi đã rõ (kính ngữ chuẩn).",
+      "detail": "Dùng với cấp trên và khách hàng."
+    },
+    {
+      "title": "助かりました！",
+      "reading": "たすかりました！",
+      "subtitle": "May quá, cảm ơn bạn đã giúp đỡ!",
+      "detail": "Câu cảm ơn cực tự nhiên trong đời sống."
+    },
+    {
+      "title": "お任せください。",
+      "reading": "おまかせください。",
+      "subtitle": "Cứ để tôi lo / giao cho tôi nhé.",
+      "detail": "Thể hiện sự tự tin và đáng tin cậy."
+    },
+    {
+      "title": "気をつけてね。",
+      "reading": "きをつけてね。",
+      "subtitle": "Cẩn thận nhé!",
+      "detail": "Nói khi tạm biệt bạn bè hoặc người thân."
+    },
+    {
+      "title": "お疲れ様です。",
+      "reading": "おつかれさまです。",
+      "subtitle": "Chào anh/chị (trong công ty) / Anh chị vất vả rồi.",
+      "detail": "Câu chào quan trọng nhất tại công sở Nhật."
+    },
+    {
+      "title": "大丈夫ですか。",
+      "reading": "だいじょうぶですか。",
+      "subtitle": "Bạn có ổn không?",
+      "detail": "Hỏi thăm khi thấy ai đó mệt hoặc gặp sự cố."
+    },
+    {
+      "title": "ちょっと待ってください。",
+      "reading": "ちょっとまってください。",
+      "subtitle": "Xin đợi tôi một chút nhé.",
+      "detail": "Câu giao tiếp dùng mỗi ngày."
+    },
+    {
+      "title": "また連絡しますね。",
+      "reading": "またれんらくしますね。",
+      "subtitle": "Mình sẽ nhắn lại sau nhé.",
+      "detail": "Kết thúc cuộc trò chuyện thân mật."
+    },
+    {
+      "title": "楽しみにしています。",
+      "reading": "たのしみにしています。",
+      "subtitle": "Tôi rất mong chờ đến hôm đó.",
+      "detail": "Dùng khi hẹn gặp hoặc sắp tham gia sự kiện."
+    },
+    {
+      "title": "お大事にしてください。",
+      "reading": "おだいじにしてください。",
+      "subtitle": "Chúc bạn mau khỏe nhé.",
+      "detail": "Nói khi ai đó bị ốm hoặc mệt."
     }
   ]
 }

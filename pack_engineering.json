@@ -76,6 +76,84 @@
       "reading": "のうきげんしゅ",
       "subtitle": "Tuân thủ nghiêm ngặt tiến độ",
       "detail": "品質と納期厳守を両立させます。"
+    },
+    {
+      "title": "旋盤",
+      "reading": "せんばん",
+      "subtitle": "Máy tiện kim loại (Lathe)",
+      "detail": "旋盤を使って金属部品を削ります。"
+    },
+    {
+      "title": "フライス盤",
+      "reading": "フライスばん",
+      "subtitle": "Máy phay (Milling machine)",
+      "detail": "フライス盤で平面を精密加工します。"
+    },
+    {
+      "title": "ノギス",
+      "reading": "ノギス",
+      "subtitle": "Thước kẹp (Caliper)",
+      "detail": "ノギスで外径と内径を測定します。"
+    },
+    {
+      "title": "マイクロメーター",
+      "reading": "マイクロメーター",
+      "subtitle": "Thước panme (Micrometer)",
+      "detail": "マイクロメーターで0.01ミリ単位を測ります。"
+    },
+    {
+      "title": "研磨",
+      "reading": "けんま",
+      "subtitle": "Mài bóng bề mặt",
+      "detail": "表面を滑らかに研磨します。"
+    },
+    {
+      "title": "塗装",
+      "reading": "とそう",
+      "subtitle": "Sơn phủ bề mặt",
+      "detail": "錆を防ぐために塗装工程を行います。"
+    },
+    {
+      "title": "養生",
+      "reading": "ようじょう",
+      "subtitle": "Che chắn bảo vệ công trình",
+      "detail": "床に傷がつかないよう養生シートを敷きます。"
+    },
+    {
+      "title": "鉄筋",
+      "reading": "てっきん",
+      "subtitle": "Cốt thép (xây dựng)",
+      "detail": "図面通りに鉄筋を組み立てます。"
+    },
+    {
+      "title": "型枠",
+      "reading": "かたわく",
+      "subtitle": "Cốp pha (Formwork)",
+      "detail": "コンクリートを流す型枠を設置します。"
+    },
+    {
+      "title": "フォークリフト",
+      "reading": "フォークリフト",
+      "subtitle": "Xe nâng hàng (Forklift)",
+      "detail": "資格を取ってフォークリフトを運転します。"
+    },
+    {
+      "title": "ヒヤリハット",
+      "reading": "ヒヤリハット",
+      "subtitle": "Tình huống suýt xảy ra tai nạn",
+      "detail": "ヒヤリハット事例を朝礼で共有します。"
+    },
+    {
+      "title": "危険予知",
+      "reading": "きけんよち",
+      "subtitle": "Dự đoán nguy hiểm (KYT)",
+      "detail": "作業前に危険予知活動を実施します。"
+    },
+    {
+      "title": "整理整頓",
+      "reading": "せいりせいとん",
+      "subtitle": "Sàng lọc & Sắp xếp ngăn nắp",
+      "detail": "工具は使い終わったら整理整頓します。"
     }
   ]
 }

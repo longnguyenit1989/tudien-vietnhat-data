@@ -64,6 +64,78 @@
       "reading": "とりひきさき",
       "subtitle": "Đối tác / Khách hàng giao dịch",
       "detail": "大切な取引先を訪問します。"
+    },
+    {
+      "title": "輸入",
+      "reading": "ゆにゅう",
+      "subtitle": "Nhập khẩu (Import)",
+      "detail": "東南アジアから新鮮な果物を輸入します。"
+    },
+    {
+      "title": "輸出",
+      "reading": "ゆしゅつ",
+      "subtitle": "Xuất khẩu (Export)",
+      "detail": "精密部品を海外へ輸出しています。"
+    },
+    {
+      "title": "船荷証券",
+      "reading": "ふなにしょうけん",
+      "subtitle": "Vận đơn đường biển (B/L)",
+      "detail": "船荷証券の原本を確認してください。"
+    },
+    {
+      "title": "原産地証明書",
+      "reading": "げんさんちしょうめいしょ",
+      "subtitle": "Giấy chứng nhận xuất xứ (C/O)",
+      "detail": "関税優遇のため原産地証明書を提出します。"
+    },
+    {
+      "title": "為替レート",
+      "reading": "かわせレート",
+      "subtitle": "Tỷ giá hối đoái",
+      "detail": "為替レートの変動に注意が必要です。"
+    },
+    {
+      "title": "発注",
+      "reading": "はっちゅう",
+      "subtitle": "Đặt hàng mua (Order)",
+      "detail": "部品を百個発注しました。"
+    },
+    {
+      "title": "受注",
+      "reading": "じゅちゅう",
+      "subtitle": "Nhận đơn đặt hàng",
+      "detail": "大型案件を無事に受注しました。"
+    },
+    {
+      "title": "検収",
+      "reading": "けんしゅう",
+      "subtitle": "Nghiệm thu hàng hóa",
+      "detail": "納品後に品質の検収を行います。"
+    },
+    {
+      "title": "振込",
+      "reading": "ふりこみ",
+      "subtitle": "Chuyển khoản ngân hàng",
+      "detail": "月末までに指定口座へお振込ください。"
+    },
+    {
+      "title": "稟議書",
+      "reading": "りんぎしょ",
+      "subtitle": "Tờ trình xin phê duyệt nội bộ",
+      "detail": "新規導入の稟議書を作成しました。"
+    },
+    {
+      "title": "名刺交換",
+      "reading": "めいしこうかん",
+      "subtitle": "Trao đổi danh thiếp",
+      "detail": "両手で丁寧に名刺交換を行います。"
+    },
+    {
+      "title": "アポイント",
+      "reading": "アポイント",
+      "subtitle": "Lịch hẹn gặp khách hàng",
+      "detail": "来週訪問のアポイントを取りました。"
     }
   ]
 }

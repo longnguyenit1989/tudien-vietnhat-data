@@ -34,6 +34,66 @@
       "reading": "Đáp án đúng: を余儀なくされた (bị buộc phải...)",
       "subtitle": "Do bão tiến gần, sự kiện bị buộc phải hủy bỏ (văn phong tin tức N1).",
       "detail": "たいふうの せっきんに より、イベントは ちゅうしを よぎなくされた。"
+    },
+    {
+      "title": "[N5] この へやは しずか（　）きれいです。",
+      "reading": "Đáp án đúng: で (vừa yên tĩnh vừa đẹp)",
+      "subtitle": "Tính từ đuôi な nối với nhau dùng で (静かで綺麗).",
+      "detail": "この へやは しずかで きれいです。"
+    },
+    {
+      "title": "[N5] にほんごが すこし（　）わかります。",
+      "reading": "Đáp án đúng: だけ (chỉ một chút)",
+      "subtitle": "Tôi chỉ hiểu một chút tiếng Nhật thôi.",
+      "detail": "にほんごが すこしだけ わかります。"
+    },
+    {
+      "title": "[N4] しゅくだいを わすれない（　）メモします。",
+      "reading": "Đáp án đúng: ように (để không quên)",
+      "subtitle": "Động từ thể ない + ように diễn tả mục đích tránh điều xấu.",
+      "detail": "しゅくだいを わすれないように メモします。"
+    },
+    {
+      "title": "[N4] この くつは あるき（　）です。",
+      "reading": "Đáp án đúng: やすい (dễ đi)",
+      "subtitle": "Động từ bỏ ます + やすい nghĩa là dễ làm gì đó.",
+      "detail": "この くつは あるきやすいです。"
+    },
+    {
+      "title": "[N3] くに（　）しゅうかんが ちがいます。",
+      "reading": "Đáp án đúng: によって (tùy theo từng...)",
+      "subtitle": "Tùy theo từng quốc gia mà phong tục tập quán khác nhau.",
+      "detail": "くにによって しゅうかんが ちがいます。"
+    },
+    {
+      "title": "[N3] かれは えいご（　）にほんごも じょうずだ。",
+      "reading": "Đáp án đúng: ばかりでなく (không chỉ... mà còn)",
+      "subtitle": "Không chỉ giỏi tiếng Anh mà tiếng Nhật cũng rất giỏi.",
+      "detail": "かれは えいごばかりでなく にほんごも じょうずだ。"
+    },
+    {
+      "title": "[N2] けっかが わかり（　）、すぐ ごれんらくします。",
+      "reading": "Đáp án đúng: 次第 (ngay sau khi...)",
+      "subtitle": "Động từ bỏ ます + 次第: ngay sau khi A xong thì làm B ngay.",
+      "detail": "けっかが わかりしだい、すぐ ごれんらくします。"
+    },
+    {
+      "title": "[N2] ねんれい（　）、だれでも おうぼできます。",
+      "reading": "Đáp án đúng: を問わず (bất kể...)",
+      "subtitle": "Bất kể tuổi tác, ai cũng có thể ứng tuyển.",
+      "detail": "ねんれいを とわず、だれでも おうぼできます。"
+    },
+    {
+      "title": "[N1] かれの せいこうは どりょくの けっか（　）。",
+      "reading": "Đáp án đúng: にほかならない (chính là / không gì khác ngoài)",
+      "subtitle": "Khẳng định mạnh mẽ nguyên nhân duy nhất ở trình độ N1.",
+      "detail": "かれの せいこうは どりょくの けっかに ほかならない。"
+    },
+    {
+      "title": "[N1] ほんじつ（　）、この てんじかいは しゅうりょうします。",
+      "reading": "Đáp án đúng: をもって (tính đến hết...)",
+      "subtitle": "Văn phong thông báo trang trọng chỉ mốc thời gian kết thúc.",
+      "detail": "ほんじつを もって、この てんじかいは しゅうりょうします。"
     }
   ]
 }
