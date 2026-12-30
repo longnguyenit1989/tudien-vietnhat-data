@@ -1,0 +1,69 @@
+{
+  "id": "pack_places_names",
+  "category": "Gói mở rộng",
+  "title": "Địa danh, Ga tàu & Tỉnh thành Nhật Bản",
+  "subtitle": "Cách đọc & ý nghĩa các thành phố, ga tàu, địa danh nổi tiếng tại Nhật",
+  "source": "Biên soạn gốc (Tương thích mở rộng với JMnedict CC BY-SA 4.0)",
+  "items": [
+    {
+      "title": "東京",
+      "reading": "とうきょう (Toukyou)",
+      "subtitle": "Thủ đô Tokyo — Trung tâm kinh tế, chính trị Nhật Bản",
+      "detail": "東京駅は日本の鉄道の中心です。"
+    },
+    {
+      "title": "大阪",
+      "reading": "おおさか (Oosaka)",
+      "subtitle": "Osaka — Thành phố ẩm thực & thương mại vùng Kansai",
+      "detail": "大阪はたこ焼きとお好み焼きが有名です。"
+    },
+    {
+      "title": "京都",
+      "reading": "きょうと (Kyouto)",
+      "subtitle": "Cố đô Kyoto — Nổi tiếng chùa chiền & văn hóa truyền thống",
+      "detail": "秋の京都は紅葉がとても美しいです。"
+    },
+    {
+      "title": "北海道",
+      "reading": "ほっかいどう (Hokkaidou)",
+      "subtitle": "Hokkaido — Đảo lớn phía Bắc, nổi tiếng tuyết & hải sản",
+      "detail": "北海道の冬は雪祭りが人気です。"
+    },
+    {
+      "title": "名古屋",
+      "reading": "なごや (Nagoya)",
+      "subtitle": "Nagoya (tỉnh Aichi) — Trung tâm công nghiệp ô tô Nhật Bản",
+      "detail": "名古屋は製造業がとても盛んです。"
+    },
+    {
+      "title": "福岡",
+      "reading": "ふくおか (Fukuoka)",
+      "subtitle": "Fukuoka (Kyushu) — Thành phố năng động, nhiều du học sinh Việt",
+      "detail": "福岡は食べ物がおいしくて住みやすい街です。"
+    },
+    {
+      "title": "横浜",
+      "reading": "よこはま (Yokohama)",
+      "subtitle": "Yokohama (Kanagawa) — Thành phố cảng hiện đại sát Tokyo",
+      "detail": "横浜の夜景はとても綺麗です。"
+    },
+    {
+      "title": "新宿",
+      "reading": "しんじゅく (Shinjuku)",
+      "subtitle": "Ga Shinjuku — Nhà ga đông khách nhất thế giới",
+      "detail": "新宿駅は乗り換えがとても多いです。"
+    },
+    {
+      "title": "渋谷",
+      "reading": "しぶや (Shibuya)",
+      "subtitle": "Shibuya — Giao lộ nổi tiếng & trung tâm giới trẻ Tokyo",
+      "detail": "渋谷のスクランブル交差点は世界的観光地です。"
+    },
+    {
+      "title": "富士山",
+      "reading": "ふじさん (Fujisan)",
+      "subtitle": "Núi Phú Sĩ (3.776m) — Biểu tượng của Nhật Bản",
+      "detail": "晴れた日は東京からも富士山が見えます。"
+    }
+  ]
+}

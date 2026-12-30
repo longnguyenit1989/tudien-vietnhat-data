@@ -1,0 +1,39 @@
+{
+  "id": "pack_interviews_extra",
+  "category": "Phỏng vấn mở rộng",
+  "title": "Phỏng vấn mở rộng (Buổi 41–45)",
+  "subtitle": "Các tình huống phỏng vấn nâng cao: Remote, Startup, Quản lý, Đàm phán",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "Buổi 41: Phỏng vấn làm việc từ xa (フルリモート)",
+      "reading": "リモートワークで成果を出すために工夫していることは何ですか。",
+      "subtitle": "Hỏi: Bạn làm gì để đạt hiệu quả khi làm việc từ xa?\nĐáp: Tôi chia sẻ tiến độ hàng ngày qua chat và chủ động gọi nhanh khi có điểm chưa rõ để giữ sự minh bạch.",
+      "detail": "毎日の進捗をテキストで共有し、不明点があれば早めにオンライン通話で確認して透明性を保っています。"
+    },
+    {
+      "title": "Buổi 42: Phỏng vấn Công ty Startup Nhật",
+      "reading": "変化の激しいスタートアップ環境で働けますか。",
+      "subtitle": "Hỏi: Bạn có làm việc được trong môi trường startup thay đổi nhanh không?\nĐáp: Có, tôi thích tự chủ động đề xuất ý tưởng và linh hoạt thích nghi với ưu tiên mới.",
+      "detail": "はい、自ら課題を見つけて提案することが好きなので、変化にも柔軟に対応できます。"
+    },
+    {
+      "title": "Buổi 43: Phỏng vấn vị trí Quản lý dự án (PM)",
+      "reading": "プロジェクトが遅延したときどう立て直しますか。",
+      "subtitle": "Hỏi: Khi dự án bị trễ tiến độ bạn xử lý thế nào?\nĐáp: Xác định nút thắt cổ chai, sắp xếp lại phạm vi ưu tiên và báo sớm phương án cho khách hàng.",
+      "detail": "ボトルネックを特定し、優先度を見直した上で早めに顧客へリカバリー案を提示します。"
+    },
+    {
+      "title": "Buổi 44: Phỏng vấn Đàm phán mức lương (Offer)",
+      "reading": "条件面でご希望やご質問はありますか。",
+      "subtitle": "Hỏi: Bạn có mong muốn hay câu hỏi nào về đãi ngộ không?\nĐáp: Xin phép hỏi thêm về chế độ đánh giá tăng lương và hỗ trợ thi chứng chỉ tại quý công ty ạ.",
+      "detail": "評価制度や資格取得支援制度について詳しく教えていただけますでしょうか。"
+    },
+    {
+      "title": "Buổi 45: Phỏng vấn Gia hạn Visa / Chuyển đổi tư cách",
+      "reading": "今後の日本でのキャリアプランを教えてください。",
+      "subtitle": "Hỏi: Hãy cho biết kế hoạch sự nghiệp tại Nhật sắp tới?\nĐáp: Tôi muốn nâng cao chuyên môn, lấy chứng chỉ quốc gia Nhật và đóng góp lâu dài cho công ty.",
+      "detail": "専門性をさらに磨き、日本の国家資格も取得して長期的に会社へ貢献したいです。"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pack_it_brse",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Nhật IT & BrSE",
+  "subtitle": "Thuật ngữ lập trình, dự án phần mềm, họp khách hàng Nhật",
+  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "items": [
+    {
+      "title": "仕様書",
+      "reading": "しようしょ",
+      "subtitle": "Tài liệu đặc tả yêu cầu (Spec)",
+      "detail": "仕様書を確認してから実装します。"
+    },
+    {
+      "title": "要件定義",
+      "reading": "ようけんていぎ",
+      "subtitle": "Định nghĩa yêu cầu (Requirement Definition)",
+      "detail": "お客様と要件定義の打ち合わせをします。"
+    },
+    {
+      "title": "設計書",
+      "reading": "せっけいしょ",
+      "subtitle": "Tài liệu thiết kế (Design Doc)",
+      "detail": "詳細設計書を更新しました。"
+    },
+    {
+      "title": "進捗",
+      "reading": "しんちょく",
+      "subtitle": "Tiến độ công việc (Progress)",
+      "detail": "毎朝の朝会で進捗を共有します。"
+    },
+    {
+      "title": "納期",
+      "reading": "のうき",
+      "subtitle": "Hạn giao hàng / Deadline",
+      "detail": "納期を守ることは最優先です。"
+    },
+    {
+      "title": "単体テスト",
+      "reading": "たんたいテスト",
+      "subtitle": "Kiểm thử đơn vị (Unit Test)",
+      "detail": "単体テストの仕様書を作成します。"
+    },
+    {
+      "title": "結合テスト",
+      "reading": "けつごうテスト",
+      "subtitle": "Kiểm thử tích hợp (Integration Test)",
+      "detail": "来週から結合テストに入ります。"
+    },
+    {
+      "title": "不具合",
+      "reading": "ふぐあい",
+      "subtitle": "Lỗi phần mềm / Sự cố (Bug/Defect)",
+      "detail": "重大な不具合が発見されました。"
+    },
+    {
+      "title": "再現手順",
+      "reading": "さいげんてじゅん",
+      "subtitle": "Các bước tái hiện lỗi",
+      "detail": "チケットに再現手順を記載してください。"
+    },
+    {
+      "title": "保守",
+      "reading": "ほしゅ",
+      "subtitle": "Bảo trì hệ thống (Maintenance)",
+      "detail": "システムの保守・運用を担当しています。"
+    },
+    {
+      "title": "本番環境",
+      "reading": "ほんばんかんきょう",
+      "subtitle": "Môi trường Production",
+      "detail": "本番環境へリリースする前に入念に確認します。"
+    },
+    {
+      "title": "検証環境",
+      "reading": "けんしょうかんきょう",
+      "subtitle": "Môi trường Staging / Test",
+      "detail": "検証環境で動作チェックを行いました。"
+    },
+    {
+      "title": "権限",
+      "reading": "けんげん",
+      "subtitle": "Quyền truy cập (Permission)",
+      "detail": "管理者権限を付与してください。"
+    },
+    {
+      "title": "暗号化",
+      "reading": "あんごうか",
+      "subtitle": "Mã hóa dữ liệu (Encryption)",
+      "detail": "パスワードは必ず暗号化して保存します。"
+    },
+    {
+      "title": "最適化",
+      "reading": "さいてきか",
+      "subtitle": "Tối ưu hóa (Optimization)",
+      "detail": "検索クエリの最適化を行いました。"
+    }
+  ]
+}

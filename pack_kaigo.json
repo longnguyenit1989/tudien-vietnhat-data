@@ -1,0 +1,81 @@
+{
+  "id": "pack_kaigo",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Nhật Điều dưỡng (Kaigo)",
+  "subtitle": "Từ vựng chăm sóc người cao tuổi, viện dưỡng lão tại Nhật",
+  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "items": [
+    {
+      "title": "利用者様",
+      "reading": "りようしゃさま",
+      "subtitle": "Người sử dụng dịch vụ (các cụ)",
+      "detail": "利用者様の体調を毎朝確認します。"
+    },
+    {
+      "title": "食事介助",
+      "reading": "しょくじかいじょ",
+      "subtitle": "Hỗ trợ ăn uống",
+      "detail": "ゆっくり安全に食事介助を行います。"
+    },
+    {
+      "title": "入浴介助",
+      "reading": "にゅうよくかいじょ",
+      "subtitle": "Hỗ trợ tắm rửa",
+      "detail": "お湯の温度を確認してから入浴介助します。"
+    },
+    {
+      "title": "排泄介助",
+      "reading": "はいせつかいじょ",
+      "subtitle": "Hỗ trợ đi vệ sinh",
+      "detail": "プライバシーに配慮して排泄介助します。"
+    },
+    {
+      "title": "移乗",
+      "reading": "いじょう",
+      "subtitle": "Di chuyển (từ giường sang xe lăn)",
+      "detail": "ベッドから車椅子へ安全に移乗します。"
+    },
+    {
+      "title": "車椅子",
+      "reading": "くるまいす",
+      "subtitle": "Xe lăn",
+      "detail": "車椅子のブレーキを必ず確認してください。"
+    },
+    {
+      "title": "バイタルチェック",
+      "reading": "バイタルチェック",
+      "subtitle": "Kiểm tra chỉ số sinh tồn",
+      "detail": "毎朝体温と血圧のバイタルチェックをします。"
+    },
+    {
+      "title": "服薬",
+      "reading": "ふくやく",
+      "subtitle": "Uống thuốc",
+      "detail": "食後に服薬の確認を行います。"
+    },
+    {
+      "title": "夜勤",
+      "reading": "やきん",
+      "subtitle": "Ca trực đêm",
+      "detail": "月に四回ほど夜勤があります。"
+    },
+    {
+      "title": "申し送り",
+      "reading": "もうしおくり",
+      "subtitle": "Bàn giao ca trực",
+      "detail": "次のシフトのスタッフへ申し送りをします。"
+    },
+    {
+      "title": "転倒防止",
+      "reading": "てんとうぼうし",
+      "subtitle": "Phòng chống té ngã",
+      "detail": "廊下の整理整頓で転倒防止に努めます。"
+    },
+    {
+      "title": "認知症",
+      "reading": "にんちしょう",
+      "subtitle": "Chứng sa sút trí tuệ",
+      "detail": "認知症の方には優しく寄り添って話します。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "pack_dokkai",
+  "category": "Đọc hiểu (Dokkai)",
+  "title": "Đọc hiểu song ngữ Nhật – Việt (N5–N2)",
+  "subtitle": "Các bài đọc ngắn về văn hóa, công việc & đời sống tại Nhật",
+  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "items": [
+    {
+      "title": "1. Một ngày tại cửa hàng tiện lợi (コンビニ)",
+      "reading": "にほんのコンビニはにじゅうよじかんあいていて、とてもべんりです。",
+      "subtitle": "Cửa hàng tiện lợi ở Nhật mở cửa 24 giờ và rất tiện lợi. Không chỉ bán đồ ăn, nước uống mà còn có thể thanh toán hóa đơn điện nước, gửi bưu phẩm và in tài liệu.",
+      "detail": "日本のコンビニは24時間開いていて、とても便利です。食べ物や飲み物だけでなく、電気代の支払いや荷物の発送、書類の印刷もできます。"
+    },
+    {
+      "title": "2. Văn hóa phân loại rác (ゴミ分別)",
+      "reading": "にほんでは、すむちいきによってゴミのすてかたがきまっています。",
+      "subtitle": "Ở Nhật, cách vứt rác được quy định theo từng khu vực sinh sống. Rác cháy được, rác không cháy được, chai nhựa và lon đều được phân loại kỹ và vứt đúng ngày quy định.",
+      "detail": "日本では、住む地域によってゴミの捨て方が決まっています。燃えるゴミ、燃えないゴミ、ペットボトル、缶などを細かく分けて決まった曜日に出します。"
+    },
+    {
+      "title": "3. Mùa hoa anh đào (桜の季節)",
+      "reading": "はるになると、にほんじゅうでさくらのはながさきます。",
+      "subtitle": "Khi mùa xuân đến, hoa anh đào nở khắp nước Nhật. Mọi người thường tụ tập cùng gia đình và bạn bè dưới tán cây anh đào trong công viên để ngắm hoa (Hanami).",
+      "detail": "春になると、日本中で桜の花が咲きます。人々は公園の桜の木の下に家族や友達と集まり、お弁当を食べながらお花見を楽しみます。"
+    },
+    {
+      "title": "4. Quy tắc Ho-Ren-So tại công sở Nhật (報連相)",
+      "reading": "にほんのかいしゃでは、ほうれんそうがとてもたいせつにされます。",
+      "subtitle": "Tại công ty Nhật, Ho-Ren-So (Báo cáo – Liên lạc – Thảo luận) cực kỳ được coi trọng. Khi có vấn đề phát sinh, việc báo cáo sớm cho cấp trên giúp cả nhóm xử lý kịp thời.",
+      "detail": "日本の会社では、「報連相（報告・連絡・相談）」がとても大切にされます。問題が起きたときは一人で悩まず、早めに上司へ相談することが信頼につながります。"
+    },
+    {
+      "title": "5. Tàu cao tốc Shinkansen (新幹線)",
+      "reading": "しんかんせんはにほんをだいひょうするこうそくてつどうです。",
+      "subtitle": "Shinkansen là tuyến đường sắt cao tốc tiêu biểu của Nhật Bản. Tàu chạy rất êm, cực kỳ đúng giờ và kết nối nhanh chóng các thành phố lớn như Tokyo, Kyoto, Osaka.",
+      "detail": "新幹線は日本を代表する高速鉄道です。揺れが少なく、時間通りに到着することで世界的に有名で、東京と大阪を約2時間半で結びます。"
+    }
+  ]
+}

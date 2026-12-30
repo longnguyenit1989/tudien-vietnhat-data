@@ -1,0 +1,81 @@
+{
+  "id": "pack_engineering",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Nhật Cơ khí – Xây dựng – Nhà máy",
+  "subtitle": "An toàn lao động, 5S, gia công, công trường tại Nhật",
+  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "items": [
+    {
+      "title": "安全第一",
+      "reading": "あんぜんだいいち",
+      "subtitle": "An toàn là trên hết",
+      "detail": "工場では常に安全第一で作業します。"
+    },
+    {
+      "title": "図面",
+      "reading": "ずめん",
+      "subtitle": "Bản vẽ kỹ thuật",
+      "detail": "図面の寸法を正確に読み取ります。"
+    },
+    {
+      "title": "公差",
+      "reading": "こうさ",
+      "subtitle": "Dung sai kỹ thuật",
+      "detail": "公差の範囲内に収まっているか測定します。"
+    },
+    {
+      "title": "検品",
+      "reading": "けんぴん",
+      "subtitle": "Kiểm tra hàng hóa / thành phẩm",
+      "detail": "出荷前に全数検品を行います。"
+    },
+    {
+      "title": "不良品",
+      "reading": "ふりょうひん",
+      "subtitle": "Sản phẩm lỗi",
+      "detail": "不良品は赤い箱に入れて隔離します。"
+    },
+    {
+      "title": "保護具",
+      "reading": "ほごぐ",
+      "subtitle": "Đồ bảo hộ lao động",
+      "detail": "ヘルメットと安全靴などの保護具を着用します。"
+    },
+    {
+      "title": "点検",
+      "reading": "てんけん",
+      "subtitle": "Kiểm tra định kỳ máy móc",
+      "detail": "始業前に機械の日常点検を実施します。"
+    },
+    {
+      "title": "指差し確認",
+      "reading": "ゆびさしかくにん",
+      "subtitle": "Chỉ tay xác nhận an toàn",
+      "detail": "スイッチを押す前に指差し確認します。"
+    },
+    {
+      "title": "足場",
+      "reading": "あしば",
+      "subtitle": "Giàn giáo (xây dựng)",
+      "detail": "高所作業の足場を安全に組み立てます。"
+    },
+    {
+      "title": "溶接",
+      "reading": "ようせつ",
+      "subtitle": "Hàn kim loại",
+      "detail": "溶接作業では必ず保護面をつけます。"
+    },
+    {
+      "title": "組立",
+      "reading": "くみたて",
+      "subtitle": "Lắp ráp",
+      "detail": "手順書通りに部品の組立を進めます。"
+    },
+    {
+      "title": "納期厳守",
+      "reading": "のうきげんしゅ",
+      "subtitle": "Tuân thủ nghiêm ngặt tiến độ",
+      "detail": "品質と納期厳守を両立させます。"
+    }
+  ]
+}

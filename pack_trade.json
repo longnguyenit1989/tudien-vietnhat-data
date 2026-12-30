@@ -1,0 +1,69 @@
+{
+  "id": "pack_trade",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Nhật Xuất nhập khẩu & Văn phòng",
+  "subtitle": "Thuật ngữ thương mại, chứng từ hải quan, hợp đồng, email công sở",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "貿易",
+      "reading": "ぼうえき",
+      "subtitle": "Thương mại / Xuất nhập khẩu",
+      "detail": "日本とベトナムの貿易額は年々増えています。"
+    },
+    {
+      "title": "通関",
+      "reading": "つうかん",
+      "subtitle": "Thông quan hải quan",
+      "detail": "書類に不備があると通関が遅れます。"
+    },
+    {
+      "title": "見積書",
+      "reading": "みつもりしょ",
+      "subtitle": "Bảng báo giá (Quotation)",
+      "detail": "明日までに見積書を送付いたします。"
+    },
+    {
+      "title": "請求書",
+      "reading": "せいきゅうしょ",
+      "subtitle": "Hóa đơn yêu cầu thanh toán (Invoice)",
+      "detail": "月末締めで請求書を発行します。"
+    },
+    {
+      "title": "契約書",
+      "reading": "けいやくしょ",
+      "subtitle": "Hợp đồng (Contract)",
+      "detail": "契約書の内容を法務部で確認しています。"
+    },
+    {
+      "title": "船積み",
+      "reading": "ふなづみ",
+      "subtitle": "Xếp hàng lên tàu (Shipment)",
+      "detail": "来週の月曜日に船積み予定です。"
+    },
+    {
+      "title": "関税",
+      "reading": "かんぜい",
+      "subtitle": "Thuế quan",
+      "detail": "輸入品には所定の関税がかかります。"
+    },
+    {
+      "title": "納期調整",
+      "reading": "のうきちょうせい",
+      "subtitle": "Điều chỉnh lịch giao hàng",
+      "detail": "取引先と納期調整の打ち合わせを行いました。"
+    },
+    {
+      "title": "在庫管理",
+      "reading": "ざいこかんり",
+      "subtitle": "Quản lý tồn kho",
+      "detail": "正確な在庫管理で欠品を防ぎます。"
+    },
+    {
+      "title": "取引先",
+      "reading": "とりひきさき",
+      "subtitle": "Đối tác / Khách hàng giao dịch",
+      "detail": "大切な取引先を訪問します。"
+    }
+  ]
+}

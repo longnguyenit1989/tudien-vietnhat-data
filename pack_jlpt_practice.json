@@ -1,0 +1,39 @@
+{
+  "id": "pack_jlpt_practice",
+  "category": "Đề luyện JLPT",
+  "title": "Luyện đề trắc nghiệm JLPT (N5–N1)",
+  "subtitle": "Câu hỏi luyện thi ngữ pháp & từ vựng có giải thích đáp án",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Nhật — 100% Original)",
+  "items": [
+    {
+      "title": "[N5] きのう ともだち（　）えいがを みました。",
+      "reading": "Đáp án đúng: と (cùng với)",
+      "subtitle": "Hôm qua tôi đã xem phim CÙNG VỚI bạn. Trợ từ と chỉ đối tượng cùng thực hiện hành động.",
+      "detail": "きのう ともだちと えいがを みました。"
+    },
+    {
+      "title": "[N4] あめが ふりそう（　）、かさを もって いきます。",
+      "reading": "Đáp án đúng: なので (vì có vẻ...)",
+      "subtitle": "Vì trời có vẻ sắp mưa nên tôi mang theo ô. Cấu trúc V(bỏ ます)+そうだ đi với なので chỉ nguyên nhân.",
+      "detail": "あめが ふりそうなので、かさを もって いきます。"
+    },
+    {
+      "title": "[N3] せんせい（　）、にほんごが じょうずに なりました。",
+      "reading": "Đáp án đúng: のおかげで (nhờ có...)",
+      "subtitle": "Nhờ có thầy/cô mà tiếng Nhật của tôi đã giỏi lên (kết quả tích cực dùng おかげで).",
+      "detail": "せんせいのおかげで、にほんごが じょうずに なりました。"
+    },
+    {
+      "title": "[N2] おおあめ（　）、しあいは よていどおり おこなわれた。",
+      "reading": "Đáp án đúng: にもかかわらず (mặc dù...)",
+      "subtitle": "Mặc dù mưa lớn nhưng trận đấu vẫn diễn ra đúng lịch trình.",
+      "detail": "おおあめにもかかわらず、しあいは よていどおり おこなわれた。"
+    },
+    {
+      "title": "[N1] たいふうの せっきんに より、イベントは ちゅうし（　）。",
+      "reading": "Đáp án đúng: を余儀なくされた (bị buộc phải...)",
+      "subtitle": "Do bão tiến gần, sự kiện bị buộc phải hủy bỏ (văn phong tin tức N1).",
+      "detail": "たいふうの せっきんに より、イベントは ちゅうしを よぎなくされた。"
+    }
+  ]
+}

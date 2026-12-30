@@ -1,0 +1,57 @@
+{
+  "id": "pack_sentences",
+  "category": "Gói mở rộng",
+  "title": "Câu ví dụ song ngữ thực chiến (Mở rộng)",
+  "subtitle": "Mẫu câu giao tiếp & phản xạ tự nhiên hàng ngày tại Nhật",
+  "source": "Biên soạn gốc (Tương thích mở rộng với Tatoeba CC BY 2.0)",
+  "items": [
+    {
+      "title": "もうすぐ着きます。",
+      "reading": "もうすぐつきます。",
+      "subtitle": "Tôi sắp đến nơi rồi.",
+      "detail": "Hẹn gặp bạn ở cửa soát vé."
+    },
+    {
+      "title": "無理しないでくださいね。",
+      "reading": "むりしないでくださいね。",
+      "subtitle": "Đừng cố quá sức nhé.",
+      "detail": "Lời hỏi thăm quan tâm rất tự nhiên."
+    },
+    {
+      "title": "念のため確認します。",
+      "reading": "ねんのためかくにんします。",
+      "subtitle": "Để chắc chắn tôi xin kiểm tra lại.",
+      "detail": "Rất hay dùng trong công việc."
+    },
+    {
+      "title": "おかげさまで順調です。",
+      "reading": "おかげさまでじゅんちょうです。",
+      "subtitle": "Nhờ trời / Nhờ anh chị mà mọi việc suôn sẻ.",
+      "detail": "Cách trả lời lịch sự khi được hỏi thăm."
+    },
+    {
+      "title": "気が向いたら連絡してね。",
+      "reading": "きがむいたられんらくしてね。",
+      "subtitle": "Khi nào rảnh/có hứng thì nhắn mình nhé.",
+      "detail": "Câu nói thân mật với bạn bè."
+    },
+    {
+      "title": "時間が経つのは早いですね。",
+      "reading": "じかんがたつのははやいですね。",
+      "subtitle": "Thời gian trôi nhanh quá nhỉ.",
+      "detail": "Câu bắt chuyện rất tự nhiên."
+    },
+    {
+      "title": "お先に失礼いたします。",
+      "reading": "おさきにしつれいいたします。",
+      "subtitle": "Tôi xin phép về trước ạ.",
+      "detail": "Câu chào bắt buộc khi tan làm ở Nhật."
+    },
+    {
+      "title": "引き続きよろしくお願いします。",
+      "reading": "ひきつづきよろしくおねがいします。",
+      "subtitle": "Rất mong tiếp tục nhận được sự hợp tác.",
+      "detail": "Dùng rất nhiều cuối email công việc."
+    }
+  ]
+}

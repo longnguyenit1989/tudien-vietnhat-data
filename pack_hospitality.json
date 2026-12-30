@@ -1,0 +1,69 @@
+{
+  "id": "pack_hospitality",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Nhật Nhà hàng – Khách sạn",
+  "subtitle": "Kính ngữ phục vụ (Omotenashi), lễ tân, đặt bàn, thanh toán",
+  "source": "Biên soạn gốc (Nihongo Việt — 100% Original)",
+  "items": [
+    {
+      "title": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "subtitle": "Xin kính chào quý khách",
+      "detail": "笑顔で明るくいらっしゃいませと言います。"
+    },
+    {
+      "title": "かしこまりました",
+      "reading": "かしこまりました",
+      "subtitle": "Vâng, tôi đã rõ (rất lịch sự)",
+      "detail": "ご注文、かしこまりました。"
+    },
+    {
+      "title": "少々お待ちください",
+      "reading": "しょうしょうおまちください",
+      "subtitle": "Xin quý khách vui lòng đợi một lát",
+      "detail": "ただいま確認いたしますので少々お待ちください。"
+    },
+    {
+      "title": "お会計",
+      "reading": "おかいけい",
+      "subtitle": "Tính tiền / Thanh toán",
+      "detail": "レジにてお会計を承ります。"
+    },
+    {
+      "title": "チェックイン",
+      "reading": "チェックイン",
+      "subtitle": "Nhận phòng khách sạn",
+      "detail": "チェックインは午後三時からでございます。"
+    },
+    {
+      "title": "チェックアウト",
+      "reading": "チェックアウト",
+      "subtitle": "Trả phòng khách sạn",
+      "detail": "チェックアウトは午前十時までです。"
+    },
+    {
+      "title": "満席",
+      "reading": "まんせき",
+      "subtitle": "Hết bàn / Kín chỗ",
+      "detail": "あいにく只今満席となっております。"
+    },
+    {
+      "title": "禁煙席",
+      "reading": "きんえんせき",
+      "subtitle": "Bàn không hút thuốc",
+      "detail": "禁煙席と喫煙席どちらがよろしいですか。"
+    },
+    {
+      "title": "お冷や",
+      "reading": "おひや",
+      "subtitle": "Nước lọc lạnh (trong nhà hàng)",
+      "detail": "まずお冷やとおしぼりをお持ちします。"
+    },
+    {
+      "title": "領収書",
+      "reading": "りょうしゅうしょ",
+      "subtitle": "Hóa đơn đỏ / Biên lai",
+      "detail": "領収書は必要でしょうか。"
+    }
+  ]
+}
